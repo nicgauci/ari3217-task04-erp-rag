@@ -1,0 +1,179 @@
+{
+  "documents": 2676,
+  "document_types": {
+    "purchase_order": 830,
+    "invoice": 830,
+    "shipping_order": 809,
+    "stock_report": 207
+  },
+  "golden_questions": 200,
+  "golden_sha256": "92e859abed6109c9c1ccdef71da2e9a5ab0bc7c1763cc0451b07271401802d00",
+  "scoreboard": [
+    {
+      "retriever": "BM25, raw tokens",
+      "family": "id lookup",
+      "recall@1": 0.016666666666666666,
+      "recall@5": 0.35,
+      "MRR": 0.1361111111111111
+    },
+    {
+      "retriever": "BM25, raw tokens",
+      "family": "paraphrase",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "retriever": "BM25, raw tokens",
+      "family": "stock lookup",
+      "recall@1": 0.95,
+      "recall@5": 1.0,
+      "MRR": 0.975
+    },
+    {
+      "retriever": "BM25, stop-words removed",
+      "family": "id lookup",
+      "recall@1": 0.26666666666666666,
+      "recall@5": 1.0,
+      "MRR": 0.586111111111111
+    },
+    {
+      "retriever": "BM25, stop-words removed",
+      "family": "paraphrase",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "retriever": "BM25, stop-words removed",
+      "family": "stock lookup",
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "retriever": "TF-IDF cosine",
+      "family": "id lookup",
+      "recall@1": 0.0,
+      "recall@5": 1.0,
+      "MRR": 0.4527777777777778
+    },
+    {
+      "retriever": "TF-IDF cosine",
+      "family": "paraphrase",
+      "recall@1": 0.925,
+      "recall@5": 1.0,
+      "MRR": 0.9625
+    },
+    {
+      "retriever": "TF-IDF cosine",
+      "family": "stock lookup",
+      "recall@1": 0.65,
+      "recall@5": 1.0,
+      "MRR": 0.8166666666666667
+    },
+    {
+      "retriever": "hybrid (RRF of BM25 + TF-IDF)",
+      "family": "id lookup",
+      "recall@1": 0.26666666666666666,
+      "recall@5": 1.0,
+      "MRR": 0.586111111111111
+    },
+    {
+      "retriever": "hybrid (RRF of BM25 + TF-IDF)",
+      "family": "paraphrase",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "retriever": "hybrid (RRF of BM25 + TF-IDF)",
+      "family": "stock lookup",
+      "recall@1": 0.95,
+      "recall@5": 1.0,
+      "MRR": 0.975
+    },
+    {
+      "retriever": "BM25 + id/month filter",
+      "family": "id lookup",
+      "recall@1": 0.26666666666666666,
+      "recall@5": 1.0,
+      "MRR": 0.586111111111111
+    },
+    {
+      "retriever": "BM25 + id/month filter",
+      "family": "paraphrase",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "retriever": "BM25 + id/month filter",
+      "family": "stock lookup",
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "retriever": "BM25 + id/month filter + type routing",
+      "family": "id lookup",
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "retriever": "BM25 + id/month filter + type routing",
+      "family": "paraphrase",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "retriever": "BM25 + id/month filter + type routing",
+      "family": "stock lookup",
+      "recall@1": 1.0,
+      "recall@5": 1.0,
+      "MRR": 1.0
+    }
+  ],
+  "grounded_scores": [
+    {
+      "family": "id lookup",
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    },
+    {
+      "family": "paraphrase",
+      "exact match": 1.0,
+      "grounded exact match": 0.9
+    },
+    {
+      "family": "stock lookup",
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    }
+  ],
+  "reworded_scores": [
+    {
+      "paraphrase questions": "as generated from the template",
+      "recall@1": 0.9,
+      "recall@5": 1.0,
+      "MRR": 0.95
+    },
+    {
+      "paraphrase questions": "name lower-cased, accents dropped",
+      "recall@1": 0.875,
+      "recall@5": 1.0,
+      "MRR": 0.9375
+    },
+    {
+      "paraphrase questions": "date written as '12 June 2017'",
+      "recall@1": 0.175,
+      "recall@5": 0.575,
+      "MRR": 0.30333333333333334
+    }
+  ],
+  "aggregate_correct": 0,
+  "aggregate_questions": 47,
+  "cached_run_seconds": 7.42
+}

@@ -1,0 +1,7 @@
+{
+  "fresh_pdf_invoices": 830,
+  "fresh_pdf_rejected": 0,
+  "supplied_csv_invoices": 830,
+  "supplied_csv_rejected": 830,
+  "limitation": "Template-format guard only; not verification of correct amounts or arithmetic."
+}

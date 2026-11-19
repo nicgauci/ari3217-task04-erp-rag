@@ -1,0 +1,6 @@
+# Values transcribed from the given notebook; package implementation remains to be done.
+seed: 3217
+kaggle_handle: ayoubcherguelaine/company-documents-dataset
+n_gold_orders: 40
+n_gold_stock: 40
+k: 5

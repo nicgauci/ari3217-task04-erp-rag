@@ -1,0 +1,42 @@
+{
+  "pdf_invoice_format_passes": 830,
+  "supplied_csv_invoice_count": 830,
+  "supplied_csv_format_rejections": 830,
+  "orders_with_three_document_types": 809,
+  "orders_with_two_document_types": 21,
+  "monthly_names_not_matching_category_names": [
+    "Chef Anton's Cajun..",
+    "Grandma's Boysenberry..",
+    "Jack's New England..",
+    "Laughing Lumberjack..",
+    "Louisiana Fiery Hot..",
+    "Louisiana Hot Spiced..",
+    "Northwoods Cranberry..",
+    "Original Frankfurter..",
+    "Queso Manchego La..",
+    "Singaporean Hokkien..",
+    "Teatime Chocolate..",
+    "Uncle Bob's Organic..",
+    "Wimmers gute.."
+  ],
+  "category_products": 77,
+  "months": 23,
+  "observed_category_product_months": 1162,
+  "product_month_grid": 1771,
+  "unrepresented_combinations": 609,
+  "example_product": "Alice Mutton",
+  "example_month": "2016-12",
+  "example_month_report_paths": [
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_1.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_2.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_3.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_4.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_5.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_6.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_7.pdf",
+    "Inventory Report/monthly-Category/monthly-Category/StockReport_2016-12_8.pdf",
+    "Inventory Report/monthly/monthly/StockReport_2016-12.pdf"
+  ],
+  "example_month_reports_containing_product_text": 0,
+  "coverage_interpretation": "Absence from these reports is not evidence of zero stock. The grid is a comparison, not an assertion that every product should exist in every month."
+}

@@ -1,0 +1,88 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/nicgauci/.cache/fontconfig
+	/Users/nicgauci/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/nicgauci/.cache/fontconfig
+	/Users/nicgauci/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/nicgauci/.cache/fontconfig
+	/Users/nicgauci/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/nicgauci/.cache/fontconfig
+	/Users/nicgauci/.fontconfig
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/nicgauci/.cache/fontconfig
+	/Users/nicgauci/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+pandas 3.1.1 · scikit-learn 1.9.1 · pdfplumber 0.11.10
+2,676 documents · 374 chars median · {1: 1998, 2: 678} pages
+author's CSV, one invoice: 'invoice order id  10707 customer id  arout order date  2017-10-16 customer details  contact name  thomas hardy address  120 hanover sq. city  london postal code' …
+fresh PDF extraction, same kind of document: "Invoice\nOrder ID: 10248\nCustomer ID: VINET\nOrder Date: 2016-07-04\nCustomer Details:\nContact Name: Paul Henriot\nAddress: 59 rue de l'Abbaye\nCity: Reims\nPostal Co" …
+
+invoice totals (as printed, e.g. '1813.0') findable as an exact string · author's CSV: 0% · fresh extraction: 100%
+document-type classifier · held-out accuracy 1.0000
+                precision    recall  f1-score   support
+
+       invoice      1.000     1.000     1.000       249
+purchase_order      1.000     1.000     1.000       249
+shipping_order      1.000     1.000     1.000       243
+  stock_report      1.000     1.000     1.000        62
+
+      accuracy                          1.000       803
+     macro avg      1.000     1.000     1.000       803
+  weighted avg      1.000     1.000     1.000       803
+
+parsed 830 invoices, 809 shipping orders, 2314 stock rows in 0.0s
+totals agree across 809 orders · stock agrees on 968 product-months · 13 product names truncated in the monthly report, e.g. ["Chef Anton's Cajun..", "Grandma's Boysenberry..", "Jack's New England.."]
+200 questions · {'id lookup': 120, 'paraphrase': 40, 'stock lookup': 40} · relevant docs per question: {'min': 1.0, 'mean': 1.35, 'max': 2.0}
+scored 4 retrievers × 200 questions in 1s
+{
+  "prompt_version": 1,
+  "question": "What was the total price of order 10973?",
+  "context_chars": 1324,
+  "citations": [
+    "invoice_10973",
+    "purchase_orders_10973",
+    "order_10973"
+  ],
+  "instruction": "Answer only from the context. Cite the document id for every claim. If the context does not contain the answer, say so."
+} …
+paraphrase questions whose customer placed more than one order that day (a second right document the golden set omits): 2 of 40
+always answering 'United Package' gets 40% of the 80 shipper questions right without reading anything
+e.g. Which shipping company delivered the order placed on 24 March 2018 by La corne d'abondance?
+pooled recall@1 over all 200 golden questions, as a dashboard would show it: 0.98 · orders per customer (median): 8
+47 aggregate questions (shipper × country × year, at least six orders each)
+golden set SHA-256 92e859abed6109c9… · 200 questions · index: 2,676 documents, TF-IDF vocabulary 4,287 terms · questions where understand() finds an id or month: 80%
+notebook finished · total wall time 5s
+
+--- YOUR FIRST WORKED EXAMPLE ---
+Question: What was the total price of order 10973?
+Expected answer from the parsed source: 291.55
+System answer: 291.55
+Supporting document: invoice_10973
+Answer matches: True
+Citation is relevant: True
+
+DOCUMENT COUNTS
+doc_type
+purchase_order    830
+invoice           830
+shipping_order    809
+stock_report      207
+
+ANSWER QUALITY (correct answer AND relevant citation)
+              exact match  grounded exact match
+family                                         
+id lookup             1.0                   1.0
+paraphrase            1.0                   0.9
+stock lookup          1.0                   1.0

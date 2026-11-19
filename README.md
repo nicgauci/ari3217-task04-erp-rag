@@ -1,0 +1,62 @@
+# ARI3217 Task 04 — setup workspace
+
+Prepared 6 November 2026; packaging work started 19 November. This is an assessment in progress.
+
+## Current package commands
+
+From this project folder, using the existing Mac environment:
+
+```sh
+.venv/bin/python -m pip install --no-deps --no-build-isolation .
+.venv/bin/erp-build
+.venv/bin/python -m pytest tests -q
+```
+
+The install command assumes the pinned dependencies and build tools are already
+installed. It is not a fresh-environment installation recipe. Standard installation
+copies the source into the environment: reinstall after editing package code.
+The older `scripts/build_baseline.py` command remains available as a wrapper.
+Use `erp-build --project /path/to/ARI3217-Task04` from another directory.
+
+The command saves `reports/packaged-baseline-results.json`. It records family
+scores, the golden fingerprint and separate classifier-training/index-building
+times. It uses cached extracted text when available. It does not serve requests.
+Seven tests check malformed totals and agreement with saved notebook results.
+The local activation script has been corrected to quote this folder's spaces.
+The thin-client notebook is `notebooks/04_erp_document_rag.client.ipynb`: select
+the Task 04 venv kernel and run its three code cells from the top. It imports the
+installed package, displays family scores and runs one invoice-total example.
+Fresh-install reproduction, container and monitoring remain unfinished.
+The original instructions below describe the initial setup state.
+
+## Start on this Mac
+
+Open this folder in VS Code. Select `.venv/bin/python` as the Python interpreter and notebook kernel.
+
+```sh
+source .venv/bin/activate
+export DATASETS_TASKS_DATA="$PWD/data"
+export KAGGLEHUB_CACHE="$PWD/data/kaggle-cache"
+```
+
+Open `notebooks/04_erp_document_rag.original.ipynb`. Restart the kernel and run from the top. Preserve this original and use a separate working notebook when refactoring.
+
+The environment uses the existing Anaconda Python 3.13.5 interpreter, isolated with venv, on arm64. The notebook requires Python >=3.11. macOS system Python 3.9.6 is too old. Exact installed versions are in `requirements-macos-py313.txt`; do not blindly reuse a Mac environment freeze in Linux. The course examples use Python 3.12, so select a consistent Linux/container interpreter and regenerate and validate a Linux lock there.
+
+## Data
+
+Source: https://www.kaggle.com/datasets/ayoubcherguelaine/company-documents-dataset
+Licence stated by the task card: Apache-2.0. Synthetic Northwind documents, not real customer records. Public version 1 downloaded using kagglehub without sign-in. Data are excluded from Git. `data/raw/northwind/` links to the downloaded Kaggle cache; keep both together. The notebook re-extracts PDFs; the shipped CSV is used only for the lecturer's lossy-extraction comparison, never as the production document source.
+
+## What is and is not implemented
+
+Baseline and service libraries installed and pinned; configuration values transcribed; empty folders prepared for the required layout. `src/erp_rag`, tests, API, Dockerfile and monitoring remain assessment work. No GitHub repository was published, no VLE content changed, and no coursework submitted.
+
+Source notebook: https://github.com/ARI3217/Project2026-27/blob/main/04_erp_document_rag.ipynb
+Repository inspected at commit ca5136b877ca65a9508198f2e63d953c3dc4d15f.
+
+Read `../ARI3217-catch-up.md` for the course chronology, assessment requirements, setup checklist and unresolved issues.
+
+## Setup check result
+
+The original baseline code cells complete. Main routed metrics and golden-set hash match. Written-out-date retrieval differs (recall@1 0.175 vs reference prose 0.20; recall@5 0.575 vs 0.62). See reports and catch-up guide; this difference needs investigation before final baseline/gate claims. Cached execution is ~7.42s, excluding download/extraction.
