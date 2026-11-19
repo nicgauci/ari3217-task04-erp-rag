@@ -1,0 +1,66 @@
+{
+  "http_checks_passed": 4,
+  "responses": [
+    {
+      "question": "What was the total price of order 10973?",
+      "response": {
+        "answer": "291.55",
+        "citation": "invoice_10973",
+        "refused": false,
+        "reason": null,
+        "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f",
+        "prediction_id": "5ded3b81-fd3d-444a-9534-41378d291808"
+      }
+    },
+    {
+      "question": "How many units of Alice Mutton were in stock in 2016-12?",
+      "response": {
+        "answer": null,
+        "citation": null,
+        "refused": true,
+        "reason": "The reports do not provide that product-month quantity; missing is not zero.",
+        "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f",
+        "prediction_id": "074ed0d2-48c8-4f6d-8d16-06902dad1ad6"
+      }
+    },
+    {
+      "question": "How many orders did Speedy Express deliver to USA in 2017?",
+      "response": {
+        "answer": null,
+        "citation": null,
+        "refused": true,
+        "reason": "Counting orders requires the full structured table.",
+        "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f",
+        "prediction_id": "563aa6bc-8484-429e-94a9-12cc77f013f1"
+      }
+    },
+    {
+      "question": "What was the discount on order 10248?",
+      "response": {
+        "answer": null,
+        "citation": null,
+        "refused": true,
+        "reason": "This baseline reader does not support the requested field.",
+        "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f",
+        "prediction_id": "3efe0a8f-c431-46a2-9e6e-796f02c860d2"
+      }
+    }
+  ],
+  "golden_sha256": "92e859abed6109c9c1ccdef71da2e9a5ab0bc7c1763cc0451b07271401802d00",
+  "grounded_scores": {
+    "id lookup": {
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    },
+    "paraphrase": {
+      "exact match": 1.0,
+      "grounded exact match": 0.9
+    },
+    "stock lookup": {
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    }
+  },
+  "preprocessing": "The service and build command both call the same build_pipeline function and PDF extraction code.",
+  "limitation": "These are correctness smoke checks, not realistic-load performance measurements."
+}

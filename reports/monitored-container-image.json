@@ -1,0 +1,68 @@
+[
+    {
+        "Id": "sha256:4a1e20bdb9bde11030cee0de95d1e56be757c13503110dfd95d07dcfa8d8e19e",
+        "RepoTags": [
+            "ari3217-task04:entry1"
+        ],
+        "RepoDigests": [
+            "ari3217-task04@sha256:4a1e20bdb9bde11030cee0de95d1e56be757c13503110dfd95d07dcfa8d8e19e"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-11-19T20:30:57.445206809Z",
+        "Config": {
+            "User": "appuser",
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.13.5",
+                "PYTHON_SHA256=93e583f243454e6e9e4588ca2c2662206ad961659863277afcdb96801647d640",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "ERP_PROJECT=/app",
+                "ERP_DATA=/data"
+            ],
+            "Cmd": [
+                "python",
+                "-m",
+                "uvicorn",
+                "erp_rag.service:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true
+        },
+        "Architecture": "arm64",
+        "Os": "linux",
+        "Size": 236482369,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:dd97e58b4e812b247f3cd261fa7eac247b7c5896b8e34d9474762678cae7774d",
+                "sha256:8fcb9eb483909a09996218df66dec2b81e58c36668a8bdfd6f5a1a3bac6b045c",
+                "sha256:6e401836d9c344f8a56e0e68a2566b9a13fd23c71a9bcf212660419b74e7856e",
+                "sha256:8b3fb1df4f32b37f2173dff1ce081590c87f6f1612a2c9783a806d27f9151d9b",
+                "sha256:1c4a42870c876fd4dbb01ff8cf710d08ca34db0d7036916174a6ac93ac72313c",
+                "sha256:fcd021a4000a4f9803b6b3deae0140fd7d7c25f5c5b8a9d7b495f005533b3f9e",
+                "sha256:42dd2a632603eeb0168d4384fa48471d597e610e26f5f5f2fd36eccd429f2f91",
+                "sha256:da9da44c9a1225d216f846c51cd0dd9deae838a64b29d9bf0d81416df2090349",
+                "sha256:7cda44ec0cdf9f393396967e5e52f65b2f3586dfb290436f3302f7852489c51b",
+                "sha256:18cf0b76e53541583daf65403500010c3eebdce3aa58e9a45df1d51b05f4ca9a",
+                "sha256:f39d919e56673b431529ff94effe26999336d182c644bdf329e4872022cb8d63"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-11-19T20:31:08.610258012Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:4a1e20bdb9bde11030cee0de95d1e56be757c13503110dfd95d07dcfa8d8e19e",
+            "size": 856
+        }
+    }
+]

@@ -1,0 +1,44 @@
+# HELP erp_requests_total Completed /ask requests
+# TYPE erp_requests_total counter
+erp_requests_total{outcome="answered"} 210.0
+erp_requests_total{outcome="refused"} 30.0
+# HELP erp_requests_created Completed /ask requests
+# TYPE erp_requests_created gauge
+erp_requests_created{outcome="answered"} 1.795120284988114e+09
+erp_requests_created{outcome="refused"} 1.7951202849898674e+09
+# HELP erp_request_latency_seconds Handler time including durable logging, excluding HTTP serialization
+# TYPE erp_request_latency_seconds histogram
+erp_request_latency_seconds_bucket{le="0.001"} 0.0
+erp_request_latency_seconds_bucket{le="0.005"} 4.0
+erp_request_latency_seconds_bucket{le="0.01"} 35.0
+erp_request_latency_seconds_bucket{le="0.025"} 186.0
+erp_request_latency_seconds_bucket{le="0.05"} 240.0
+erp_request_latency_seconds_bucket{le="0.1"} 240.0
+erp_request_latency_seconds_bucket{le="0.25"} 240.0
+erp_request_latency_seconds_bucket{le="0.5"} 240.0
+erp_request_latency_seconds_bucket{le="1.0"} 240.0
+erp_request_latency_seconds_bucket{le="2.0"} 240.0
+erp_request_latency_seconds_bucket{le="5.0"} 240.0
+erp_request_latency_seconds_bucket{le="+Inf"} 240.0
+erp_request_latency_seconds_count 240.0
+erp_request_latency_seconds_sum 4.521573566004918
+# HELP erp_request_latency_seconds_created Handler time including durable logging, excluding HTTP serialization
+# TYPE erp_request_latency_seconds_created gauge
+erp_request_latency_seconds_created 1.7951202830552974e+09
+# HELP erp_question_chars Input feature: question length in characters
+# TYPE erp_question_chars histogram
+erp_question_chars_bucket{le="20.0"} 0.0
+erp_question_chars_bucket{le="40.0"} 90.0
+erp_question_chars_bucket{le="60.0"} 169.0
+erp_question_chars_bucket{le="80.0"} 195.0
+erp_question_chars_bucket{le="120.0"} 240.0
+erp_question_chars_bucket{le="200.0"} 240.0
+erp_question_chars_bucket{le="500.0"} 240.0
+erp_question_chars_bucket{le="1000.0"} 240.0
+erp_question_chars_bucket{le="2000.0"} 240.0
+erp_question_chars_bucket{le="+Inf"} 240.0
+erp_question_chars_count 240.0
+erp_question_chars_sum 13507.0
+# HELP erp_question_chars_created Input feature: question length in characters
+# TYPE erp_question_chars_created gauge
+erp_question_chars_created 1.7951202830553243e+09

@@ -5,6 +5,39 @@ Learning session: 19 November 2026. These are working notes, not a finished diar
 
 ## Purpose and scope
 
+Monitoring/load milestone complete. Controlled test: 240/240 HTTP completions,
+zero HTTP errors, 240 unique prediction IDs and 240 new persisted audit rows
+(4 before, 244 after). Four clients each one request/s, 60.2 seconds, achieved
+3.99 requests/s; end-to-end p95 41.636119 ms. This is Ubuntu loopback-to-Docker,
+warm service, including durable logging, excluding SSH tunnel and cold start.
+Dashboard visually verified in Safari: 244 stored predictions, 33 total refusals,
+mean 56.1 question characters, handler p95 34.5 ms over 240 post-restart samples.
+Handler latency excludes network/serialization; do not mix it with client p95.
+HTTP completion does not prove answer accuracy; intentional refusals return 200.
+Image now 236,482,369 Docker-reported bytes, ARM64; full ID in monitoring-summary.
+Four audit rows survived restart, with process timing metrics correctly reset.
+Reports copied locally, dashboard values exported as PNG/SVG panel (not browser
+screenshot), service-evidence.md table created. Source implementation 8f7127c.
+Student has not yet discussed what this dashboard can and cannot establish.
+
+Monitoring implementation deployed from commit 8f7127c. SQLite audit records
+include UUID, question, answer/refusal, citation, model version, question length,
+compute time and VM-clock UTC timestamp. Commit before returning successful
+responses; database is in the mounted reports directory. Prometheus exposes
+request count by outcome, handler latency including logging, question-character
+histogram. `/dashboard` reads persistent counts and recent process-local handler
+timings; `/stats` describes scope. Metrics reset on restart; audit rows persist.
+Thirteen local tests pass. Real HTTP checks and metrics checks passed; four
+prediction rows survived explicit container restart. The previous service version
+did not persist predictions, so no claim is made for logging earlier requests.
+Controlled load scenario currently running: 240 questions, four simulated staff,
+one request each per second; 200 original golden questions, ten date variants,
+thirty missing/unsupported/aggregate cases. Latency uses monotonic clocks on
+Ubuntu host to Docker, includes network and durable logging; no SSH tunnel cost.
+This is a declared synthetic peak scenario, not observed real business traffic.
+VM NTP service is active but clock was not synchronized; avoid treating its audit
+wall timestamps as precise real-world timing. Monotonic latency is unaffected.
+
 Container milestone verified in Ubuntu ARM64 Docker. Source snapshot 4b8e4f4 plus
 CLI path fix committed as 6279540. Successful build and installed `erp-build`
 reproduce full golden hash and grounded 100%/90%/100%; date recall@1 stays 17.5%.

@@ -1,0 +1,1 @@
+{"stored_predictions":244,"stored_refusals":33,"mean_question_chars":56.13934426229508,"stored_model_versions":1,"handler_p95_ms":34.514583999680326,"handler_sample_count":240,"latency_scope":"Last 10,000 handler completions since process start; includes logging, excludes network/serialization.","model_version":"0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"}

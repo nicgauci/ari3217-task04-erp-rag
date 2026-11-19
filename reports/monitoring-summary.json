@@ -1,0 +1,13 @@
+{
+  "source_commit": "8f7127c",
+  "image_id": "sha256:4a1e20bdb9bde11030cee0de95d1e56be757c13503110dfd95d07dcfa8d8e19e",
+  "image_size_bytes": 236482369,
+  "architecture": "arm64",
+  "python": "3.13.5",
+  "p95_end_to_end_ms": 41.63611900003161,
+  "http_errors": 0,
+  "load_requests": 240,
+  "saved_rows": 240,
+  "audit_restart_verified": true,
+  "clock_limitation": "VM wall clock not synchronized; monotonic duration measurements unaffected."
+}

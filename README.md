@@ -57,7 +57,26 @@ Exact source commit, image identifier and scope are in
 `reports/container-summary.json`. The service and build command use the same
 pipeline and configured data directory. The first attempt's data-path mismatch
 and corrected run are retained in the build logs.
-Prediction logging, monitoring and realistic-load measurements remain unfinished.
+## Monitoring and controlled load
+
+The current container logs completed answers/refusals to SQLite in the mounted
+reports directory, with prediction IDs, model versions, question lengths and
+source citations. `/metrics` exposes Prometheus request, handler-latency and input
+length measurements. `/dashboard` displays live values; `/stats` provides JSON.
+The same SSH tunnel exposes http://127.0.0.1:8890/dashboard on the Mac.
+
+Controlled scenario: four simulated staff, one question each per second, 240
+requests. All 240 HTTP requests completed and added 240 audit records; zero HTTP
+errors. End-to-end p95 was 41.6 ms from Ubuntu host to Docker, excluding tunnel and
+cold start. This is synthetic peak traffic, not observed business usage or proof
+of correct answers. Four records survived an explicit restart. Process metrics
+reset while the mounted database persists. VM clock synchronization was not
+established; duration measurements use a monotonic clock.
+
+See `reports/service-evidence.md`, `reports/load-results.json`,
+`reports/persistence-check.json` and `reports/dashboard-panel.png` (exported
+measurements, not a browser screenshot). The monitored image details supersede
+the initial container image size above. Thirteen local tests pass.
 The original instructions below describe the initial setup state.
 
 ## Start on this Mac

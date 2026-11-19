@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "stored_predictions_before": 4,
+  "stored_predictions_after": 4,
+  "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f",
+  "scope": "Same container restarted with SQLite database in the mounted reports directory. Process metrics reset; audit rows persist."
+}

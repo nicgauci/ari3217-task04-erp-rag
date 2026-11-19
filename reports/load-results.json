@@ -1,0 +1,1939 @@
+{
+  "scenario": "Four simulated staff, one request per staff member per second, 240 total requests; synthetic peak scenario, not observed real traffic.",
+  "requests": 240,
+  "successful_http": 240,
+  "errors": 0,
+  "p95_end_to_end_ms": 41.63611900003161,
+  "duration_seconds": 60.20611652600019,
+  "achieved_requests_per_second": 3.9863059411306705,
+  "database_rows_before": 4,
+  "database_rows_after": 244,
+  "persisted_row_delta": 240,
+  "all_successes_have_unique_prediction_ids": true,
+  "model_versions": [
+    "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+  ],
+  "client_location": "Ubuntu host, loopback connection to Docker-published service port",
+  "results": [
+    {
+      "family": "id lookup",
+      "latency_ms": 33.47593599983156,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "53763aeb-204f-4bbe-987d-964e752225f3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.15762300017377,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "869c6382-60ad-4cd5-8a9a-9ed28119524d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 14.204067999799008,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "31d2d8a2-7e42-489a-a4ea-9b76f46c0b3c",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 9.421591999853263,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "3261dfd8-f3ba-45e7-bee6-ef259b658575",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 15.945937000196864,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f640d28f-57b7-42a0-bf88-33315fc38e91",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 38.76401399975293,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d8d9da6b-0082-4e64-8a4f-865f787ac6ee",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 10.378356999808602,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "68fbf5ab-c221-4bdd-9b40-492f010a0877",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 29.763751000245975,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "35b5d89c-4644-4e26-a3f4-eb16b9bdcd2f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 34.081069999956526,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7f421493-7e3f-43f2-8df0-93a4dae93209",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 39.356372999918676,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "31ea4b25-8f26-490f-bb0a-e0cd66190187",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.847879999830184,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "03c56a29-6d6a-4497-bde8-920f3f56cb54",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 40.5018649998965,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d2bdf33a-eaf8-4ed4-85c3-775c089e7194",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 25.683456000024307,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a8d1d6c6-732d-4428-8849-8a96923cd8eb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 32.63960000003863,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "76ac64d2-276d-48f3-be4b-91fcc84f68b7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 16.70264699987456,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "753e559c-2757-45dc-888f-0438ec496788",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 12.829991999751655,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "6eb97746-7c25-45e2-be11-06da27e3732b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 25.759243999800674,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "04a1e82d-c9e6-4922-a520-90291a3c813d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 37.951919000079215,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "edbb09e8-2e47-49ea-ba83-e486a8bb3a33",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 32.052839000243694,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "04fb4a5d-b3ec-443a-a5e8-652363c84222",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.28613599999153,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c0226974-1c8d-4251-808e-eda7e340f0db",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 43.448630000057165,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "511d8f0f-d336-434e-abc0-5a2685103cdb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 27.47782099959295,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a26c1f8a-fb81-4667-8b63-0a2954a56de5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 29.73210799973458,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "7d9b3506-6c97-419c-b092-c4779d8879bc",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.63447300009648,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f022682c-29df-4d8b-a032-5bbe0877c3a9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 35.0125569998454,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "fd6c5958-20aa-4ffd-9617-0f5fd0f69dc9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 27.532259000054182,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "aaf35911-2a6a-4ecc-a959-f816f7043c2e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 33.21525799992742,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "66000c6e-891b-4617-9224-f16d6383d008",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 21.7045889999099,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "84e43441-a7a9-4c72-aa89-a5013a53166b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 38.93888300035542,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1508729a-58b0-4d96-aa6e-b423dfd1f41f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 16.343926999979885,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "aa6963af-9f1c-40aa-bb78-e6ae783df3ce",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 22.92501200008701,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b9870a0e-f581-4e5e-bb00-7588632e5f44",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.38541200030886,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e3f6f51a-a489-4625-905f-200b615e6ca8",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 26.49288800012073,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "26605c3c-6209-458e-9c98-edd0ff5bb79d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.333674999837967,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "dab3d12f-b7e5-4e86-8fe2-f04f1c302e32",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 23.198869999760063,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "c85f2592-856f-4755-9647-ba9f7d0056c4",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 17.0443490001162,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d8cb1713-c1ab-4a49-a9d1-a7d19b20d4d3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 38.85907699987001,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2aa89eef-4208-418c-ac11-4ca25182108f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.15554700030043,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7d51824f-c9b6-4366-bc94-68f2951f6ceb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 21.555449000061344,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7d5bab4f-01e4-4ab4-b733-fe298f0c43e0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 23.28589800026748,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7acf98c6-50d5-4b3d-a790-6a474e8da764",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 54.75278800031447,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "235ad851-8eff-4afa-83e5-27eb7594dfbe",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.602034000006824,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "3433eca2-ec46-4cd2-a23c-1008cf236283",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 21.770266000203264,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "f7fa8a2c-009e-4612-ab79-2a0b3d70efb0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 27.026341000237153,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "6b2f72d2-565b-47d5-86d1-0698121ae99b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 31.462104999718576,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5939d8cd-1369-4cb7-84d3-9aa0f03d58ca",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 23.38809200000469,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "707d0784-04d0-4887-a0ee-3fb9bfe96d69",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 33.08598000012353,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8231bfe9-1478-4a34-a76a-8b962892e85b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 40.20552800011501,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "9ea16b4c-e40a-4a10-a05d-198ba6717ccc",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.676633999879414,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c28b7050-fd06-464c-9352-a6dc4d70e378",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 35.68747600002098,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "57ce3ea6-95be-46e8-91a7-7a39ec57ed70",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 36.97010099995168,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "dd40c0ae-4e7e-403d-8e81-1c42639508c7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 32.96559400041588,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "15b8dd45-ae0d-45a5-bbd4-a9ca5602f660",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 12.573241000154667,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "6742fa4f-8fc4-48b0-9890-ff95d8b73f8a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 21.77635999987615,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e0b44aa3-a659-48fe-b385-addef1df6341",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 12.680896999881952,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "fe6417bf-a7b7-4a7b-ab8f-bdf8837a25c6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 13.98541499975181,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1918ca62-90a9-41f6-9da9-221ea8f8b6c0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 8.719545000076323,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "9083fe29-f4fd-4698-920b-5fab71459d7b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 8.682305000093038,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "b03d42e9-4d3a-4a8e-b068-235a4350b032",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 13.61974299970825,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "40a4d6d0-4599-4cbb-9003-d164422dceee",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 6.67510899984336,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "60b3116f-970a-4ee8-9c5f-d824a547fa1a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 16.642973000216443,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1cfcf15f-b726-430c-ab76-e9cdc78a6eec",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 45.988871999725234,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0eb46ca3-f942-43a4-a16a-f9ff828eb79d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 27.11842400003661,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "312f6f1f-88bc-4d19-a6a7-c52478e154a3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 14.40204700020331,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "32302c27-cd02-4c1b-bb22-bfa28c7c5be2",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 13.567111000156729,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e26af49a-43c6-4547-b806-a9e3c5b8c048",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 24.89234899985604,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "53d6418f-bb64-4fcc-9a8b-6e0ad3b00acb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 14.415590000226075,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2b9ba44d-6954-4532-a0d0-438642c17614",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 17.689158999928623,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d938206a-830f-4e19-b6e5-55ea81195664",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 36.784489000183385,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2941d0a3-bf21-48b9-be77-427094efd204",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 34.78577900023083,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8494c342-4f22-4bd1-a7bf-d5cf83297ef0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.37171899986424,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0e22288c-0a79-4cc4-939f-030d95b95e2c",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 50.11750900030165,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "642d92a0-b24f-48f5-ac7f-feb286b5a53b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 47.52928400012024,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "83858956-b685-4d7b-8972-f28a9c8d80eb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.00145199985127,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0eaf50e5-ed1c-476f-a711-4781e0079613",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 12.971999000001233,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "f321cdc5-5a73-48e2-afc3-f8126365878d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 20.024335000016436,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0630e891-38fe-49f2-8b24-153c3db7784a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 36.974658999952226,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4dc8beb4-39d1-4c84-8fbf-37a9a6144454",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 35.80880899971817,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d2670972-7dc7-4e33-af17-87637e728f40",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.932660000213218,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4abb2717-302a-4260-a933-9e64026677d3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 37.06547900037549,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d6ccf222-2196-4568-9234-5dcacc4f82ab",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 16.997087999698124,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4df4c852-f729-41ec-b34f-357cec4b98e2",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 28.39048699979685,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "74c43bb6-5f29-484c-8264-6483a685e144",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.21338000007745,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "541f98bc-ccd6-42a6-b9d7-2fbcba6579b4",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.867976999976236,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a66d81aa-87d8-4ee9-bcdd-1ea3a92410c1",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 24.09004899982392,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c7715929-c406-42da-827d-f0c73e6b3616",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 32.0411019997664,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d17a6a5c-ddc6-4970-acdc-6a90c7d1a19a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 31.257579999873997,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5d44f3bd-1d58-4184-9fc0-1f95122d9d97",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 19.64110500011884,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "3652946b-f7db-4c1c-a74f-c45a67b0eaa2",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 30.914027000108035,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1802254c-320e-4474-b81a-ae8ed341fb90",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 21.03860799979884,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "9a424cf5-32c8-42e2-8802-1b76254b35e8",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 20.14210200013622,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "a56a4ff6-87da-4252-89df-520181e96756",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 35.26605800016114,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "574bd744-672a-4dca-b247-bfab05e93b41",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 34.38684000002468,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7ba17a3e-d83a-4627-8326-23382a55ce72",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.42336599992268,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "073553e6-9fae-4220-a872-01bbb4da1c48",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 23.394005999762157,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0bdb4836-afc8-4b9d-b65a-d2246d1a48dd",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 19.379072999981872,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "be2d6cdc-9fe1-4788-a0f6-85264e905db3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.12932300034299,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "cf9e290a-dc89-44ef-b19e-378d436683b5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 29.501357000299322,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5afe2005-19cb-44c7-bd23-592207b0618c",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 15.094028000021353,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "3f9224fd-88c4-4b15-a142-7681496ee30e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 32.19466599966836,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "bd5892d4-ca93-439c-9793-fda8de82055e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 24.05619499995737,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "542b4b4b-14d7-48a5-bfe4-ac924915e136",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.717969999888737,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7bdbada1-b4dc-4087-9509-102271c685a9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.502276999963215,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "065d0db1-98d5-4edc-9e0e-3fccce0719bc",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 26.064789999963978,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5115870e-09d7-4080-914a-059d5f9f4767",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 35.72810000014215,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e2bb788b-deb9-4c64-a32b-935d0fe97d91",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 23.238953000145557,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "a31c1744-5a66-4294-a6bb-300ff058be77",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 37.8400640001928,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e00c7362-aeac-4fc2-9430-883ecdb8043e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 19.236162999732187,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "ed0406c2-aa1f-4291-8e28-bf9e73b44ff5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.47006699994381,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "555c0fb4-4d9f-4d7a-abba-db7cc8132fb9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.019643000287033,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "919b71c7-16f3-4961-bafa-1393bb6fc222",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 44.046405000244704,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8d335b1a-a283-4c40-a1d3-689468ec6b07",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 27.137292999668716,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4f901b4e-b2d9-4da7-8858-10960d1e19d3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 25.186927000049764,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0d10a593-c1eb-4b21-b1a0-94ab27b789cd",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.373105000137002,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "949bbfcf-0ff4-46a3-924a-adb5cb4675da",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.305396999949153,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0445be94-224e-46e5-977a-488faa3ab2c5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 22.66126400036228,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f300c70b-26d4-4c74-8c6c-03df5a08437a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 12.97299199995905,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d45c9d6f-3a36-4f57-81c3-ce07168cb8b3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 14.739507000285812,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e1feaea9-e7d3-439b-b1c4-265ac726773f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 43.02080199977354,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d68a8691-2cf1-4a91-8168-5cc5c3dd5a43",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 15.983041000254161,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1dad9d76-581f-4be2-8abf-a6934cfef7bf",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 21.340497999972285,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "20990742-8d52-483c-9ef7-520b179cf5b6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.976635000115493,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "63e2e16e-9179-4c16-b48b-12663bf28fe7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 17.203598999913083,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "50e061c7-4283-4ddc-b130-1c03dd6d7cf5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.24947000022803,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f7c8a6f5-b85e-46a0-beb0-2a5913a00936",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 19.06224200001816,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d8406441-7c87-4a07-bdd8-e29af8e34723",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 25.710358999731397,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "693152ac-c8b3-4d8b-b381-da110f44206f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 14.219641000181582,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a956f706-d714-4058-9bd0-e0e5dfb539cf",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.844467999941116,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "30fc772e-f86c-467d-9c0f-d732bbbf8c52",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 36.43005699996138,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b5bad182-2e4c-4641-8f5e-b01179ca4493",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 23.177114000191068,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "cf42afd7-ee12-46ce-b1b8-032bf95f2b76",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 38.261843000327644,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "de62b017-d58a-4c6e-b568-4949915117b6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 35.0983210000777,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "dd13628a-1ea1-4171-9773-fd77fcae0dab",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.07124499991187,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "bb83cef2-5257-4375-9009-d1c87eb65da4",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 41.63611900003161,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2b42b806-266b-4083-a6d6-5f631c6e8f5f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 9.989937000227656,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "9b24edaa-4cbd-49ab-8ca5-2656d3ebfdb6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 12.399908000134019,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "08e4cdf4-66c1-4187-861b-665e72d01dd0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.888366999817663,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "34a51068-650d-43b8-b8de-ce81534ee478",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.198609000104625,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "941baaa2-0c3b-4592-a509-c9dda8f6b155",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.968193999797222,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0c0511de-351d-49f9-95dd-828078c87e3b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 37.46392100038065,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "dcb5a694-90d0-4331-acd0-2bbc7fafb51d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 26.670149999972637,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "062a28d3-fd2b-487c-bf08-09c947ac975a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 28.214443999786454,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a8d1df2b-e1b9-4231-9dba-2207436018eb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 38.811455000086426,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b58ed81d-0dae-435c-ad86-21cf0b4fb83c",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 39.829610000197135,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "6147bb7d-ec9b-4026-9c03-e63f1d2a83d3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 22.06858999988981,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "9ce9eee6-7fbf-4473-8634-732b5dd77416",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 46.17633300040325,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8b299aae-659f-4f82-9781-892d14aaa93a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 36.404734999905486,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b5bb9d3d-b81d-4829-b3d5-e22176364097",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 20.21572500007096,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d1847e24-5d0e-43ea-ac68-5384b87deccd",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 27.09287600009702,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d010bc61-58e1-4a5e-a71d-2cea1fca1029",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 17.787968999982695,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "3bdbe264-0074-4740-8c58-6eccac4e9bf7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 23.54436399991755,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8ba3e1a6-aaa0-4d3f-8462-998b0a903f8f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.596917000162648,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d407874d-7118-44de-9079-cd36d58ef495",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.618086000027688,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1dac8105-6f7b-492e-91a9-d50693067ac6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 38.31880799998544,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "d066837d-2e7b-4712-8609-a14e1ccde04e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.419733999962773,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "6bfcd8a2-8a45-48ff-a3ea-e2cb2986dfa5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 15.676502000133041,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "315b0786-21ee-49c4-bf9a-f012af394740",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 32.15720100024555,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e2c03a1b-167c-4e15-be4d-9e32f207f768",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 18.33631699992111,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "616bb146-96a8-47b7-948b-281734997b8e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 14.565540999683435,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "ba90f797-64b9-4d99-a523-83d5e66e07dd",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 24.371762000100716,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0d301d61-8bb8-404f-83c3-bf8fd79ef4cf",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 20.591821999914828,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "cfd73ea6-1abb-4104-8438-fa668a9213b8",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.142582999862498,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "72766ae9-fca0-4ded-ab27-c2974c318669",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 22.47032700006457,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b2a36363-01e6-45e9-9324-b67c4d8d744b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 41.91399299998011,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1e461296-406a-4144-b09b-efd52471f8d3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.39414299978671,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0f1f8986-5727-489c-8b42-618af9ffcff6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.52310500020394,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f1479330-61db-4560-83e8-4e0f84f5346a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 38.48898200021722,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "290f7400-aaea-4bf6-82da-a599081ad58e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 26.13398799985589,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1ed0041e-f315-406a-bf6b-7c1854dc35e6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.362888000221574,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1f472a25-ed8d-470a-b11a-84e14bc444e3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 30.47969999988709,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "85f0f85e-5dee-4705-ad97-67927622cfa9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 34.75210600026912,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "db29b63a-92e0-4b6c-9970-7d85b2fc7283",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 18.304945999716438,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e7be96cd-14c5-4de8-9ac5-49628a370cb5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 13.107415999911609,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7447cf60-ae8d-4f96-bc43-52d94bd90cfb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 9.68849799983218,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "00d310e3-9906-47d6-8f7e-4b468debfa54",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 14.47503700001107,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8692eef2-e229-4052-a158-5fd1722261b1",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 9.7316060000594,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1ce6b80c-b141-4258-bdc1-3aef50638170",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 7.826785999895947,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "ba98bd55-6b22-4f68-89c5-94f5ab9eb9b2",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 4.5495600002141146,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "6c413218-9c4c-43fb-818a-67c6fe73fd12",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 10.165616999984195,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "89a4bc7b-886e-4a6f-a567-784fa4e039b7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 8.340692999809107,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f595017b-3094-4bd2-9b29-ef5b4dd95009",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 17.063848999896436,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "7a047fe2-38eb-423a-af8c-557c560cab70",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 37.29614000030779,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "bca8d97b-d47c-4e6d-9244-480e7fd15a03",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 15.193875000022672,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "aa881317-6a26-44a8-8662-99722208e19a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 10.500684999897203,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "aa2f6bb4-1d3b-47b2-9b8a-4ac8a6f860cb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 14.668142000118678,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b4bb1f97-6630-417f-8446-4d845b687353",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.8272779999279,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4bb60fa0-3d6c-45f4-8e89-89d9f002786e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 14.559221000126854,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "70cff718-f51c-476d-866e-26d874bb3de8",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 17.791805999877397,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "4a5d779f-0b04-4692-84d5-47dd0b2dfa05",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 37.578438999844366,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "64b9210e-38e9-4cd5-9f42-81b3bd4101ee",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 31.47686500005875,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "ccbbcab2-0898-4845-b874-cf19d2fee775",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 28.834022999944864,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "9a629701-c078-443e-90f0-bb211ab4265f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "missing stock",
+      "latency_ms": 34.093436999683036,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "850ecff5-1d46-4e19-8b82-f44284b2b6bf",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 31.770719999713037,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "3c705cac-eee9-401d-8cba-b6d664c58d95",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 35.621980000087206,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b5c9847c-f362-4eb9-bc20-e2e6aed4f245",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 25.6970430000365,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "53083360-ce50-4c3d-9f15-cd9e5c712f65",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 21.760740999980044,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7670377a-e6e3-4bdb-bbea-ce8f93632c25",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 51.56087400018805,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e8540f5f-c6e6-4a95-8499-33ad41237350",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 28.908186000080605,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "edef0e4a-6ac2-47ce-806c-70a39457e3ce",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 19.32626000007076,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f5867001-b134-42d6-a0ff-e4ab164d7b8a",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 49.95988500013482,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "957491d1-17f3-4a3e-a611-e2160ea6e7ba",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 26.507241999752296,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "112969a2-826e-420a-b441-23cbbe874ca5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 41.512617000080354,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "c3bae7b0-2e37-4468-94f1-cdfd17875787",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 28.65500100006102,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "6f9430ab-5b08-4e4d-81c1-7ca3e23eb77c",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 32.11133900003915,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "32a4a49a-da62-4b59-9827-8548e3293650",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 11.95632700000715,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "ec937a1f-8dd2-4ce3-bc34-d54fd2433c88",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "aggregate",
+      "latency_ms": 5.360977999771421,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "a6a90ea2-0611-4976-8808-59f16a184e40",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 15.256394000061846,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1bc64737-89aa-4f94-9c76-df5bb64e399d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 5.962184000054549,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "c8e538a5-deec-48ca-9a01-d61c8e8ccdf6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 11.114890000044397,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c483f59c-aaad-4005-a926-c25ce0a0f33f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 10.588840999844251,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "1fdd3e79-7850-4e10-828d-a1ec2f4582ac",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "unsupported field",
+      "latency_ms": 12.699631000032241,
+      "status": 200,
+      "refused": true,
+      "prediction_id": "77197fb6-f86f-4339-a112-9235471c3c0d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 15.332408000176656,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "dbf77ab9-f156-4870-827a-749b25672964",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 15.666977999899245,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "24222310-28ba-44dd-94c8-8314bd2f5a32",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 22.998453000127483,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "7e8ade7f-15e5-4bfb-9285-c5c512b88868",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 18.19169200007309,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "f3fe7f01-76a1-4bdd-a167-b04711ec052d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 21.459304000018165,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8954a2c0-78a2-4d2f-9929-b72a8b351e63",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 29.549700999723427,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "cf547076-3c53-4b2e-8f96-c27be11082c4",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 22.00250599980791,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "72f5e1c6-0b93-4234-968e-531d537afc78",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 16.409468999881938,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "03f8f1cb-d11e-4106-a9c3-1cc05ebdb8c9",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 25.395152999863058,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c2a3121c-e433-4b1e-ac8c-c2a3971f86ed",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 34.6172760000627,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "8d546c5c-7cbf-4ed7-8fc0-2d9eb6b8f2f3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 35.45347499994023,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2bd83a58-01c1-4323-b72e-915da76c9953",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 29.274172999976145,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "27265661-653b-4347-a83e-c1e85eed379b",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 31.063301999893156,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "23525419-f95c-40a0-be42-05597403800f",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 38.37139500001285,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "af7514a6-0a36-4539-a88d-54c425ecc22e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 41.59305600023799,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b274a476-f5c5-4bc5-b6b9-54f5a78d4081",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 54.0279910001118,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "2e4bf263-59de-4e83-9e5a-77254b607cb7",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.40765800005829,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5b96f054-3744-44be-85ec-2a145154ef0d",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 35.98783100005676,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "68ef6619-f476-4b23-a687-3632dc32ede5",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 30.980742999872746,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "20c93153-0a42-4217-826a-1a166958e3b0",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 34.52040799993483,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "82a1fc40-38e2-49db-92f5-4bf1d64fc5fb",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 28.507350999916525,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "50ef77f2-74c0-4b68-83c7-81450d5a1bc6",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 17.543496000143932,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5d17af28-17bc-4914-a1d1-92f13f6d7365",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 17.5513049998699,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "c674b3a4-3361-4ebc-9018-987e10b7deda",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "written-out date",
+      "latency_ms": 14.959287999772641,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "5df67f22-7f02-4a0b-9f55-b2123db5dc9e",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 12.853192999955354,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "e4e452b9-fa2a-4f2c-880f-a412dcbc8a37",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "stock lookup",
+      "latency_ms": 17.364610000186076,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "b4cd44b9-674c-47f8-80dd-1fc9168521f2",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "paraphrase",
+      "latency_ms": 14.043870000023162,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "a0745cd9-bcf7-4feb-a3d0-c2eb4c718fa3",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 14.519995000227937,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "0b7e20f1-f106-4eb4-a5ce-2160f275d374",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    },
+    {
+      "family": "id lookup",
+      "latency_ms": 11.999660000128642,
+      "status": 200,
+      "refused": false,
+      "prediction_id": "269fb4a5-cfa5-4753-9e7a-7abeb7a95324",
+      "model_version": "0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f"
+    }
+  ]
+}
