@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import platform
 import time
 from importlib.metadata import version
@@ -15,14 +16,16 @@ from .baseline import build_pipeline
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Build and evaluate the given Task 04 baseline.")
     parser.add_argument("--project", type=Path, default=Path.cwd(), help="Project directory containing config/ and data/.")
+    parser.add_argument("--data", type=Path, help="Dataset directory; defaults to ERP_DATA or the project's data folder.")
     args = parser.parse_args(argv)
     ROOT = args.project.resolve()
+    data_dir = args.data or Path(os.environ.get("ERP_DATA", str(ROOT / "data")))
     if not (ROOT / "config/config.yaml").is_file():
         parser.error(f"No config/config.yaml in {ROOT}. Use --project to select the Task 04 directory.")
     settings = yaml.safe_load((ROOT / "config/config.yaml").read_text())
-    cached = (ROOT / "data/processed/northwind_docs.parquet").exists()
+    cached = (data_dir / "processed/northwind_docs.parquet").exists()
     started = time.perf_counter()
-    pipeline = build_pipeline(settings, ROOT / "data")
+    pipeline = build_pipeline(settings, data_dir)
     best = pipeline.retrievers["BM25 + id/month filter + type routing"]
     retrieval = pipeline.score(best)
     answers = pipeline.grounded(best)
