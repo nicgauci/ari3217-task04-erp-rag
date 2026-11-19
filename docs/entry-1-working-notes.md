@@ -170,6 +170,12 @@ but we have not yet walked through that section together.
 
 ## Student observations and understanding
 
+- On 20 November, inspected Safari's saved response to the user's manual POST
+  /ask request (response header dated 19 November 20:23:08 UTC): total for order
+  10973 answered 291.55 with invoice_10973, refused=false, HTTP 200, model version
+  0ddbad71d74711ab51486fb05fbc47b87962e9effe7ddff1fd43cc2bf7557d2f.
+  This verifies the displayed prior response, not a new request on 20 November.
+
 - Asked whether to report zero or unavailable for Alice Mutton's absent December
   2016 stock quantity, student chose "say the report is unavailable". Clarify
   that reports exist: the product's quantity is unavailable within them.

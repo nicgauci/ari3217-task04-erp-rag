@@ -3,15 +3,20 @@ import hashlib
 import json
 import os
 import re
+import time
+import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Literal
 
 import yaml
 from fastapi import FastAPI
+from fastapi.responses import HTMLResponse, Response
+from prometheus_client import CONTENT_TYPE_LATEST, generate_latest
 from pydantic import BaseModel, Field
 
 from .baseline import build_pipeline
+from .monitoring import Monitor
 
 
 def requested_field(question):
@@ -71,6 +76,7 @@ async def lifespan(app):
         digest.update(json.dumps([row.doc_id, row.text], ensure_ascii=False).encode())
     app.state.pipeline = pipeline
     app.state.model_version = digest.hexdigest()
+    app.state.monitor = Monitor(os.environ.get("ERP_LOG_DB", str(project / "reports/predictions.sqlite3")))
     yield
 
 
@@ -89,5 +95,29 @@ def health():
 
 @app.post("/ask")
 def ask(request: AskRequest):
-    return {**respond(app.state.pipeline, request.question, request.field),
-            "model_version": app.state.model_version}
+    started = time.perf_counter()
+    outcome = "error"
+    try:
+        result = respond(app.state.pipeline, request.question, request.field)
+        prediction_id = str(uuid.uuid4())
+        app.state.monitor.record(prediction_id, request.question, result,
+                                 app.state.model_version, (time.perf_counter() - started) * 1000)
+        outcome = "refused" if result["refused"] else "answered"
+        return {**result, "model_version": app.state.model_version, "prediction_id": prediction_id}
+    finally:
+        app.state.monitor.observe(time.perf_counter() - started, request.question, outcome)
+
+
+@app.get("/metrics")
+def metrics():
+    return Response(generate_latest(app.state.monitor.registry), headers={"Content-Type": CONTENT_TYPE_LATEST})
+
+
+@app.get("/stats")
+def stats():
+    return {**app.state.monitor.snapshot(), "model_version": app.state.model_version}
+
+
+@app.get("/dashboard", response_class=HTMLResponse)
+def dashboard():
+    return Path(__file__).with_name("dashboard.html").read_text()

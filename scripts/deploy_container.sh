@@ -34,6 +34,9 @@ if [ "$ready" != true ]; then
 fi
 docker exec ari3217-task04 erp-build --project /app
 python3 scripts/check_container.py
+python3 scripts/check_monitoring.py
+bash scripts/verify_persistence.sh
+python3 scripts/load_service.py
 docker logs ari3217-task04 > reports/container-startup.log 2>&1
 chown "$task_uid:$task_gid" reports/container-*.json reports/container-startup.log
 echo "Container build, baseline evaluation and HTTP checks completed."

@@ -1,0 +1,1172 @@
+[
+  {
+    "question": "What was the total price of order 10973?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10973?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10973?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-03-24 by La corne d'abondance?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10687?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10687?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10687?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-09-30 by Hungry Owl All-Night Grocers?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10489?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10489?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10489?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-03-28 by Piccolo und mehr?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10879?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10879?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10879?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-02-10 by Wilman Kala?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10934?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10934?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10934?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-03-09 by Lehmanns Marktstand?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10683?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10683?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10683?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-09-26 by Du monde entier?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10793?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10793?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10793?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-12-24 by Around the Horn?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10481?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10481?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10481?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-03-20 by Ricardo Adocicados?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10542?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10542?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10542?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-05-20 by K\u00f6niglich Essen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10946?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10946?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10946?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-03-12 by Vaffeljernet?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10750?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10750?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10750?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-11-21 by Wartian Herkku?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10281?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10281?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10281?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-08-14 by Romero y tomillo?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10533?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10533?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10533?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-05-12 by Folk och f\u00e4 HB?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10468?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10468?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10468?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-03-07 by K\u00f6niglich Essen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10664?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10664?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10664?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-09-10 by Furia Bacalhau e Frutos do Mar?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10434?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10434?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10434?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-02-03 by Folk och f\u00e4 HB?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10475?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10475?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10475?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-03-14 by Supr\u00eames d\u00e9lices?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10506?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10506?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10506?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-04-15 by K\u00f6niglich Essen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10407?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10407?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10407?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-01-07 by Ottilies K\u00e4seladen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10853?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10853?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10853?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-01-27 by Blauer See Delikatessen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10959?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10959?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10959?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-03-18 by Gourmet Lanchonetes?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10778?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10778?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10778?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-12-16 by Berglunds snabbk\u00f6p?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10501?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10501?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10501?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-04-09 by Blauer See Delikatessen?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10535?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10535?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10535?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-05-13 by Antonio Moreno Taquer\u00eda?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10370?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10370?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10370?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-12-03 by Chop-suey Chinese?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10804?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10804?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10804?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-12-30 by Seven Seas Imports?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10990?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10990?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10990?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-04-01 by Ernst Handel?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10367?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10367?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10367?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-11-28 by Vaffeljernet?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 11029?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 11029?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 11029?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-04-16 by Chop-suey Chinese?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10461?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10461?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10461?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-02-28 by LILA-Supermercado?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10249?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10249?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10249?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-07-05 by Toms Spezialit\u00e4ten?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10785?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10785?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10785?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-12-18 by GROSELLA-Restaurante?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10617?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10617?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10617?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-07-31 by Great Lakes Food Market?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10385?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10385?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10385?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-12-17 by Split Rail Beer & Ale?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10865?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10865?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10865?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-02-02 by QUICK-Stop?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10333?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10333?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10333?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2016-10-18 by Wartian Herkku?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10453?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10453?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10453?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-02-21 by Around the Horn?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10862?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10862?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10862?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2018-01-30 by Lehmanns Marktstand?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10628?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10628?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10628?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-08-12 by Blondesddsl p\u00e8re et fils?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "What was the total price of order 10643?",
+    "field": "total",
+    "family": "id lookup"
+  },
+  {
+    "question": "Who is the contact name on the invoice for order 10643?",
+    "field": "contact",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipper delivered order 10643?",
+    "field": "shipper",
+    "family": "id lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 2017-08-25 by Alfreds Futterkiste?",
+    "field": "shipper",
+    "family": "paraphrase"
+  },
+  {
+    "question": "How many units of R\u00f6d Kaviar were in stock in 2017-10?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Teatime Chocolate Biscuits were in stock in 2017-05?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Valkoinen suklaa were in stock in 2018-03?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Tofu were in stock in 2017-08?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Wimmers gute Semmelkn\u00f6del were in stock in 2017-06?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Sirop d'\u00e9rable were in stock in 2018-01?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Inlagd Sill were in stock in 2017-07?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Sir Rodney's Scones were in stock in 2017-05?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2018-02?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2017-07?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Chef Anton's Cajun Seasoning were in stock in 2017-04?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Ikura were in stock in 2017-02?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2017-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Raclette Courdavault were in stock in 2017-07?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Rh\u00f6nbr\u00e4u Klosterbier were in stock in 2016-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-07?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Inlagd Sill were in stock in 2017-06?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Sir Rodney's Scones were in stock in 2017-10?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Chef Anton's Cajun Seasoning were in stock in 2018-04?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Pavlova were in stock in 2016-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Jack's New England Clam Chowder were in stock in 2017-02?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Laughing Lumberjack Lager were in stock in 2017-09?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Chai were in stock in 2017-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Ikura were in stock in 2018-05?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Th\u00fcringer Rostbratwurst were in stock in 2018-02?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Tofu were in stock in 2017-12?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Maxilaku were in stock in 2016-09?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Perth Pasties were in stock in 2017-01?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Queso Cabrales were in stock in 2017-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of NuNuCa Nu\u00df-Nougat-Creme were in stock in 2017-12?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Raclette Courdavault were in stock in 2018-04?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Queso Cabrales were in stock in 2017-05?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Sir Rodney's Marmalade were in stock in 2017-09?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Ipoh Coffee were in stock in 2017-10?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Inlagd Sill were in stock in 2017-09?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Th\u00fcringer Rostbratwurst were in stock in 2018-03?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Th\u00fcringer Rostbratwurst were in stock in 2017-04?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Gumb\u00e4r Gummib\u00e4rchen were in stock in 2018-04?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of NuNuCa Nu\u00df-Nougat-Creme were in stock in 2016-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "How many units of Gorgonzola Telino were in stock in 2017-11?",
+    "field": "units_in_stock",
+    "family": "stock lookup"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 24 March 2018 by La corne d'abondance?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 30 September 2017 by Hungry Owl All-Night Grocers?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 28 March 2017 by Piccolo und mehr?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 10 February 2018 by Wilman Kala?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 9 March 2018 by Lehmanns Marktstand?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 26 September 2017 by Du monde entier?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 24 December 2017 by Around the Horn?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 20 March 2017 by Ricardo Adocicados?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 20 May 2017 by K\u00f6niglich Essen?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "Which shipping company delivered the order placed on 12 March 2018 by Vaffeljernet?",
+    "field": "shipper",
+    "family": "written-out date"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "How many units of Alice Mutton were in stock in 2016-12?",
+    "family": "missing stock"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "What was the discount on order 10248?",
+    "family": "unsupported field"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  },
+  {
+    "question": "How many orders did Speedy Express deliver to USA in 2017?",
+    "family": "aggregate"
+  }
+]
