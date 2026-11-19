@@ -5,6 +5,20 @@ Learning session: 19 November 2026. These are working notes, not a finished diar
 
 ## Purpose and scope
 
+Container preparation started. Ubuntu VM `vm` is running; SSH first-contact host
+verification and login remain incomplete (no existing ~/.ssh/known_hosts).
+GUI showed student login; user asked to sign in locally without sharing password.
+No SSH verification bypassed and no credentials stored. Docker not yet built.
+
+Prepared FastAPI service `/ask` and `/health`, Dockerfile and candidate Linux
+requirements. Service calls unchanged baseline, with explicit refusal boundaries
+for unsupported fields, aggregate counts and absent stock product-months. The
+last implements the user's unknown-not-zero decision around the baseline; baseline
+method remains unchanged. Service tests cover invoice answer/citation, missing
+stock, aggregate refusal and unsupported discount. Full suite: 11 tests pass.
+These are function/integration checks, not yet HTTP/container verification.
+Image size, Linux dependency installation and container scores remain unverified.
+
 Fresh-copy reproduction completed successfully by assistant using
 `scripts/reproduce.py`. Local Git repository created; source commit
 `3e4d946` (full ID in report). Fresh local clone, new isolated Python 3.13.5 venv,
