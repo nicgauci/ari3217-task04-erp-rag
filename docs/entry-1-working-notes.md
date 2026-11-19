@@ -5,6 +5,20 @@ Learning session: 19 November 2026. These are working notes, not a finished diar
 
 ## Purpose and scope
 
+Fresh-copy reproduction completed successfully by assistant using
+`scripts/reproduce.py`. Local Git repository created; source commit
+`3e4d946` (full ID in report). Fresh local clone, new isolated Python 3.13.5 venv,
+36 exact pinned requirements downloaded and installed; installed package ran
+after re-extracting all PDFs with cache=False. Same complete golden fingerprint
+and 100%/90%/100% grounded family scores; date variant 17.5% recall@1 remains.
+Seven tests pass; dependency check passes. No dataset files or .env tracked.
+Reports: `reports/reproduction-results.json`, `reports/reproduction.log`.
+Scope: same Mac/interpreter version; raw dataset shared via symlink, no text cache
+copied; not Linux/container reproduction or independent data-source validation.
+User has not yet discussed or run this reproduction; attribute assistant work
+accurately in the AI-use disclosure. Earlier unfinished-status notes describe
+historical state and are superseded by this result.
+
 Data audit script/report added: `scripts/check_data.py`,
 `reports/data-checks.json` and `reports/data-checks.md`. Three listed quirks have
 counts: 830 CSV invoice rejections / 830 PDF passes; 809 order IDs with three

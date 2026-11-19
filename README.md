@@ -26,7 +26,24 @@ The local activation script has been corrected to quote this folder's spaces.
 The thin-client notebook is `notebooks/04_erp_document_rag.client.ipynb`: select
 the Task 04 venv kernel and run its three code cells from the top. It imports the
 installed package, displays family scores and runs one invoice-total example.
-Fresh-install reproduction, container and monitoring remain unfinished.
+## Fresh-copy check
+
+`scripts/reproduce.py` clones the local committed repository into a temporary
+folder, creates an isolated Python environment, installs
+`requirements-reproduce-macos-py313.txt`, installs the package, re-extracts the
+shared raw PDFs without copying the text cache, runs `erp-build` and the tests,
+then compares the golden hash and grounded family scores with saved reference
+results. It requires network access to download dependencies. Run with:
+
+```sh
+.venv/bin/python scripts/reproduce.py
+```
+
+The successful check is recorded in `reports/reproduction-results.json` and
+`reports/reproduction.log`, with the source commit. Its scope is a fresh local
+clone/environment on the same Mac and interpreter version, using the same raw
+dataset; it does not establish container or Linux compatibility.
+Container and monitoring remain unfinished.
 The original instructions below describe the initial setup state.
 
 ## Start on this Mac

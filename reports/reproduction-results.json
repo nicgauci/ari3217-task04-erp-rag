@@ -1,0 +1,77 @@
+{
+  "source_commit": "3e4d94612b84d8e709b7f36f32d859aeb72afdaf",
+  "workspace": "/var/folders/y4/nl5xctvd53zftxn84wbfn4_80000gn/T/ari3217-reproduction-d24ilayw",
+  "success": true,
+  "scope": "Fresh local clone and venv on this Mac; same interpreter version and shared raw dataset; no extracted-text cache copied.",
+  "fresh_result": {
+    "settings": {
+      "seed": 3217,
+      "kaggle_handle": "ayoubcherguelaine/company-documents-dataset",
+      "n_gold_orders": 40,
+      "n_gold_stock": 40,
+      "k": 5
+    },
+    "documents": 2676,
+    "golden_questions": 200,
+    "golden_sha256": "92e859abed6109c9c1ccdef71da2e9a5ab0bc7c1763cc0451b07271401802d00",
+    "retrieval": {
+      "id lookup": {
+        "recall@1": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0
+      },
+      "paraphrase": {
+        "recall@1": 0.9,
+        "recall@5": 1.0,
+        "MRR": 0.95
+      },
+      "stock lookup": {
+        "recall@1": 1.0,
+        "recall@5": 1.0,
+        "MRR": 1.0
+      }
+    },
+    "answers": {
+      "id lookup": {
+        "exact match": 1.0,
+        "grounded exact match": 1.0
+      },
+      "paraphrase": {
+        "exact match": 1.0,
+        "grounded exact match": 0.9
+      },
+      "stock lookup": {
+        "exact match": 1.0,
+        "grounded exact match": 1.0
+      }
+    },
+    "written_out_dates": {
+      "paraphrase": {
+        "recall@1": 0.175,
+        "recall@5": 0.575,
+        "MRR": 0.30333333333333334
+      }
+    },
+    "classifier_training_seconds": 0.5780673749977723,
+    "index_build_seconds": 0.14500854100333527,
+    "build_seconds_excluding_document_loading": 0.7691467920085415,
+    "command_seconds_including_evaluation": 22.063360708008986,
+    "used_extraction_cache": false,
+    "python": "3.13.5",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "rank-bm25": "0.2.2",
+      "pdfplumber": "0.11.10"
+    },
+    "baseline_source_sha256": "22095b8d36fb5152f3a45233058778c77c08f26de7ac330a3e1f0f3b032e5723",
+    "limitations": [
+      "Local run, not a fresh-install/container check.",
+      "Classifier uses given random split, not temporal evaluation.",
+      "Golden relevant-document labels retain baseline ambiguities."
+    ]
+  },
+  "requirements_sha256": "f18d6b18a8da79f214a6fc6139aef7b3efdac4034cbea56af614d818c2d030f5",
+  "total_seconds": 66.7283642910188
+}
