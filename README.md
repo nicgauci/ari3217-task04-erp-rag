@@ -43,7 +43,21 @@ The successful check is recorded in `reports/reproduction-results.json` and
 `reports/reproduction.log`, with the source commit. Its scope is a fresh local
 clone/environment on the same Mac and interpreter version, using the same raw
 dataset; it does not establish container or Linux compatibility.
-Container and monitoring remain unfinished.
+## Verified container
+
+Ubuntu project: `/home/student/ari3217/task04-entry1-4b8e4f4`.
+Image: `ari3217-task04:entry1`; container: `ari3217-task04`.
+The service listens on Ubuntu loopback port 8890; an authenticated localhost-only
+SSH tunnel currently exposes it on the Mac at http://127.0.0.1:8890/docs.
+The tunnel depends on the current SSH connection and is not permanent hosting.
+
+The container reproduced the baseline scores and passed four real HTTP checks.
+Docker reported an image size of 236,312,414 bytes (about 236 MB), ARM64.
+Exact source commit, image identifier and scope are in
+`reports/container-summary.json`. The service and build command use the same
+pipeline and configured data directory. The first attempt's data-path mismatch
+and corrected run are retained in the build logs.
+Prediction logging, monitoring and realistic-load measurements remain unfinished.
 The original instructions below describe the initial setup state.
 
 ## Start on this Mac

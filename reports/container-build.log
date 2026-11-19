@@ -1,0 +1,82 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 546B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.13.5-slim
+#2 DONE 0.5s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 143B done
+#3 DONE 0.0s
+
+#4 [1/8] FROM docker.io/library/python:3.13.5-slim@sha256:4c2cf9917bd1cbacc5e9b07320025bdb7cdf2df7b0ceaccb55e9dd7e30987419
+#4 resolve docker.io/library/python:3.13.5-slim@sha256:4c2cf9917bd1cbacc5e9b07320025bdb7cdf2df7b0ceaccb55e9dd7e30987419 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 4.08kB done
+#5 DONE 0.0s
+
+#6 [3/8] COPY requirements-container.txt ./
+#6 CACHED
+
+#7 [4/8] RUN pip install --no-cache-dir -r requirements-container.txt
+#7 CACHED
+
+#8 [2/8] WORKDIR /app
+#8 CACHED
+
+#9 [5/8] COPY pyproject.toml ./
+#9 CACHED
+
+#10 [6/8] COPY src ./src
+#10 DONE 0.0s
+
+#11 [7/8] COPY config ./config
+#11 DONE 0.0s
+
+#12 [8/8] RUN pip install --no-cache-dir --no-deps --no-build-isolation .     && useradd --create-home --uid 10001 appuser
+#12 0.718 Processing /app
+#12 0.719   Preparing metadata (pyproject.toml): started
+#12 1.018   Preparing metadata (pyproject.toml): finished with status 'done'
+#12 1.021 Building wheels for collected packages: ari3217-erp-rag
+#12 1.022   Building wheel for ari3217-erp-rag (pyproject.toml): started
+#12 1.329   Building wheel for ari3217-erp-rag (pyproject.toml): finished with status 'done'
+#12 1.330   Created wheel for ari3217-erp-rag: filename=ari3217_erp_rag-0.1.0-py3-none-any.whl size=11362 sha256=87471e2b2513d4be2326c3d0e5182e8527b7e489480447f9c90698e6a0905828
+#12 1.330   Stored in directory: /tmp/pip-ephem-wheel-cache-tri8rnu4/wheels/19/62/e5/caf0138816cbbc0c92b8fb19626cf9ac282f22194a65231821
+#12 1.332 Successfully built ari3217-erp-rag
+#12 1.332 Installing collected packages: ari3217-erp-rag
+#12 1.347 Successfully installed ari3217-erp-rag-0.1.0
+#12 1.347 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#12 1.599 
+#12 1.599 [notice] A new release of pip is available: 25.1.1 -> 26.3
+#12 1.599 [notice] To update, run: pip install --upgrade pip
+#12 DONE 1.7s
+
+#13 exporting to image
+#13 exporting layers 0.1s done
+#13 exporting manifest sha256:e8de64d8332ed323fc3d0a0f124fd2a6d8a5ea488559d9b521097f68624e3ead done
+#13 exporting config sha256:3639356b9b36e9327530f2df18978e193820fa24064bb63e18759daea2150951 done
+#13 exporting attestation manifest sha256:4e2041e7306d5bc24cdc8913b86523c1a52e27476dc28ed0b18aa8b556e8582e 0.0s done
+#13 exporting manifest list sha256:0e8f549d405d35c807d3051e3d2dfdec6e576fcc402bfbac1b93a3790afdf8a7 done
+#13 naming to docker.io/library/ari3217-task04:entry1 done
+#13 unpacking to docker.io/library/ari3217-task04:entry1 0.0s done
+#13 DONE 0.2s
+a0f7016103d1e241061b739ccaa718d74d484ec7103c6b9a9eed104226f4b0f8
+curl: (56) Recv failure: Connection reset by peer
+curl: (56) Recv failure: Connection reset by peer
+
+CORRECT ANSWER WITH RELEVANT SOURCE
+id lookup: 100.0%
+paraphrase: 90.0%
+stock lookup: 100.0%
+Golden set: 200 questions; SHA-256 92e859abed6109c9c1ccdef71da2e9a5ab0bc7c1763cc0451b07271401802d00
+Classifier training: 0.650 seconds
+Search index building: 0.228 seconds
+Written-out-date first-result score: 17.5%
+Saved report: /app/reports/packaged-baseline-results.json
+This is a local build and evaluation, not a service-latency measurement.
+Four HTTP checks passed; container baseline scores and golden hash match.
+Container build, baseline evaluation and HTTP checks completed.

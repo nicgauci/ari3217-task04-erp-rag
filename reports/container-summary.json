@@ -1,0 +1,27 @@
+{
+  "source_commit": "6279540",
+  "image_id": "sha256:0e8f549d405d35c807d3051e3d2dfdec6e576fcc402bfbac1b93a3790afdf8a7",
+  "image_size_bytes": 236312414,
+  "architecture": "arm64",
+  "python": "3.13.5",
+  "http_checks_passed": 4,
+  "baseline_grounded_scores": {
+    "id lookup": {
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    },
+    "paraphrase": {
+      "exact match": 1.0,
+      "grounded exact match": 0.9
+    },
+    "stock lookup": {
+      "exact match": 1.0,
+      "grounded exact match": 1.0
+    }
+  },
+  "golden_sha256": "92e859abed6109c9c1ccdef71da2e9a5ab0bc7c1763cc0451b07271401802d00",
+  "service_url": "http://127.0.0.1:8890",
+  "access": "Local SSH tunnel; available while connection/VM remain running.",
+  "preprocessing": "Service and build command share build_pipeline and extraction; both now honour ERP_DATA.",
+  "limitation": "No realistic-load p95, monitoring or persistent prediction log yet."
+}

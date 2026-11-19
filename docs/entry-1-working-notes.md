@@ -5,6 +5,26 @@ Learning session: 19 November 2026. These are working notes, not a finished diar
 
 ## Purpose and scope
 
+Container milestone verified in Ubuntu ARM64 Docker. Source snapshot 4b8e4f4 plus
+CLI path fix committed as 6279540. Successful build and installed `erp-build`
+reproduce full golden hash and grounded 100%/90%/100%; date recall@1 stays 17.5%.
+Four actual HTTP checks pass: total 291.55 with invoice_10973; missing Alice Mutton
+December 2016 refuses; aggregate question refuses; unsupported discount refuses.
+Service health reachable from Mac via localhost-only SSH tunnel at port 8890.
+Runtime runs as student UID, not root. Host data and reports mounted persistently.
+Evidence copied to local reports: container-image.json, container-checks.json,
+container-baseline-results.json, container-build.log, container-startup.log,
+container-summary.json and first-attempt log. Exact image size/ID in summary.
+
+Container first attempt exposed a real interface/configuration mismatch: service
+used ERP_DATA=/data while build command assumed project/data (/app/data), causing
+PermissionError in validation. Assistant fixed CLI to accept --data and ERP_DATA;
+rebuild and all checks passed. Baseline method unchanged. Describe as a packaging
+issue found during testing, with attribution; ask student to explain before
+using it as a personal reflection. Initial readiness curl resets occurred while
+server started; later health and HTTP checks passed.
+No realistic load, p95, persistent prediction log or monitoring dashboard yet.
+
 Container preparation started. Ubuntu VM `vm` is running; SSH first-contact host
 verification and login remain incomplete (no existing ~/.ssh/known_hosts).
 GUI showed student login; user asked to sign in locally without sharing password.
