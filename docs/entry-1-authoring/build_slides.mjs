@@ -12,7 +12,7 @@ const notes=[];
 function note(s,t){s.speakerNotes.text=t;notes.push({slide:notes.length+1,title:s.shapes.items[0].text.toString(),text:t});}
 let s=slide('From notebook to monitored service','ARI3217 • Entry 1 • Task 04 • Sessions 01–04');
 text(s,'Can an office document assistant\ngive answers we can trust?',65,180,1130,180,42,true);
-text(s,'Nic Gauci\n23 November 2026\nAutomatic answers with a source; staff own consequential use.',65,420,1100,160,24);
+text(s,'Nic Gauci\nReflective Diary 1\nAutomatic answers with a source; staff own consequential use.',65,420,1100,160,24);
 note(s,'My project examines a document assistant that searches business documents and returns answers with sources. At first I was lost about the notebook. The investigation helped me see that running code is only the start: we also need evidence about data, correctness, reproducibility and performance.');
 s=slide('1  Where the assistant fits','Evidence: architecture diagram; package, service and monitoring code.');
 const layers=[['BUSINESS','Finance and operations staff','Automatic answer + citation','Staff own consequential use'],['APPLICATION','FastAPI question endpoint','erp_rag retrieval + reader','Dashboard + metrics'],['DATA','PDFs + extracted text cache','Parsed tables + search index','SQLite prediction log'],['TECHNOLOGY','Mac browser + SSH tunnel','Ubuntu ARM64 virtual machine','Docker + mounted storage']];
