@@ -1,0 +1,26 @@
+ENTRY 1 — FINAL CHECKLIST
+Deadline stated in brief: Monday 23 November 2026. Confirm exact cutoff and submission location on the course site.
+
+PREPARED
+[x] Unchanged baseline packaged with configuration, build command, tests and thin notebook
+[x] Three listed data quirks checked with counts; additional coverage issue investigated
+[x] Decimal-format input guard and tests
+[x] Fresh local clone and pinned environment reproduced baseline scores
+[x] ARM64 Docker container checked; image size and shared preprocessing recorded
+[x] Every successful service prediction logs answer, citation and model version
+[x] Request, latency and input-feature metrics; synthetic load and p95 recorded
+[x] Dashboard panel and four-layer architecture
+[x] Online versus batch comparison with assumptions labelled
+[x] Conditional AI Act classification and official references
+[x] 546-word reflection including AI disclosure, with tables and figures outside word count
+[x] Seven content slides plus title and references; recording guide
+
+YOU STILL NEED TO DO
+[ ] Read and personalise the reflection so it accurately represents your understanding
+[ ] Review proposed 500 ms threshold and illustrative hosting-cost assumptions
+[ ] Record the slides in your own voice, no longer than five minutes
+[ ] Check the recording plays correctly and the slides are readable
+[ ] Confirm exact course-site submission requirements and upload the required files
+
+No coursework or video has been submitted by the assistant.
+The temporal replay is retrospective, with inferred availability; it is not an untouched prospective holdout.

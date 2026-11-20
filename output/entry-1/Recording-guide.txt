@@ -1,0 +1,31 @@
+RECORDING GUIDE — REVIEW AND USE YOUR OWN VOICE
+Target: under 5 minutes. Read the diary and adjust any wording that does not reflect your understanding.
+
+SLIDE 1
+My project examines a document assistant that searches business documents and returns answers with sources. At first I was lost about the notebook. The investigation helped me see that running code is only the start: we also need evidence about data, correctness, reproducibility and performance.
+
+SLIDE 2
+At the business layer, finance and operations staff ask questions and remain responsible for how answers are used. The application layer contains the question endpoint, retrieval package and dashboard. The data layer contains documents, the index and prediction log. Docker runs the application inside Ubuntu. Mounted storage preserves the data. The prototype displays answers automatically but does not change business records.
+
+SLIDE 3
+The supplied CSV invoices damaged punctuation and decimals. All 830 failed the formatting guard, while the PDF extractions passed. I preferred stopping early so damaged amounts would not contaminate later searches. I also checked shared IDs and shortened names. An additional coverage check found unrepresented product and month combinations. That does not prove a data error or zero stock. For Alice Mutton in December 2016, the service therefore reports that the information is unavailable.
+
+SLIDE 4
+I kept the supplied retrieval and rule-reader functions unchanged. The original evaluation scored 100 percent for ID questions, 90 percent for paraphrases and 100 percent for stock questions. A fresh clone with pinned requirements and the monitored container reproduced those scores. Container training took about 0.738 seconds. A separate monthly replay excluded future documents, but its dates were inferred and selection was retrospective, so it is limited evidence rather than a prospective holdout.
+
+SLIDE 5
+The dashboard cannot tell us whether an answer is correct. Grounded paraphrase accuracy remained 90 percent, and writing dates in words reduced first-result retrieval to 17.5 percent. These are different measures, not a direct accuracy comparison. Another example had nineteen matching orders but only two retrieved matches. I understood why counting requires the full table. Since structured aggregation is not implemented, the service refuses those questions.
+
+SLIDE 6
+A synthetic four-client load sent 240 questions over about one minute. Every request returned without an HTTP error and created a durable log entry. End-to-end p95 was 41.6 milliseconds. The panel shows a different scope: handler p95 was 34.5 milliseconds. The image was 236.5 megabytes and thirteen tests passed. Logs survived restart. This is a declared test scenario, not evidence of production capacity or answer correctness.
+
+SLIDE 7
+Online lookup fits staff who need an answer while handling a query. I compare it with a daily batch, which could delay information by a day. The cost figures are illustrative assumptions, not a bill or benchmark of a batch job. Both options leave business decisions with staff. I propose reviewing online performance if p95 exceeds five hundred milliseconds under the same load. Batch would only fit if delayed answers were acceptable.
+
+SLIDE 8
+For a proposed ordinary office lookup deployment, I assess the use as non-high-risk, with direct-interaction transparency. That assumes the integrated trained system qualifies as AI. The prospective provider would be me if supplied under my name, and the deployer would be the adopting company. Current pre-deployment research needs a separate scope assessment. Reusing the system for creditworthiness decisions would require reassessment. My conclusion is automatic answers with visible sources, while staff remain responsible for consequential use.
+
+SLIDE 9
+The diary lists the official legal references and the local evidence files. The results should be read together with their scope and limitations.
+
+Before submission: review the diary and proposed thresholds, record the slides in your own voice, check the video length, and submit the required files through the course site. The draft and slides have not been submitted.

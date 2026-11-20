@@ -110,3 +110,18 @@ Read `../ARI3217-catch-up.md` for the course chronology, assessment requirements
 ## Setup check result
 
 The original baseline code cells complete. Main routed metrics and golden-set hash match. Written-out-date retrieval differs (recall@1 0.175 vs reference prose 0.20; recall@5 0.575 vs 0.62). See reports and catch-up guide; this difference needs investigation before final baseline/gate claims. Cached execution is ~7.42s, excluding download/extraction.
+
+
+## Entry 1 draft and recording material
+
+The reviewed diary PDF and editable Word draft, slide PDF and PowerPoint,
+recording guide and final checklist are in `output/entry-1/`. Read the reflection
+and review assumptions before recording and submission; these files are drafts,
+not a submitted assessment.
+
+The additional retrieval chronology replay is in
+`reports/forward-time-results.json` (script `scripts/evaluate_forward_time.py`).
+It evaluated 55 questions in monthly snapshots: ID 34/34, paraphrase 10/12, stock
+9/9. Availability dates were inferred and selection was retrospective. It does
+not replace the supplied classifier's random split or establish prospective
+holdout performance.

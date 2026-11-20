@@ -203,6 +203,24 @@ but we have not yet walked through that section together.
 
 ## Student observations and understanding
 
+- Student chose that an office worker should check the cited document before
+  acting. Asked why instead of automatic action, student said: "cause we cannot
+  trust the system until now". Interpret as insufficient demonstrated reliability
+  for automatic business action, supported by 90% grounded paraphrase score and
+  17.5% first-result recall on written-out dates. Proposed workflow is online
+  assistance with human review and clerk decision ownership. The prototype
+  returns answers/citations; it does not technically enforce an approval step
+  or implement business actions. Do not claim that human review makes every
+  decision correct or that future perfect trust has been established.
+
+- On discussing monitoring, student said fast responses with no errors do not
+  necessarily prove correct answers. Asked for an unseen quality problem, they
+  suggested "decimals?". Clarified that damaged decimals could corrupt numeric
+  answers without slowing the service, while the implemented invoice-format
+  guard helps catch this particular failure. Citation correctness and date-format
+  sensitivity still require quality evaluation beyond service-health panels.
+  This supports reflection prompt: what a healthy dashboard can miss.
+
 - On 20 November, inspected Safari's saved response to the user's manual POST
   /ask request (response header dated 19 November 20:23:08 UTC): total for order
   10973 answered 291.55 with invoice_10973, refused=false, HTTP 200, model version
@@ -403,3 +421,39 @@ code through a helper script, viewed VS Code screenshots and outputs, explained
 concepts, and maintained these notes. The student's measured investigation,
 decisions and understanding must be distinguished from assistant suggestions and
 earlier environment-only setup checks. No coursework has been submitted here.
+
+
+## Preparation completed on 20 November 2026
+
+This update supersedes the early remaining-work list above. The package, guards,
+fresh-copy reproduction, ARM64 Docker deployment, durable prediction logging,
+metrics, load test and dashboard evidence are complete. The monitored source is
+8f7127c; recorded evidence is fbe979f. The retrospective monthly retrieval replay
+is in 6800230: 55 questions (ID 34/34, paraphrase 10/12, stock 9/9). It uses inferred
+document availability and was selected retrospectively; it is not an untouched
+prospective holdout, and the given classifier retains its random split.
+
+The student clarified a preference for automatic display of answers with the
+source. No automatic modification of business records or decision-making is
+authorized or implemented. Staff responsibility for consequential use is the
+recommended office workflow. The student's replies support rejecting damaged
+amounts early, consulting all rows for counts, and returning unavailable rather
+than zero when a stock quantity is absent.
+
+The 546-word reflection and disclosure, evidence tables, four-layer architecture,
+pattern comparison and conditional AI Act assessment are drafted in output/entry-1.
+A 500 ms review budget is an assistant-proposed scenario, not a measured limit or
+student-approved service commitment. The EUR 0.05/hour cost rate and 8-hour online
+versus 1-hour batch schedules are explicit illustrative assumptions, not quotes
+or measured bills. Batch is an alternative design, not an implemented job.
+
+The legal assessment uses official sources checked 20 November 2026: Articles
+2(8), 3, 6, 50(1) and Annex III. Proposed ordinary lookup is assessed as non-high-risk
+with interaction transparency, conditional on AI-system scope and intended use.
+Nic is a prospective provider only if supplied under his own name; the adopting
+company is the prospective deployer. Current pre-deployment research is assessed
+separately. This is an educational assessment, not a blanket classification.
+
+Remaining student actions: review and personalise the wording and assumptions,
+record the slides in their own voice in under five minutes, confirm the course
+submission destination and exact cutoff, and submit. No files have been submitted.

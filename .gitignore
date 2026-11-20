@@ -11,3 +11,6 @@ dist/
 *.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm
+
+# Private artifact rendering and validation files
+tmp/

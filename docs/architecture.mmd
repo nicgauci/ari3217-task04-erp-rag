@@ -1,0 +1,33 @@
+flowchart TB
+    subgraph B[Business layer - intended office workflow]
+        Clerk[Finance or operations clerk asks a question]
+        Decision[Answer and citation display automatically; staff own consequential use]
+    end
+    subgraph A[Application layer - implemented software]
+        API[FastAPI POST /ask]
+        Package[erp_rag Python package: retrieval and rule-based reader]
+        Dashboard[Service dashboard and Prometheus metrics endpoint]
+    end
+    subgraph D[Data layer - records and search data]
+        PDFs[Synthetic Northwind source PDFs]
+        Index[Extracted text, parsed tables and in-memory search index]
+        Database[SQLite prediction database: answer, citation and model version]
+    end
+    subgraph T[Technology layer - actual local deployment]
+        Mac[Mac browser and local SSH tunnel]
+        VM[Ubuntu ARM64 VM in VirtualBox]
+        Container[Docker container: API, package and dashboard]
+        Storage[Mounted data and reports directories]
+    end
+    Clerk --> API --> Package
+    Package --> Decision
+    Decision -. consults cited document .-> PDFs
+    PDFs --> Index --> Package
+    API --> Database
+    API --> Dashboard
+    Mac -. connects to .-> API
+    VM -. runs .-> Container
+    Container -. hosts .-> API
+    Container -. hosts .-> Dashboard
+    Storage -. persists .-> Database
+    Storage -. provides .-> PDFs
