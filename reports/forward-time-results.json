@@ -1,0 +1,388 @@
+{
+  "evaluation": "Retrospective forward-in-time monthly retrieval replay, Jan-May 2018",
+  "cutoff": "2018-01-01",
+  "question_count": 55,
+  "family_results": {
+    "id lookup": {
+      "sum": 34,
+      "count": 34,
+      "mean": 1.0
+    },
+    "paraphrase": {
+      "sum": 10,
+      "count": 12,
+      "mean": 0.8333333333333334
+    },
+    "stock lookup": {
+      "sum": 9,
+      "count": 9,
+      "mean": 1.0
+    }
+  },
+  "snapshots": [
+    {
+      "month": "2018-01",
+      "indexed_documents": 1999,
+      "latest_document_date": "2018-01-31",
+      "questions": 9
+    },
+    {
+      "month": "2018-02",
+      "indexed_documents": 2170,
+      "latest_document_date": "2018-02-28",
+      "questions": 16
+    },
+    {
+      "month": "2018-03",
+      "indexed_documents": 2392,
+      "latest_document_date": "2018-03-31",
+      "questions": 18
+    },
+    {
+      "month": "2018-04",
+      "indexed_documents": 2623,
+      "latest_document_date": "2018-04-30",
+      "questions": 11
+    },
+    {
+      "month": "2018-05",
+      "indexed_documents": 2676,
+      "latest_document_date": "2018-05-31",
+      "questions": 1
+    }
+  ],
+  "assumptions": "Invoice/purchase available on order date, shipping on shipped date, stock at month end; availability is inferred, not recorded publication time.",
+  "limitations": "Templates and cutoff chosen retrospectively after baseline inspection; not an untouched prospective holdout. Each monthly index uses only documents available by that month end. The given classifier still uses its random split; this replay evaluates retrieval/reader chronology, not a temporal classifier split.",
+  "records": [
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "What was the total price of order 10793?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10793?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2017-12-24 by Around the Horn?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10853?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "What was the total price of order 10804?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10804?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2017-12-30 by Seven Seas Imports?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10862?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-01",
+      "family": "stock lookup",
+      "question": "How many units of Sirop d'\u00e9rable were in stock in 2018-01?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "What was the total price of order 10879?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10879?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10879?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-02-10 by Wilman Kala?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "What was the total price of order 10853?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10853?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-01-27 by Blauer See Delikatessen?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "What was the total price of order 10865?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10865?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10865?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-02-02 by QUICK-Stop?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "What was the total price of order 10862?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10862?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-01-30 by Lehmanns Marktstand?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "stock lookup",
+      "question": "How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2018-02?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-02",
+      "family": "stock lookup",
+      "question": "How many units of Th\u00fcringer Rostbratwurst were in stock in 2018-02?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "What was the total price of order 10973?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10973?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10973?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-03-24 by La corne d'abondance?",
+      "grounded_correct": false
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "What was the total price of order 10934?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10934?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10934?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-03-09 by Lehmanns Marktstand?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "What was the total price of order 10946?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10946?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10946?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-03-12 by Vaffeljernet?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "What was the total price of order 10959?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10959?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10959?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-03-18 by Gourmet Lanchonetes?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "stock lookup",
+      "question": "How many units of Valkoinen suklaa were in stock in 2018-03?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-03",
+      "family": "stock lookup",
+      "question": "How many units of Th\u00fcringer Rostbratwurst were in stock in 2018-03?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "What was the total price of order 10990?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 10990?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 10990?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-04-01 by Ernst Handel?",
+      "grounded_correct": false
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "What was the total price of order 11029?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "Who is the contact name on the invoice for order 11029?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "id lookup",
+      "question": "Which shipper delivered order 11029?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "paraphrase",
+      "question": "Which shipping company delivered the order placed on 2018-04-16 by Chop-suey Chinese?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "stock lookup",
+      "question": "How many units of Chef Anton's Cajun Seasoning were in stock in 2018-04?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "stock lookup",
+      "question": "How many units of Raclette Courdavault were in stock in 2018-04?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-04",
+      "family": "stock lookup",
+      "question": "How many units of Gumb\u00e4r Gummib\u00e4rchen were in stock in 2018-04?",
+      "grounded_correct": true
+    },
+    {
+      "month": "2018-05",
+      "family": "stock lookup",
+      "question": "How many units of Ikura were in stock in 2018-05?",
+      "grounded_correct": true
+    }
+  ]
+}
