@@ -457,3 +457,5 @@ separately. This is an educational assessment, not a blanket classification.
 Remaining student actions: review and personalise the wording and assumptions,
 record the slides in their own voice in under five minutes, confirm the course
 submission destination and exact cutoff, and submit. No files have been submitted.
+
+The student requested simpler English closer to their own explanations. The reflection was rewritten in that voice, preserving results and qualifications, and now totals 556 words including disclosure. The updated Word and PDF were rendered and all five pages checked.
