@@ -12,7 +12,7 @@ PREPARED
 [x] Dashboard panel and four-layer architecture
 [x] Online versus batch comparison with assumptions labelled
 [x] Conditional AI Act classification and official references
-[x] 556-word reflection including AI disclosure, with tables and figures outside word count
+[x] 558-word reflection including AI disclosure, with tables and figures outside word count
 [x] Seven content slides plus title and references; recording guide
 
 YOU STILL NEED TO DO
