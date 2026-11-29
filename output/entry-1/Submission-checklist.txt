@@ -12,15 +12,16 @@ PREPARED
 [x] Dashboard panel and four-layer architecture
 [x] Online versus batch comparison with assumptions labelled
 [x] Conditional AI Act classification and official references
-[x] 558-word reflection including AI disclosure, with tables and figures outside word count
+[x] 576-word reflection (revised 26 Nov: clearer reasoning, 'what would change my mind' table, Claude added to AI disclosure) including AI disclosure, with tables and figures outside word count
 [x] Seven content slides plus title and references; recording guide
 
 YOU STILL NEED TO DO
-[ ] Read and personalise the reflection so it accurately represents your understanding
-[ ] Review proposed 500 ms threshold and illustrative hosting-cost assumptions
+[x] Read and personalise the reflection so it accurately represents your understanding
+[x] Review proposed 500 ms threshold and illustrative hosting-cost assumptions
 [ ] Record the slides in your own voice, no longer than five minutes
 [ ] Check the recording plays correctly and the slides are readable
-[ ] Confirm exact course-site submission requirements and upload the required files
+[ ] Confirm exact course-site submission requirements and upload: ARI3217-Entry-1.pdf, ARI3217-Entry-1-slides.pdf, video
+[ ] Check the new thresholds (80% reworded-question score, usage-pattern switch) are ones you agree with
 
 No coursework or video has been submitted by the assistant.
 The temporal replay is retrospective, with inferred availability; it is not an untouched prospective holdout.

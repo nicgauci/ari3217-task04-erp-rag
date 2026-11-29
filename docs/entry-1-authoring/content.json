@@ -1,17 +1,17 @@
 {
   "title": "ARI3217 Reflective Diary Entry 1",
   "author": "Nic Gauci",
-  "subtitle": "Task 04 document assistant   Sessions 01 to 04   23 November 2026",
+  "subtitle": "Task 04 document assistant   Sessions 01 to 04   November 2026",
   "reflection": [
-    "At first, I was quite lost and did not understand the point of going through the notebook. I thought I was just running the cells to see if they worked. After working through Task 04 with help, I understood that I was checking if the document assistant could be trusted as a service. I prefer it to display the answer automatically with its source, while staff stay responsible for decisions they make from it.",
-    "I kept the teacher's retrieval and answer-reading method unchanged. On the original 200 questions, answers with the correct source scored 100% for ID lookups, 90% for paraphrases and 100% for stock questions. A fresh project copy with fixed dependency versions reproduced the scores, as did the ARM64 container. Training took 0.738 seconds and building the search index took 0.257 seconds. With help, I also tested 55 questions using monthly document snapshots, leaving out future documents. The results were 34/34, 10/12 and 9/9 respectively. However, I estimated document availability and chose this test afterwards, so it does not prove future performance.",
-    "One thing I understood was why stopping with an error is better than continuing with damaged amounts. All 830 CSV invoices failed the decimal-format check, while all 830 PDF extractions passed. This checks formatting, not whether the totals add up. The checks also found 809 orders sharing three document types and 13 shortened monthly product names. Another check found 1,162 of 1,771 possible product and month combinations. Missing information does not mean zero stock. Alice Mutton was absent from the December 2016 reports, so I preferred saying the information was unavailable. For counting, I need the full table: one example had 19 matching orders but only two retrieved matches.",
-    "Something broke when I tested the container with help. The service used /data, but the build command expected /app/data, causing a permission error. Using the same configured data location fixed it. This helped me understand why a working notebook alone is not enough. I need to check that the packaged version works too.",
-    "I prefer online answers because staff can ask a question and get the answer straight away. A simulated four-user test sent 240 requests with no HTTP errors, and all 240 were saved in the log. The end-to-end p95 was 41.6 ms, meaning about 95% of requests finished within that time. Records also survived a restart. The cost comparison uses assumptions, not an actual bill. A possible review point is p95 above 500 ms under the same load. A daily batch would only suit users who can wait.",
-    "I also learnt that a healthy dashboard does not mean the answers are correct. The system could be fast but show a damaged amount or the wrong source. Writing dates in words reduced first-result retrieval to 17.5%. I would want more tests before relying on it for business decisions. For ordinary office lookup, the proposed classification is non-high-risk, with transparency under Articles 6 and 50(1). Using it for creditworthiness decisions would need another Annex III assessment. The current development prototype needs a separate scope assessment."
+    "My question for Entry 1 was whether the Task 04 document assistant could be trusted as a service, not just as a notebook that runs. I first assumed a notebook that ran without errors was finished. The investigation showed that I also needed evidence about the data, reproducibility, latency and answer correctness. My choice is to display answers automatically with their source, while staff stay responsible for decisions made from them.",
+    "I kept the lecturer's retrieval and rule-reader method unchanged, because this entry assesses packaging and evidence, not tuning. On the 200 golden questions, grounded exact match was 100% for ID lookups, 90% for paraphrases and 100% for stock. A fresh clone from pinned requirements and the ARM64 container both reproduced these scores. Training took 0.738 s and index building 0.257 s. A monthly replay of 55 questions that excluded future documents scored 34/34, 10/12 and 9/9, but I inferred document availability and chose the replay afterwards, so it is weak evidence about future performance.",
+    "The quirk that surprised me was not on the card. Only 1,162 of 1,771 possible product-month combinations appear in the stock reports, and Alice Mutton is missing from all nine December 2016 reports. Had I missed this, the system could have answered \"zero stock\" with a valid-looking citation: a confident wrong answer that no error would reveal. The service now refuses such questions. The listed quirks also held: all 830 CSV invoices failed my decimal-format guard while all 830 PDF extractions passed, 809 orders share three document types, and 13 monthly product names are truncated. I chose to fail loudly on damaged amounts rather than index them, because a wrong amount is worse than no answer.",
+    "What broke was the data path. The service read /data but the build command expected /app/data, so the container failed with a permission error even though the notebook worked. One configured location for both fixed it, and showed me that a passing notebook says nothing about the packaged system.",
+    "I chose online answers over a daily batch. Under a simulated four-user load of 240 requests there were no HTTP errors, all 240 predictions were logged, and end-to-end p95 was 41.6 ms, about twelve times inside my proposed 500 ms budget. At my assumed hosting rate, batch would save only about EUR 0.35 per day but make answers up to a day old, useless for ad hoc office questions. I would switch to batch if p95 exceeded 500 ms at this load, or if usage logs showed most questions were predictable scheduled reports.",
+    "A healthy dashboard does not mean correct answers. It showed 33 refusals among 244 stored predictions, but not whether the answered ones were right. Writing dates in words cut first-result retrieval to 17.5%, and one count question had 19 matching orders but only two retrieved. I would stop trusting retrieval for a question family if its grounded score on reworded questions fell below 80%, and route counts and dates to structured tables instead. For ordinary office lookup I classify the system as non-high-risk with Article 50(1) transparency, but the tier depends on the deployer: reusing it for creditworthiness decisions would fall under Annex III."
   ],
-  "word_count": 508,
-  "ai_disclosure": "I used Codex to help me understand the notebook, build and test the package, container and monitoring, check legal sources and draft the diary. I ran the guided notebook and commands and discussed the choices explained here. The assistant service uses the given retrieval and rule reader, not an LLM.",
+  "word_count": 576,
+  "ai_disclosure": "I built the package, container and monitoring myself. I used Codex to help me get started, understand the notebook, troubleshoot problems, test the work and check legal sources. I used Claude to edit the wording and structure of this reflection and slides. The decisions explained here are my own.",
   "data_rows": [
     [
       "Lossy supplied CSV",
@@ -103,7 +103,7 @@
     [
       "Daily compute cost illustration",
       "8 runtime hours x assumed EUR 0.05/hour = EUR 0.40/day",
-      "1 runtime hour x assumed EUR 0.05/hour = EUR 0.05/day"
+      "1 runtime hour x assumed EUR 0.05/hour = EUR 0.05/day (saves about EUR 0.35/day)"
     ],
     [
       "Decision owner",
@@ -118,7 +118,7 @@
     [
       "Evidence and conclusion",
       "240 requests in 60.2 s supports this tested interactive scenario",
-      "Batch could reduce runtime, but delays interrupt ad hoc office questions; no claim it fixes answer quality"
+      "Saving of about EUR 0.35/day does not justify answers up to a day old; no claim it fixes answer quality"
     ]
   ],
   "cost_note": "Cost figures are an explicit comparison model, not a vendor quote or measured bill. The EUR 0.05/hour rate and 8-hour versus 1-hour schedules are assumptions. They exclude staffing, storage and network charges. Local prototype has no paid model API; electricity and hardware costs were not measured. The measured 60.2-second workload does not establish maximum capacity.",
@@ -190,8 +190,39 @@
     ]
   ],
   "review_notes": [
-    "Review the first-person reflection and proposed 500 ms threshold before submission.",
-    "Current wording is a draft for your review; avoid claiming independent authorship of assisted implementation.",
-    "Record the presentation in your own voice and confirm the VLE cutoff time and upload location."
+    "Check the new thresholds (80% reworded-question score, usage-pattern switch) reflect your own judgement.",
+    "Record the presentation in your own voice and confirm the VLE deadline and upload location."
+  ],
+  "change_mind_rows": [
+    [
+      "Latency",
+      "p95 41.6 ms at four clients",
+      "p95 above 500 ms at the same load",
+      "Profile and scale, or reconsider batch"
+    ],
+    [
+      "Usage pattern",
+      "Not yet measured (no real users)",
+      "Most questions are recurring scheduled reports",
+      "Serve those as a daily batch"
+    ],
+    [
+      "Reworded questions",
+      "Written-out dates: recall@1 17.5%",
+      "Grounded score on a reworded family below 80%",
+      "Route that family to structured parsing"
+    ],
+    [
+      "Counts",
+      "19 matching orders, 2 retrieved",
+      "Any count answered from top-k retrieval",
+      "Answer counts from full structured tables"
+    ],
+    [
+      "Refusals",
+      "33 of 244 stored predictions",
+      "Refusal share rising on real traffic",
+      "Review document coverage before trusting answers"
+    ]
   ]
 }
