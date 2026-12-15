@@ -4,3 +4,18 @@ kaggle_handle: ayoubcherguelaine/company-documents-dataset
 n_gold_orders: 40
 n_gold_stock: 40
 k: 5
+
+# --- Entry 2: frozen forward-in-time holdout (written by scripts/freeze_holdout.py)
+holdout:
+  start: '2018-01-01'
+  end: '2018-05-31'
+  path: holdout/holdout-2018.json
+  questions: 1343
+  per_family:
+    id lookup: 785
+    paraphrase: 264
+    stock lookup: 294
+  sha256: be63e9304b126145030306bc120801a60a4cecfaecfc9cf35d8a4842a5913cbf
+  ambiguous_paraphrases_dropped: 6
+  data_sha256: 62571809eecde005a366b889fd6cf9a9469d48cfc24b0fa38bec59197a92f656
+  documents: 2676

@@ -14,3 +14,7 @@ dist/
 
 # Private artifact rendering and validation files
 tmp/
+
+# Entry 2
+reports/run-*-records.csv
+reports/model-params-*.yaml

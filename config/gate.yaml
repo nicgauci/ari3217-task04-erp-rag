@@ -1,0 +1,12 @@
+# Entry 2 CI gate. Decision and reasons: docs/decisions/ADR-0002-gate-metric.md
+# The model is not changed to pass this gate.
+retriever: "BM25 + id/month filter + type routing"   # the notebook's given pipeline
+metric: grounded exact match      # right answer AND a relevant document cited
+max_drop: 0.05                    # notebook spine: fail on a drop of more than 0.05
+# Reference = run forward-holdout-given on the frozen 2018 holdout (1,343 questions).
+# Floor = reference - max_drop, rounded down to two decimals.
+floors:
+  id lookup: 0.95                 # reference 1.000, 95% CI [1.000, 1.000]
+  paraphrase: 0.90                # reference 0.958, 95% CI [0.932, 0.981]
+  stock lookup: 0.88              # reference 0.935, 95% CI [0.905, 0.963]
+  paraphrase, date in words: 0.10 # reference 0.152, 95% CI [0.114, 0.197]; known weakness, gated against falling further

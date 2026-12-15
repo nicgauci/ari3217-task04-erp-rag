@@ -23,7 +23,8 @@ def main():
         with log_path.open("w") as log:
             def run(label, arguments):
                 print(label, flush=True)
-                log.write(f"\n{label}\n"); log.flush()
+                log.write(f"\n{label}\n")
+                log.flush()
                 subprocess.run(arguments, cwd=clone if clone.exists() else ROOT,
                                stdout=log, stderr=subprocess.STDOUT, check=True)
             run("Cloning committed project", ["git", "clone", "--local", str(ROOT), str(clone)])
