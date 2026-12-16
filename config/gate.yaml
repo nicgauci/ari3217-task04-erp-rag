@@ -1,6 +1,6 @@
 # Entry 2 CI gate. Decision and reasons: docs/decisions/ADR-0002-gate-metric.md
 # The model is not changed to pass this gate.
-retriever: "BM25 + id/month filter + type routing"   # the notebook's given pipeline
+retriever: "hybrid (RRF of BM25 + TF-IDF)"   # trial: hybrid search is often recommended
 metric: grounded exact match      # right answer AND a relevant document cited
 max_drop: 0.05                    # notebook spine: fail on a drop of more than 0.05
 # Reference = run forward-holdout-given on the frozen 2018 holdout (1,343 questions).
