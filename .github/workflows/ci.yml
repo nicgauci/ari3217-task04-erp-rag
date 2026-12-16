@@ -25,9 +25,13 @@ jobs:
           path: data
           key: task04-data-${{ hashFiles('config/config.yaml') }}-v1
       - name: Download and extract the public dataset (Kaggle, Apache-2.0)
-        run: make data PYTHON=python
+        run: |
+          set -o pipefail
+          make data PYTHON=python 2>&1 | tee data.log || { tail -n 15 data.log | sed 's/^/::error title=make data::/'; exit 1; }
       - name: make ci (lint, tests, data validation, gate)
-        run: make ci PYTHON=python
+        run: |
+          set -o pipefail
+          make ci PYTHON=python 2>&1 | tee ci.log || { grep -E 'FAIL|Error|error|assert' ci.log | tail -n 15 | sed 's/^/::error title=make ci::/'; exit 1; }
       - name: Keep the gate result
         if: always()
         uses: actions/upload-artifact@v4
