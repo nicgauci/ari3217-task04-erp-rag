@@ -6,7 +6,7 @@
   "My question for Entry 2 was whether the Entry 1 scores hold when the model is tested as it would really be used: on later documents it has never seen, behind a gate that blocks bad changes. I froze every question dated from 1 January 2018 as my holdout: 1,343 questions (785 id lookups, 264 paraphrases, 294 stock lookups), SHA-256 be63e930. Each month is scored on an index holding only documents available by that month's end.",
   "I expected a big drop, but the gap was small. Grounded exact match on a random 30% split was 1.000, 0.972 and 0.962 (id, paraphrase, stock). On the forward holdout it was 1.000, 0.958 and 0.935. The gap is under three points and the intervals overlap. The property behind this is that an order id or ISO date in the question works as a key, and the templates never change over time. The stock drop also appears when I score 2018 questions on the full index, so it is not leakage. Busier 2018 months list 60 to 66 product rows instead of about 50, so the retriever more often reads the wrong category report and refuses.",
   "I rejected two metrics for the gate. Recall@5 was 1.000 on every family for the hybrid retriever, which gets only 21.8% of id-lookup answers right, because the reader only reads the top document. Plain exact match surprised me more: on an index that stopped at December 2017, every 2018 stock answer was 'correct', 294 out of 294. Each of the 77 products shows the same stock figure in every month, so only checking the cited document showed none were grounded. I gate on grounded exact match, with floors 0.05 below the holdout scores: 0.95, 0.90 and 0.88. These sit below the bootstrap lower bounds, so noise does not trip them. One limit: plain BM25 scores 0.943 on paraphrases, so the gate cannot separate it from the given model on that family.",
-  "The gate blocked a change I expected to help. Hybrid search is often recommended, so I switched the configured retriever to the hybrid one. CI failed it on id lookups (0.218) and stock (0.789). I reverted the change instead of lowering the floors, because the floors reflect what staff need, not what a candidate happens to reach.",
+  "The gate blocked a change I expected to help. Hybrid search is often recommended, so I switched the configured retriever to the hybrid one. CI failed it at the gate on id lookups (0.218) and stock (0.796), commit b722466. I reverted the change instead of lowering the floors, because the floors reflect what staff need, not what a candidate happens to reach.",
   "Input drift and the metric did not move together. Shipper-mix PSI stayed under 0.25 in every month with at least 30 orders, while stock accuracy fell to 0.879 in March 2018. Country-mix PSI was above 0.25 in all 23 months, which is noise from about 30 orders over 21 countries, so I dropped it. The signal that did move with the metric was the refusal share: all 32 stock misses were refusals. My alert is a stock refusal share above 0.10 in a month, with a method review if that lasts two months.",
   "What my monitoring would have missed is worse. An index that is not refreshed still answered 98.6% of the 2018 questions, wrongly but with a citation, and refusals would not show that. So the index is rebuilt monthly and re-gated. Only I may promote the champion alias, while the engineer on call may roll it back without asking, as in the v1 to v2 to v1 drill."
  ],
@@ -87,8 +87,8 @@
   ]
  ],
  "ci_links": {
-  "failing": "ADD LINK: GitHub Actions run with retriever switched to hybrid (fails at the gate)",
-  "passing": "ADD LINK: GitHub Actions run on the reverted commit (passes)"
+  "failing": "https://github.com/nicgauci/ari3217-task04-erp-rag/actions/runs/49783610721 (commit b722466: hybrid retriever; GATE FAILED on id lookup 0.218 and stock lookup 0.796)",
+  "passing": "https://github.com/nicgauci/ari3217-task04-erp-rag/actions/runs/49783950289 (commit 95f8732: hybrid trial reverted; all four steps pass). First passing run: https://github.com/nicgauci/ari3217-task04-erp-rag/actions/runs/49783112793 (commit e2e357d)"
  },
  "policy_rows": [
   [
@@ -162,6 +162,12 @@
    "Policy and model card",
    "docs/decisions/ADR-0003-registry-and-monitoring-policy.md; docs/model-card.md",
    "08bdc41"
+  ],
+  [
+   "E7",
+   "GitHub Actions runs: fail b722466, pass 95f8732",
+   "https://github.com/nicgauci/ari3217-task04-erp-rag/actions",
+   "95f8732"
   ]
  ]
 }

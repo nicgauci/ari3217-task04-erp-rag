@@ -86,7 +86,7 @@ heading('Evidence and references')
 para('Every number traces to an MLflow run in mlflow.db (experiment entry2-honest-gate) and to the commits below. Data SHA-256 62571809; holdout SHA-256 be63e930 (full values in config/config.yaml).')
 table(['Ref', 'Evidence', 'Path', 'Commit'], c['sources'], [.4, 1.75, 3.8, .92], 8.6)
 para('Evaluation limits', 'Heading 2')
-para('Document availability dates are inferred from printed dates, not recorded publication times. The holdout window was chosen after Entry 1, but it was frozen before the gate metric and floors were chosen, and the model has not been changed. The data is synthetic, with one template per document type. Questions come from the notebook templates, so they speak the template language (Trap 4); only the date-in-words family tests rewording.')
+para('Document availability dates are inferred from printed dates, not recorded publication times. The holdout window was chosen after Entry 1, but it was frozen before the gate metric and floors were chosen, and the model has not been changed. The data is synthetic, with one template per document type. Retrieval near-ties order differently on Apple ARM and Linux x86: one of 40 date-in-words questions (0.175 Mac, 0.200 CI) and about two of 294 hybrid stock questions (0.789 Mac, 0.796 CI); gate results are the same on both. Questions come from the notebook templates, so they speak the template language (Trap 4); only the date-in-words family tests rewording.')
 for border in list(doc.styles.element.iter(qn('w:pBdr'))) + list(doc.element.iter(qn('w:pBdr'))):
     border.getparent().remove(border)
 path = o / 'ARI3217-Entry-2.docx'; doc.save(path)

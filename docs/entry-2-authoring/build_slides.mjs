@@ -35,7 +35,7 @@ s=slide('3  The gate on every push','config/gate.yaml · ADR-0002 · .github/wor
 text(s,'make ci  =  lint  →  tests  →  data validation  →  gate',65,135,1140,50,26,true,blue);
 table(s,[['Family','Given [95% CI]','Baselines (BM25 raw / constant)','Floor'],['id lookup','1.000 [1.000, 1.000]','0.010 / 0.157','0.95'],['paraphrase','0.958 [0.932, 0.981]','0.943 / 0.428','0.90'],['stock lookup','0.935 [0.905, 0.963]','0.813 / 0.075','0.88'],['date in words','0.152 [0.114, 0.197]','known weakness','0.10']],205,290,[260,320,420,170]);
 text(s,'Floor = holdout score − 0.05, below each lower bound, so noise does not trip it.',65,510,1140,40,20,true);
-text(s,'Switching to the hybrid retriever FAILED (id 0.218, stock 0.789) → reverted, floors unchanged.\nFailing and passing GitHub Actions runs: links in the diary.',65,560,1140,80,19,false,red);
+text(s,'Hybrid retriever FAILED at the gate (id 0.218, stock 0.796): run 49783610721, commit b722466.\nReverted, floors unchanged → passing run 49783950289, commit 95f8732.',65,560,1140,80,19,false,red);
 note(s,"make ci runs lint, tests, data validation and the gate, in that order, on every push. Each floor is the holdout score minus 0.05, below the lower bound, so noise does not trip it. Hybrid search is often recommended, so I tried it. The gate failed it, and I reverted instead of lowering the floors.");
 
 s=slide('4  Tracked, registered, rolled back','MLflow experiment entry2-honest-gate (mlflow.db). reports/entry2-runs.json; reports/registry-history.json; ADR-0003.');
