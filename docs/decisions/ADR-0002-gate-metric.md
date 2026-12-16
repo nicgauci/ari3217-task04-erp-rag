@@ -61,3 +61,12 @@ a key. The id-lookup floor is what rejects that baseline.
 If the given pipeline ever fails this gate, the model is not changed. I either rebuild
 the index on a window justified before scoring, or I argue for a different threshold in
 a new ADR.
+
+## Reproducibility note (16 December 2026)
+
+The first GitHub Actions run (Linux x86) reproduced every grounded score, but the
+written-out-date recall@1 was 0.200, not the 0.175 measured on the Mac (Apple ARM).
+One of the 40 reworded questions has its top two documents tied at 532.9388, and the
+two platforms order that tie differently. The 0.10 floor and the 0.05 margins are wider
+than one question, so the gate result does not depend on the platform. The reproduction
+test now allows a difference of exactly one question.

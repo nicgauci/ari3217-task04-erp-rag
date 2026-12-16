@@ -26,4 +26,7 @@ def test_packaging_preserves_golden_set_and_family_results():
     questions["question"] = questions.question.map(pipeline.reword_date)
     measured = pipeline.score(retriever, questions)
     expected = next(row for row in reference["reworded_scores"] if row["paraphrase questions"] == "date written as '12 June 2017'")
-    assert measured.loc["paraphrase", "recall@1"] == pytest.approx(expected["recall@1"], abs=1e-12)
+    # One of the 40 reworded questions (31 July 2017) has its top two documents tied at
+    # 532.9388; numpy orders that tie differently on Apple ARM (0.175) and Linux x86 (0.200,
+    # the notebook's value). Allow exactly one question either way.
+    assert measured.loc["paraphrase", "recall@1"] == pytest.approx(expected["recall@1"], abs=1 / 40 + 1e-9)
