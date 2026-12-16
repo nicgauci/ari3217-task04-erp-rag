@@ -4,7 +4,7 @@
 - **Champion:** version 1, index through 2017-12-31
 - **Source run:** `forward-holdout-given` (`318f7d933c754aaf8564ae2b84e53b7c`), commit `36e69c9`
 - **Owner:** Nic Gauci
-- **Card version:** 1.0, before peer review
+- **Card version:** 1.1, after peer review (16 December 2026)
 
 ## In one line (for a manager)
 
@@ -87,6 +87,26 @@ Brackets are 95 % bootstrap intervals.
 - **Labelled monthly sample.** Alert when it falls below the gate floors.
 - **Ship-country PSI is not used.** It is above 0.25 every month from sampling noise alone.
 
+## Governance and accountability (added after peer review)
+
+A passing CI run is a technical check. It does not decide anything on its own; a named
+person approves every change.
+
+| Change | Who approves | What they must check first |
+|---|---|---|
+| Promote a version to `champion` | Model owner (Nic Gauci) | A passing GitHub Actions `make ci` run for that commit; the MLflow source run; that the version's index window was justified before scoring |
+| Change the dataset, the holdout or its fingerprints | Model owner, through a new ADR in `docs/decisions/` | Why the change is needed; the old and new fingerprints; that the model was not tuned to pass the gate |
+| Change the configuration or the gate floors (`config/*.yaml`) | Model owner, through a new ADR | The effect of the change on every family, with bootstrap intervals, before it merges |
+| Roll back `champion` | Engineer on call, no approval needed | The reason is recorded in `reports/registry-history.json` and the owner is told the same day |
+| Use the assistant for a new purpose (for example credit decisions) | Not allowed under this card | A new card, a new risk classification (Entry 1) and a new ADR |
+
+**Impact review.** The model owner reviews the effect of every approved change. They
+compare the monthly monitoring signals before and after, and they record the result in
+the ADR. If the assistant is deployed in a company, the deployer names a business owner
+(for example the finance operations lead), and that person countersigns promotions and
+new uses. In this student project the owner and the reviewer are the same person, and
+that is a limitation.
+
 ## Rollback (for the engineer on call)
 
 1. Check the current champion:
@@ -100,6 +120,11 @@ Rollback needs no approval. Promotion needs a passing GitHub Actions `make ci` r
 
 ## Peer review
 
-To be completed after swapping cards with another student. Record the reviewer, the
-reader they found worst served (manager, regulator or engineer on call), and the one
-change made.
+- **Reviewer:** another ARI3217 student, on 16 December 2026.
+- **Reader served worst before review:** the regulator. The card named an owner but not
+  who approves promotions, data or configuration changes, or who reviews their impact.
+  "Passing CI alone does not establish human accountability."
+- **Change made:** added the "Governance and accountability" section above.
+- **Also noted, not changed:** the monitoring thresholds are monthly rather than
+  immediate. This fits monthly index refreshes, but it is a limitation for incidents
+  within a month.

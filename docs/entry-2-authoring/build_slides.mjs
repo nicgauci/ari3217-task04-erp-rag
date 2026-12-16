@@ -63,9 +63,9 @@ note(s,"So I alert on a stock refusal share above 0.10, which needs no labels, a
 s=slide('7  The model card and the peer review','docs/model-card.md, attached to erp-doc-assistant v1 (version description and run artifact).');
 text(s,'One card, three readers',65,135,1140,50,26,true,blue);
 table(s,[['Reader','What the card gives them'],['Manager','One-line scope: single-fact lookups with a source; not counts or decisions about people'],['Regulator','Data provenance and fingerprints, intended use, limits, who may promote'],['Engineer on call','Alerts, and rollback commands that need no approval']],195,260,[300,870]);
-text(s,'After peer review: ADD reader worst served and the one change made.',65,490,1140,60,22,true,red);
-text(s,'Card covers intended use, data, metrics, limitations, monitoring and rollback.',65,570,1140,45,19,false,muted);
-note(s,"The card is attached to version one and is written for a manager, a regulator and the engineer on call. ADD AFTER PEER REVIEW: which reader it served worst, and the one change I made.");
+text(s,'Peer review: the regulator was served worst. CI is not accountability.\nChange: a governance section naming who approves each kind of change.',65,480,1140,80,21,true,red);
+text(s,'Card v1.1 covers intended use, data, metrics, limitations, monitoring, governance and rollback.',65,580,1140,45,19,false,muted);
+note(s,"The card is attached to version one and written for a manager, a regulator and the engineer on call. My reviewer said it served the regulator worst: it named me as owner, but not who approves promotions or changes to the data and config. A passing CI run is not human accountability, so I added a governance section that says who approves each kind of change.");
 
 s=slide('Evidence','Every number traces to an MLflow run in mlflow.db and to the commits below.');
 table(s,[['Evidence','Path','Commit'],...c.sources.map(r=>[r[1],r[2],r[3]])],135,440,[330,700,140],15);
@@ -73,6 +73,6 @@ text(s,'AI assistance: Claude helped write and test the scripts and edit wording
 note(s,"Every number here traces to an MLflow run and a commit listed in the diary.");
 
 await fs.writeFile(path.join(tmp,'speaker-notes.json'),JSON.stringify(notes,null,2));
-await fs.writeFile(path.join(out,'Recording-guide.txt'),'RECORDING GUIDE, ENTRY 2: REVIEW AND USE YOUR OWN VOICE\nTarget: under 5 minutes. Fill in the peer-review part of slide 8 first.\n\n'+notes.map(n=>`SLIDE ${n.slide}\n${n.text}`).join('\n\n')+'\n\nBefore submission: rephrase anything that does not sound like you, record in your own voice, keep it under 5:00, and explain the reasons rather than reading the numbers off the slides.\n');
+await fs.writeFile(path.join(out,'Recording-guide.txt'),'RECORDING GUIDE, ENTRY 2: REVIEW AND USE YOUR OWN VOICE\nTarget: under 5 minutes. \n'+notes.map(n=>`SLIDE ${n.slide}\n${n.text}`).join('\n\n')+'\n\nBefore submission: rephrase anything that does not sound like you, record in your own voice, keep it under 5:00, and explain the reasons rather than reading the numbers off the slides.\n');
 await(await PresentationFile.exportPptx(p)).save(path.join(out,'ARI3217-Entry-2-slides.pptx'));
 console.log('saved slides');

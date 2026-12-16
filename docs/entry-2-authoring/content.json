@@ -119,11 +119,11 @@
   ],
   [
    "Card",
-   "docs/model-card.md, attached as the version description and as a run artifact"
+   "docs/model-card.md v1.1, attached as the v1 version description and as a run artifact"
   ],
   [
    "Change after peer review",
-   "ADD AFTER PEER REVIEW: reviewer, reader worst served (manager, regulator or engineer on call), and the one change made"
+   "Reviewer (another ARI3217 student) found the regulator worst served: an owner was named, but not who approves promotions, data or configuration changes. I added a governance and accountability section: the owner approves promotions and every data, holdout, config or floor change through an ADR; the engineer on call may only roll back; a deployer's business owner countersigns in a real deployment (card v1.1)."
   ]
  ],
  "sources": [

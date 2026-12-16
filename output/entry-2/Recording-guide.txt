@@ -1,6 +1,5 @@
 RECORDING GUIDE, ENTRY 2: REVIEW AND USE YOUR OWN VOICE
-Target: under 5 minutes. Fill in the peer-review part of slide 8 first.
-
+Target: under 5 minutes. 
 SLIDE 1
 In Entry 1 the assistant ran as a service. Here I asked whether its scores hold on later documents it has not seen, behind a gate on every push, with a registry I can roll back.
 
@@ -23,7 +22,7 @@ SLIDE 7
 So I alert on a stock refusal share above 0.10, which needs no labels, and rebuild the index monthly before re-gating. What monitoring would have missed: a stale index still answered 98.6 percent of 2018 questions, wrongly, but with a citation.
 
 SLIDE 8
-The card is attached to version one and is written for a manager, a regulator and the engineer on call. ADD AFTER PEER REVIEW: which reader it served worst, and the one change I made.
+The card is attached to version one and written for a manager, a regulator and the engineer on call. My reviewer said it served the regulator worst: it named me as owner, but not who approves promotions or changes to the data and config. A passing CI run is not human accountability, so I added a governance section that says who approves each kind of change.
 
 SLIDE 9
 Every number here traces to an MLflow run and a commit listed in the diary.
