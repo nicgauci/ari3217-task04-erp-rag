@@ -18,3 +18,7 @@ tmp/
 # Entry 2
 reports/run-*-records.csv
 reports/model-params-*.yaml
+
+# Local video recordings (too large for git)
+output/**/*.mov
+output/**/*.mp4

@@ -1,0 +1,31 @@
+RECORDING GUIDE, ENTRY 2: REVIEW AND USE YOUR OWN VOICE
+Target: under 5 minutes. Fill in the peer-review part of slide 8 first.
+
+SLIDE 1
+In Entry 1 the assistant ran as a service. Here I asked whether its scores hold on later documents it has not seen, behind a gate on every push, with a registry I can roll back.
+
+SLIDE 2
+I froze every question from January 2018 onwards: 1,343 questions, with the start date and SHA-256 in the config. I expected a big drop, but the forward split was under three points lower and the intervals overlap. An order id or ISO date works as a key and the templates never change. The stock dip is not leakage: busier months have more products per report, so more refusals.
+
+SLIDE 3
+Recall at five gave the hybrid retriever a perfect score, though it gets only 22 percent of id answers right. Exact match surprised me more: on an index that stopped in December 2017, every 2018 stock answer was right by luck, because each product shows the same stock every month. Only grounded exact match checks the cited document, so that is my gate metric.
+
+SLIDE 4
+make ci runs lint, tests, data validation and the gate, in that order, on every push. Each floor is the holdout score minus 0.05, below the lower bound, so noise does not trip it. Hybrid search is often recommended, so I tried it. The gate failed it, and I reverted instead of lowering the floors.
+
+SLIDE 5
+Every run logs parameters, metrics, the commit and the data and holdout fingerprints. Version one is the model as of January 2018, version two has a refreshed index. I moved champion from one to two and rolled back. Only I may promote, after a passing CI run; the engineer on call may roll back without asking.
+
+SLIDE 6
+Drift and the metric did not move together. Shipper PSI stayed under 0.25 in every full month while stock fell to 0.879 in March 2018. Country PSI alarmed every month, which is just noise from small samples, so I dropped it. What did move with the metric was refusals: every stock miss was one.
+
+SLIDE 7
+So I alert on a stock refusal share above 0.10, which needs no labels, and rebuild the index monthly before re-gating. What monitoring would have missed: a stale index still answered 98.6 percent of 2018 questions, wrongly, but with a citation.
+
+SLIDE 8
+The card is attached to version one and is written for a manager, a regulator and the engineer on call. ADD AFTER PEER REVIEW: which reader it served worst, and the one change I made.
+
+SLIDE 9
+Every number here traces to an MLflow run and a commit listed in the diary.
+
+Before submission: rephrase anything that does not sound like you, record in your own voice, keep it under 5:00, and explain the reasons rather than reading the numbers off the slides.

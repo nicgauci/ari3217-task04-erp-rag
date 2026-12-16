@@ -1,0 +1,167 @@
+{
+ "title": "Reflective Diary Entry 2: The honest gate and the registered model",
+ "author": "Nic Gauci",
+ "subtitle": "ARI3217   Task 04 document assistant   Sessions 05 to 06   December 2026",
+ "reflection": [
+  "My question for Entry 2 was whether the Entry 1 scores hold when the model is tested as it would really be used: on later documents it has never seen, behind a gate that blocks bad changes. I froze every question dated from 1 January 2018 as my holdout: 1,343 questions (785 id lookups, 264 paraphrases, 294 stock lookups), SHA-256 be63e930. Each month is scored on an index holding only documents available by that month's end.",
+  "I expected a big drop, but the gap was small. Grounded exact match on a random 30% split was 1.000, 0.972 and 0.962 (id, paraphrase, stock). On the forward holdout it was 1.000, 0.958 and 0.935. The gap is under three points and the intervals overlap. The property behind this is that an order id or ISO date in the question works as a key, and the templates never change over time. The stock drop also appears when I score 2018 questions on the full index, so it is not leakage. Busier 2018 months list 60 to 66 product rows instead of about 50, so the retriever more often reads the wrong category report and refuses.",
+  "I rejected two metrics for the gate. Recall@5 was 1.000 on every family for the hybrid retriever, which gets only 21.8% of id-lookup answers right, because the reader only reads the top document. Plain exact match surprised me more: on an index that stopped at December 2017, every 2018 stock answer was 'correct', 294 out of 294. Each of the 77 products shows the same stock figure in every month, so only checking the cited document showed none were grounded. I gate on grounded exact match, with floors 0.05 below the holdout scores: 0.95, 0.90 and 0.88. These sit below the bootstrap lower bounds, so noise does not trip them. One limit: plain BM25 scores 0.943 on paraphrases, so the gate cannot separate it from the given model on that family.",
+  "The gate blocked a change I expected to help. Hybrid search is often recommended, so I switched the configured retriever to the hybrid one. CI failed it on id lookups (0.218) and stock (0.789). I reverted the change instead of lowering the floors, because the floors reflect what staff need, not what a candidate happens to reach.",
+  "Input drift and the metric did not move together. Shipper-mix PSI stayed under 0.25 in every month with at least 30 orders, while stock accuracy fell to 0.879 in March 2018. Country-mix PSI was above 0.25 in all 23 months, which is noise from about 30 orders over 21 countries, so I dropped it. The signal that did move with the metric was the refusal share: all 32 stock misses were refusals. My alert is a stock refusal share above 0.10 in a month, with a method review if that lasts two months.",
+  "What my monitoring would have missed is worse. An index that is not refreshed still answered 98.6% of the 2018 questions, wrongly but with a citation, and refusals would not show that. So the index is rebuilt monthly and re-gated. Only I may promote the champion alias, while the engineer on call may roll it back without asking, as in the v1 to v2 to v1 drill."
+ ],
+ "ai_disclosure": "I used Claude to help write and test the scripts for the holdout, gate, MLflow tracking and drift backtest, and to edit the wording of this entry and the slides. The choices of split, metric, floors and alerts, and the reasoning here, are my own.",
+ "split_rows": [
+  [
+   "Random 30% of questions, index of all documents",
+   "62bf57a43c154b32b7479836e7fe9f7c",
+   "1.000",
+   "0.972 [0.947, 0.988]",
+   "0.962 [0.941, 0.982]",
+   "1.000"
+  ],
+  [
+   "Forward: frozen 2018 holdout, monthly index with no future documents",
+   "318f7d933c754aaf8564ae2b84e53b7c",
+   "1.000",
+   "0.958 [0.932, 0.981]",
+   "0.935 [0.905, 0.963]",
+   "1.000"
+  ],
+  [
+   "Same 2018 questions on the full index (not an honest score)",
+   "ecbbf0df6a304bd591949ec5af9c21e7",
+   "1.000",
+   "0.955",
+   "0.932",
+   "n/a"
+  ]
+ ],
+ "metric_rows": [
+  [
+   "Grounded exact match (chosen)",
+   "1.000 / 0.958 / 0.935",
+   "0.218 / 0.958 / 0.789",
+   "0.010 / 0.943 / 0.813",
+   "Blocks the hybrid candidate"
+  ],
+  [
+   "Exact match (rejected)",
+   "1.000 / 0.977 / 0.935",
+   "0.218 / 0.977 / 0.820",
+   "0.010 / 0.962 / 0.861",
+   "Stale index: stock 294/294 'correct'"
+  ],
+  [
+   "Recall@5 (rejected)",
+   "1.000 / 1.000 / 1.000",
+   "1.000 / 1.000 / 1.000",
+   "0.353 / 1.000 / 1.000",
+   "Passes the hybrid candidate"
+  ]
+ ],
+ "gate_rows": [
+  [
+   "id lookup",
+   "1.000 [1.000, 1.000]",
+   "0.010 (BM25 raw) / 0.157 (constant)",
+   "0.95"
+  ],
+  [
+   "paraphrase",
+   "0.958 [0.932, 0.981]",
+   "0.943 (BM25 raw) / 0.428 (constant)",
+   "0.90"
+  ],
+  [
+   "stock lookup",
+   "0.935 [0.905, 0.963]",
+   "0.813 (BM25 raw) / 0.075 (constant)",
+   "0.88"
+  ],
+  [
+   "paraphrase, date in words",
+   "0.152 [0.114, 0.197]",
+   "known weakness",
+   "0.10"
+  ]
+ ],
+ "ci_links": {
+  "failing": "ADD LINK: GitHub Actions run with retriever switched to hybrid (fails at the gate)",
+  "passing": "ADD LINK: GitHub Actions run on the reverted commit (passes)"
+ },
+ "policy_rows": [
+  [
+   "Input-drift alert",
+   "Shipper-mix PSI > 0.25, only in months with at least 30 orders",
+   "Max 0.264, in May 2018, a partial month with 14 orders; no full month above 0.25"
+  ],
+  [
+   "Metric alert (no labels)",
+   "Stock refusal share > 0.10 in a month",
+   "All 32 stock misses were refusals; above 0.10 in Jul 2017, Feb 2018 and Mar 2018"
+  ],
+  [
+   "Retraining trigger",
+   "Rebuild the index monthly and re-run the gate; method review if refusal share > 0.10 for two months, or any family below its floor",
+   "Would have fired in March 2018; a stale index answered 98.6% of 2018 questions wrongly"
+  ],
+  [
+   "Who moves champion",
+   "Promote: model owner (me), after a passing CI run. Roll back: engineer on call, no approval, reason recorded",
+   "Drill: v1 to v2 to v1 (reports/registry-history.json)"
+  ]
+ ],
+ "model_card_rows": [
+  [
+   "Registered version",
+   "erp-doc-assistant v1 (alias champion), source run 318f7d93, commit 36e69c9; local MLflow UI: http://127.0.0.1:5000/#/models/erp-doc-assistant/versions/1"
+  ],
+  [
+   "Card",
+   "docs/model-card.md, attached as the version description and as a run artifact"
+  ],
+  [
+   "Change after peer review",
+   "ADD AFTER PEER REVIEW: reviewer, reader worst served (manager, regulator or engineer on call), and the one change made"
+  ]
+ ],
+ "sources": [
+  [
+   "E1",
+   "Frozen holdout and fingerprints",
+   "config/config.yaml; holdout/holdout-2018.json",
+   "36e69c9"
+  ],
+  [
+   "E2",
+   "Gate floors and decision",
+   "config/gate.yaml; docs/decisions/ADR-0002-gate-metric.md",
+   "36e69c9"
+  ],
+  [
+   "E3",
+   "MLflow runs and registry",
+   "mlflow.db; reports/entry2-runs.json; reports/registry-history.json",
+   "08bdc41"
+  ],
+  [
+   "E4",
+   "Drift backtest (run f9e855e4)",
+   "reports/drift-summary.json; reports/figures/drift-vs-metric.png",
+   "08bdc41"
+  ],
+  [
+   "E5",
+   "Stale-index check",
+   "reports/stale-index-check.json",
+   "08bdc41"
+  ],
+  [
+   "E6",
+   "Policy and model card",
+   "docs/decisions/ADR-0003-registry-and-monitoring-policy.md; docs/model-card.md",
+   "08bdc41"
+  ]
+ ]
+}
