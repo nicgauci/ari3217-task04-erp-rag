@@ -3,14 +3,15 @@
  "author": "Nic Gauci",
  "subtitle": "ARI3217   Task 04 document assistant   Sessions 05 to 06   December 2026",
  "reflection": [
-  "My question for Entry 2 was whether the Entry 1 scores hold when the model is tested as it would really be used: on later documents it has never seen, behind a gate that blocks bad changes. I froze every question dated from 1 January 2018 as my holdout: 1,343 questions (785 id lookups, 264 paraphrases, 294 stock lookups), SHA-256 be63e930. Each month is scored on an index holding only documents available by that month's end.",
-  "I expected a big drop, but the gap was small. Grounded exact match on a random 30% split was 1.000, 0.972 and 0.962 (id, paraphrase, stock). On the forward holdout it was 1.000, 0.958 and 0.935. The gap is under three points and the intervals overlap. The property behind this is that an order id or ISO date in the question works as a key, and the templates never change over time. The stock drop also appears when I score 2018 questions on the full index, so it is not leakage. Busier 2018 months list 60 to 66 product rows instead of about 50, so the retriever more often reads the wrong category report and refuses.",
-  "I rejected two metrics for the gate. Recall@5 was 1.000 on every family for the hybrid retriever, which gets only 21.8% of id-lookup answers right, because the reader only reads the top document. Plain exact match surprised me more: on an index that stopped at December 2017, every 2018 stock answer was 'correct', 294 out of 294. Each of the 77 products shows the same stock figure in every month, so only checking the cited document showed none were grounded. I gate on grounded exact match, with floors 0.05 below the holdout scores: 0.95, 0.90 and 0.88. These sit below the bootstrap lower bounds, so noise does not trip them. One limit: plain BM25 scores 0.943 on paraphrases, so the gate cannot separate it from the given model on that family.",
-  "The gate blocked a change I expected to help. Hybrid search is often recommended, so I switched the configured retriever to the hybrid one. CI failed it at the gate on id lookups (0.218) and stock (0.796), commit b722466. I reverted the change instead of lowering the floors, because the floors reflect what staff need, not what a candidate happens to reach.",
-  "Input drift and the metric did not move together. Shipper-mix PSI stayed under 0.25 in every month with at least 30 orders, while stock accuracy fell to 0.879 in March 2018. Country-mix PSI was above 0.25 in all 23 months, which is noise from about 30 orders over 21 countries, so I dropped it. The signal that did move with the metric was the refusal share: all 32 stock misses were refusals. My alert is a stock refusal share above 0.10 in a month, with a method review if that lasts two months.",
-  "What my monitoring would have missed is worse. An index that is not refreshed still answered 98.6% of the 2018 questions, wrongly but with a citation, and refusals would not show that. So the index is rebuilt monthly and re-gated. Only I may promote the champion alias, while the engineer on call may roll it back without asking, as in the v1 to v2 to v1 drill."
+  "My question for Entry 2 was whether the Entry 1 scores hold when the model is tested as it would really be used: on later documents it has never seen, behind a gate that blocks bad changes. I froze every question dated from 1 January 2018 as my holdout, 1,343 questions (SHA-256 be63e930), before choosing any gate metric. Each month is scored on an index holding only documents available by that month's end.",
+  "I expected forward-in-time scores to drop clearly, because that is what the course warns about. They did not. Grounded exact match went from 1.000, 0.972 and 0.962 (id, paraphrase, stock) on a random split to 1.000, 0.958 and 0.935 forward, under three points with overlapping intervals. The property behind this is that an order id or ISO date in the question works as a key, and the templates never change. The stock dip is not leakage either: it also appears on the full index, because busier 2018 months list 60 to 66 product rows instead of about 50, so the reader refuses more often.",
+  "Choosing the metric taught me the most. Recall@5 scored the hybrid retriever 1.000 everywhere, although it answers only 21.8% of id lookups correctly, because the reader only reads the top document. Plain exact match was worse: on an index that stopped at December 2017, all 294 stock answers for 2018 were 'correct', because every product shows the same stock in every month. Only checking the citation exposed this. I gate on grounded exact match, with floors 0.05 below the holdout scores (0.95, 0.90, 0.88), under the bootstrap lower bounds. The weak spot is paraphrases: plain BM25 scores 0.943, and with dates in words both fall to about 0.15, so query understanding only earns its place on id lookups.",
+  "I also wanted to know whether the gate would stop a change that sounds like an improvement. Hybrid search is widely recommended, and I half expected it to help paraphrases. It did not change them, but CI failed it at the gate on id lookups (0.218) and stock (0.796). I reverted it rather than lowering the floors, because the floors describe what staff need.",
+  "Drift and the metric did not move together. Shipper-mix PSI stayed under 0.25 in every month with at least 30 orders, while stock accuracy fell to 0.879 in March 2018. Country-mix PSI exceeded 0.25 every month, which is noise from small samples, so I dropped it. All 32 stock misses were refusals, so I alert when the stock refusal share passes 0.10.",
+  "The peer review found that my model card served the regulator worst: it named an owner, but nobody who approves changes. I had treated a passing CI run as approval, and it is not, so the card now names who approves each kind of change.",
+  "My monitoring would still miss the worst failure: an index that is not refreshed answered 98.6% of 2018 questions, wrongly but with a citation. So the index is rebuilt monthly and re-gated before promotion. If a labelled monthly sample fell below a floor while refusals stayed under 0.10, I would stop trusting refusals as the alert."
  ],
- "ai_disclosure": "I used Claude to help write and test the scripts for the holdout, gate, MLflow tracking and drift backtest, and to edit the wording of this entry and the slides. The choices of split, metric, floors and alerts, and the reasoning here, are my own.",
+ "ai_disclosure": "I used Claude to help write and test the scripts for the holdout, gate, MLflow tracking and drift backtest, and to edit my wording. The choices of split, metric, floors and alerts, and the reasoning here, are my own.",
  "split_rows": [
   [
    "Random 30% of questions, index of all documents",
@@ -81,8 +82,8 @@
   ],
   [
    "paraphrase, date in words",
-   "0.152 [0.114, 0.197]",
-   "known weakness",
+   "0.152 [0.114, 0.197] (run eae41d7d)",
+   "0.148 [0.110, 0.193] (BM25 raw, run 145c8530)",
    "0.10"
   ]
  ],
@@ -156,6 +157,12 @@
    "Stale-index check",
    "reports/stale-index-check.json",
    "08bdc41"
+  ],
+  [
+   "E6b",
+   "Date-in-words: given vs BM25 raw",
+   "MLflow runs eae41d7d, 145c8530; scripts/date_words_baseline.py",
+   "b27b245"
   ],
   [
    "E6",

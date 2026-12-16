@@ -4,13 +4,13 @@ SLIDE 1
 In Entry 1 the assistant ran as a service. Here I asked whether its scores hold on later documents it has not seen, behind a gate on every push, with a registry I can roll back.
 
 SLIDE 2
-I froze every question from January 2018 onwards: 1,343 questions, with the start date and SHA-256 in the config. I expected a big drop, but the forward split was under three points lower and the intervals overlap. An order id or ISO date works as a key and the templates never change. The stock dip is not leakage: busier months have more products per report, so more refusals.
+I froze every question from January 2018 onwards, before choosing any metric. I expected a clear drop forward in time, because the course warns about it, but it was under three points and the intervals overlap. An order id or ISO date works as a key, and the templates never change. The stock dip is not leakage: busier months have more products per report, so more refusals.
 
 SLIDE 3
-Recall at five gave the hybrid retriever a perfect score, though it gets only 22 percent of id answers right. Exact match surprised me more: on an index that stopped in December 2017, every 2018 stock answer was right by luck, because each product shows the same stock every month. Only grounded exact match checks the cited document, so that is my gate metric.
+Choosing the metric taught me the most. Recall at five gave the hybrid retriever a perfect score, though it gets only 22 percent of id answers right. Exact match was worse: on an index that stopped in December 2017, every 2018 stock answer looked right, because each product shows the same stock every month. Only checking the citation exposes that. The weak spot is paraphrases, where plain BM25 is just as good.
 
 SLIDE 4
-make ci runs lint, tests, data validation and the gate, in that order, on every push. Each floor is the holdout score minus 0.05, below the lower bound, so noise does not trip it. Hybrid search is often recommended, so I tried it. The gate failed it, and I reverted instead of lowering the floors.
+make ci runs lint, tests, data validation and the gate, in that order, on every push. Each floor is the holdout score minus 0.05, below the lower bound, so noise does not trip it. I wanted to see whether the gate would stop a change that sounds like an improvement, so I tried hybrid search. Paraphrases did not change, but id and stock fell, and CI failed at the gate. I reverted rather than lower the floors.
 
 SLIDE 5
 Every run logs parameters, metrics, the commit and the data and holdout fingerprints. Version one is the model as of January 2018, version two has a refreshed index. I moved champion from one to two and rolled back. Only I may promote, after a passing CI run; the engineer on call may roll back without asking.
@@ -19,10 +19,10 @@ SLIDE 6
 Drift and the metric did not move together. Shipper PSI stayed under 0.25 in every full month while stock fell to 0.879 in March 2018. Country PSI alarmed every month, which is just noise from small samples, so I dropped it. What did move with the metric was refusals: every stock miss was one.
 
 SLIDE 7
-So I alert on a stock refusal share above 0.10, which needs no labels, and rebuild the index monthly before re-gating. What monitoring would have missed: a stale index still answered 98.6 percent of 2018 questions, wrongly, but with a citation.
+So I alert on a stock refusal share above 0.10, which needs no labels, and rebuild the index monthly before re-gating. But a stale index still answered 98.6 percent of 2018 questions, wrongly, with a citation. If a labelled sample ever fell below a floor while refusals stayed low, I would stop trusting refusals as the alert.
 
 SLIDE 8
-The card is attached to version one and written for a manager, a regulator and the engineer on call. My reviewer said it served the regulator worst: it named me as owner, but not who approves promotions or changes to the data and config. A passing CI run is not human accountability, so I added a governance section that says who approves each kind of change.
+My reviewer said the card served the regulator worst: it named me as owner, but not who approves changes. I had treated a passing CI run as approval, and it is not, so the card now says who approves each kind of change.
 
 SLIDE 9
 Every number here traces to an MLflow run and a commit listed in the diary.
