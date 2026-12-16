@@ -26,6 +26,25 @@ The local activation script has been corrected to quote this folder's spaces.
 The thin-client notebook is `notebooks/04_erp_document_rag.client.ipynb`: select
 the Task 04 venv kernel and run its three code cells from the top. It imports the
 installed package, displays family scores and runs one invoice-total example.
+## Entry 2: honest holdout, CI gate, registry and monitoring
+
+```sh
+make data      # download (Kaggle, Apache-2.0) and extract the PDFs once
+make ci        # lint -> tests -> data validation -> gate, in that order (also run by GitHub Actions)
+make track     # MLflow runs + registry (sqlite:///mlflow.db, artifacts in mlartifacts/)
+make drift     # monthly drift-vs-metric backtest and figure
+.venv/bin/mlflow ui --backend-store-uri sqlite:///mlflow.db   # browse runs and the registry
+```
+
+- Holdout: `holdout/holdout-2018.json`, 1,343 questions from 2018-01-01; start date and
+  SHA-256 in `config/config.yaml` (ADR-0001).
+- Gate: grounded exact match per family, floors in `config/gate.yaml` (ADR-0002).
+- Registry: `erp-doc-assistant`, `champion` alias, rollback history in
+  `reports/registry-history.json`; policy in ADR-0003. Model card: `docs/model-card.md`.
+- Drift: `reports/figures/drift-vs-metric.png`, `reports/drift-summary.json`.
+- `PYTHONPATH=src` is set by the Makefile: on this Mac the editable-install `.pth` file is
+  flagged hidden, which Python 3.13 skips.
+
 ## Fresh-copy check
 
 `scripts/reproduce.py` clones the local committed repository into a temporary

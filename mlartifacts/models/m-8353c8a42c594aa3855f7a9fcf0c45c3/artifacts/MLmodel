@@ -1,0 +1,28 @@
+artifact_path: file:///Users/nicgauci/Documents/University/26%3A27/semester%201/AI%20Enterprise%20Architectures%20and%20Transformation/ARI3217-Task04/mlartifacts/models/m-8353c8a42c594aa3855f7a9fcf0c45c3/artifacts
+flavors:
+  python_function:
+    artifacts:
+      config:
+        path: artifacts/config.yaml
+        uri: /Users/nicgauci/Documents/University/26:27/semester 1/AI Enterprise Architectures
+          and Transformation/ARI3217-Task04/config/config.yaml
+      model_params:
+        path: artifacts/model-params-refresh-index-2018-05.yaml
+        uri: /Users/nicgauci/Documents/University/26:27/semester 1/AI Enterprise Architectures
+          and Transformation/ARI3217-Task04/reports/model-params-refresh-index-2018-05.yaml
+    cloudpickle_version: 3.1.2
+    code: code
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+mlflow_version: 3.18.1
+model_id: m-8353c8a42c594aa3855f7a9fcf0c45c3
+model_size_bytes: 904
+model_uuid: m-8353c8a42c594aa3855f7a9fcf0c45c3
+prompts: null
+run_id: ecbbf0df6a304bd591949ec5af9c21e7
+utc_time_created: '2026-12-15 22:22:03.845644'

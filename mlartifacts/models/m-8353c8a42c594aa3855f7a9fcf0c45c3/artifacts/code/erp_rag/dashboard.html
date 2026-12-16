@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 04 service monitoring</title>
+<style>
+body{font:18px system-ui,sans-serif;background:#f4f6f8;color:#172b3a;margin:0;padding:42px;max-width:1200px}
+h1{font-size:32px;margin:0 0 8px}.sub{color:#526574}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:30px 0}
+section{background:white;padding:24px;border-radius:12px;border:1px solid #dbe3e9}label{display:block;color:#526574;font-size:15px}.number{font-size:38px;font-weight:650;margin:12px 0}.note{font-size:14px;color:#526574}code{overflow-wrap:anywhere;font-size:13px}a{color:#135cad}
+</style></head><body>
+<h1>Task 04 · Service monitoring</h1><p class="sub">Document assistant running in Docker · updates every 3 seconds</p>
+<div class="cards">
+<section><label>Predictions saved</label><div class="number" id="count">—</div><div class="note">Persistent database, including refusals</div></section>
+<section><label>p95 handler time</label><div class="number" id="p95">—</div><div class="note">Since restart, last 10,000 completions; includes logging</div></section>
+<section><label>Mean question length</label><div class="number" id="chars">—</div><div class="note">Input feature · characters per stored question</div></section>
+<section><label>Refusals saved</label><div class="number" id="refusals">—</div><div class="note">Unsupported or unavailable answers</div></section>
+</div>
+<section><p><strong>Service status:</strong> <span id="status">Checking…</span></p><p><strong>Current model version</strong><br><code id="version">—</code></p><p class="note">Fast responses do not prove correct answers. These panels do not measure answer or citation accuracy. End-to-end load-test latency is reported separately.</p><a href="/docs">Ask a question</a> · <a href="/metrics">Prometheus metrics</a></section>
+<p class="note" id="updated"></p>
+<script>
+async function refresh(){try{const response=await fetch('/stats');if(!response.ok)throw Error(response.status);const d=await response.json();
+document.getElementById('count').textContent=d.stored_predictions;
+document.getElementById('p95').textContent=d.handler_p95_ms===null?'No requests':d.handler_p95_ms.toFixed(1)+' ms';
+document.getElementById('chars').textContent=d.mean_question_chars.toFixed(1);
+document.getElementById('refusals').textContent=d.stored_refusals;
+document.getElementById('status').textContent='Responding';document.getElementById('version').textContent=d.model_version;
+document.getElementById('updated').textContent='Updated '+new Date().toLocaleTimeString()+' · Handler samples: '+d.handler_sample_count;
+}catch(e){document.getElementById('status').textContent='Unable to reach service';}}
+refresh();setInterval(refresh,3000);
+</script></body></html>

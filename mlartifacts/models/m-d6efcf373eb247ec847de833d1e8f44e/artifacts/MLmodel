@@ -1,0 +1,28 @@
+artifact_path: file:///Users/nicgauci/Documents/University/26%3A27/semester%201/AI%20Enterprise%20Architectures%20and%20Transformation/ARI3217-Task04/mlartifacts/models/m-d6efcf373eb247ec847de833d1e8f44e/artifacts
+flavors:
+  python_function:
+    artifacts:
+      config:
+        path: artifacts/config.yaml
+        uri: /Users/nicgauci/Documents/University/26:27/semester 1/AI Enterprise Architectures
+          and Transformation/ARI3217-Task04/config/config.yaml
+      model_params:
+        path: artifacts/model-params-forward-holdout-given.yaml
+        uri: /Users/nicgauci/Documents/University/26:27/semester 1/AI Enterprise Architectures
+          and Transformation/ARI3217-Task04/reports/model-params-forward-holdout-given.yaml
+    cloudpickle_version: 3.1.2
+    code: code
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.5
+    streamable: false
+mlflow_version: 3.18.1
+model_id: m-d6efcf373eb247ec847de833d1e8f44e
+model_size_bytes: 904
+model_uuid: m-d6efcf373eb247ec847de833d1e8f44e
+prompts: null
+run_id: 318f7d933c754aaf8564ae2b84e53b7c
+utc_time_created: '2026-12-15 22:10:34.028940'

@@ -1,0 +1,2 @@
+index_through: '2017-12-31'
+retriever: BM25 + id/month filter + type routing

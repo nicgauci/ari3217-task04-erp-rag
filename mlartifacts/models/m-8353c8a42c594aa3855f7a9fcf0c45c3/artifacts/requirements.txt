@@ -1,0 +1,9 @@
+mlflow==3.18.1
+numpy==2.5.4
+pandas==3.1.1
+scikit-learn==1.9.1
+rank-bm25==0.2.2
+pdfplumber==0.11.10
+pyarrow==26.0.1
+PyYAML==6.0.3
+kagglehub==1.0.3

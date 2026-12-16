@@ -1,0 +1,1317 @@
+family,month,question,recall@1,recall@5,MRR,exact match,grounded exact match,refused
+id lookup,2016-07,Who is the contact name on the invoice for order 10252?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10971?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Tourtière were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-31 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Pavlova were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10533?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10417?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-09-30 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11007?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10901?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10640?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10801?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10536?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,What was the total price of order 10248?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Guaraná Fantástica were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10337?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10357?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-02 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10347?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10925?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-04-28 by Eastern Connection?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10469?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10909?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Mozzarella di Giovanni were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Chai were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Mozzarella di Giovanni were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-17 by Rancho grande?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Mozzarella di Giovanni were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Singaporean Hokkien Fried Mee were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-17 by Richter Supermarkt?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Ipoh Coffee were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-10 by Furia Bacalhau e Frutos do Mar?,0.0,1.0,0.5,1.0,0.0,0.0
+stock lookup,2018-01,How many units of Steeleye Stout were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-07 by Wilman Kala?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10741?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10432?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10799?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10765?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Gravad lax were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10814?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10698?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10827?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Chartreuse verte were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10648?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10416?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10545?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10828?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10535?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11041?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Rhönbräu Klosterbier were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10660?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-12 by Suprêmes délices?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10496?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10342?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10623?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10650?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-11 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Grandma's Boysenberry Spread were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10881?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-16 by Old World Delicatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Steeleye Stout were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10281?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Côte de Blaye were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10256?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Chef Anton's Cajun Seasoning were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-20 by Old World Delicatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-08 by Godos Cocina Típica?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Lakkalikööri were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10550?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Gorgonzola Telino were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10888?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Boston Crab Meat were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10914?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-23 by Princesa Isabel Vinhos?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Gudbrandsdalsost were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10764?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11025?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-02-26 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10478?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10960?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11023?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10689?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10664?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10348?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Camembert Pierrot were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Konbu were in stock in 2017-05?,0.0,1.0,0.3333333333333333,0.0,0.0,1.0
+id lookup,2018-03,What was the total price of order 10948?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10636?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-14 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10804?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Ravioli Angelo were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-03 by Wolski Zajazd?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-18 by Wilman Kala?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10528?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10709?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10462?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Queso Manchego La Pastora were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Tarte au sucre were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11017?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Genen Shouyu were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10356?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Mozzarella di Giovanni were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10318?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-09-24 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Singaporean Hokkien Fried Mee were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10351?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11050?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10491?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10760?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10457?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10995?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Outback Lager were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10835?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-09 by Morgenstern Gesundkost?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10512?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Wimmers gute Semmelknödel were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Raclette Courdavault were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Gula Malacca were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10883?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Flotemysost were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-07-29 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-17 by Maison Dewey?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10821?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Pavlova were in stock in 2018-03?,0.0,1.0,0.3333333333333333,0.0,0.0,1.0
+id lookup,2016-07,Which shipper delivered order 10249?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10800?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10885?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11066?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Original Frankfurter grüne Soße were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10829?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10959?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10843?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Sirop d'érable were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10506?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10880?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10697?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10522?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-18 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10401?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10798?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10721?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10978?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-07,Which shipping company delivered the order placed on 2016-07-08 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10849?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Uncle Bob's Organic Dried Pears were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10443?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10859?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10376?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Outback Lager were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10577?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Gnocchi di nonna Alice were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-17 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10866?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Northwoods Cranberry Sauce were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10301?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10399?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10693?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10961?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10846?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10517?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10797?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10658?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10633?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Chai were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Which shipper delivered order 10270?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10684?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Lakkalikööri were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-04-28 by Chop-suey Chinese?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10992?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Outback Lager were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10327?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10852?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Uncle Bob's Organic Dried Pears were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Rhönbräu Klosterbier were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10433?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Uncle Bob's Organic Dried Pears were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-12 by The Cracker Box?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10441?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10344?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10820?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10462?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Chartreuse verte were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Mascarpone Fabioli were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Konbu were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Thüringer Rostbratwurst were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Tarte au sucre were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10522?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10302?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Singaporean Hokkien Fried Mee were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11011?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10341?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10987?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Which shipper delivered order 10606?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Camembert Pierrot were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Pâté chinois were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-23 by Mère Paillarde?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10444?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-04-29 by North/South?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10739?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10611?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Jack's New England Clam Chowder were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10409?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10306?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-12 by Lonesome Pine Restaurant?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Sir Rodney's Scones were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Rössle Sauerkraut were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10484?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10772?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Gudbrandsdalsost were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Tourtière were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Camembert Pierrot were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10553?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10846?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10634?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10519?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10742?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10294?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-10 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10783?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,Who is the contact name on the invoice for order 11066?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10703?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10494?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10369?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11000?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Sir Rodney's Scones were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-11-22 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10303?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10867?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10614?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10986?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10889?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Nord-Ost Matjeshering were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10819?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-23 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10467?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10851?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10867?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10677?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Who is the contact name on the invoice for order 10295?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-01 by Maison Dewey?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10596?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-29 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-01 by Rattlesnake Canyon Grocery?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10352?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10947?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10527?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10760?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-21 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10495?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10827?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Rogede sild were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10627?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10755?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Ipoh Coffee were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10874?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11002?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10606?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Escargots de Bourgogne were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Côte de Blaye were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10712?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10884?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10366?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Rhönbräu Klosterbier were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Ipoh Coffee were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Who is the contact name on the invoice for order 10299?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-14 by Folk och fä HB?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10920?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,What was the total price of order 10439?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Gustaf's Knäckebröd were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-13 by Bottom-Dollar Markets?,0.0,1.0,0.5,1.0,0.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-05 by Laughing Bacchus Wine Cellars?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10546?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Sirop d'érable were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Original Frankfurter grüne Soße were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10288?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10490?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10737?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10365?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10396?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-01 by Berglunds snabbköp?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Pavlova were in stock in 2018-01?,0.0,1.0,0.3333333333333333,0.0,0.0,1.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10892?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10362?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-18 by Familia Arquibaldo?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10403?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10727?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-07,Which shipping company delivered the order placed on 2016-07-16 by HILARION-Abastos?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-10-17 by Gourmet Lanchonetes?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-03 by Island Trading?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-10-28 by Que Delícia?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Aniseed Syrup were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-03 by Wartian Herkku?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10967?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-27 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10885?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-04-16 by Ottilies Käseladen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11047?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10799?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10510?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10625?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-15 by Die Wandernde Kuh?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10505?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10666?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Teatime Chocolate Biscuits were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10531?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Alice Mutton were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-09 by Reggiani Caseifici?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-11,Which shipping company delivered the order placed on 2016-10-29 by Bon app'?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10711?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10714?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-06-19 by Antonio Moreno Taquería?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10274?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10358?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10664?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Gula Malacca were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10426?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11037?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10290?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10587?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-03-21 by Lazy K Kountry Store?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10553?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Escargots de Bourgogne were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10543?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10791?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10491?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10720?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10279?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-29 by Bólido Comidas preparadas?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Steeleye Stout were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10518?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,What was the total price of order 10430?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10858?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10681?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2016-12-27 by Princesa Isabel Vinhos?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10339?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Which shipper delivered order 10253?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Ipoh Coffee were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Perth Pasties were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10834?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10685?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10796?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10503?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-11-19 by LILA-Supermercado?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Camembert Pierrot were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10378?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10803?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10801?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10610?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Gorgonzola Telino were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-01 by Split Rail Beer & Ale?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10731?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Tarte au sucre were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10688?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10756?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10641?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10562?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-22 by HILARION-Abastos?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Sasquatch Ale were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10554?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10759?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10711?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10421?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Ipoh Coffee were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Wimmers gute Semmelknödel were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10854?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10371?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-09-02 by Vins et alcools Chevalier?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Lakkalikööri were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10482?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10877?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10671?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10791?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Boston Crab Meat were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10951?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10556?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 10994?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10689?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Teatime Chocolate Biscuits were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-16 by Chop-suey Chinese?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10656?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10768?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-06 by Richter Supermarkt?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10676?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Chai were in stock in 2017-05?,0.0,1.0,0.5,0.0,0.0,1.0
+stock lookup,2018-01,How many units of Gorgonzola Telino were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10720?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-17 by LINO-Delicateses?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Laughing Lumberjack Lager were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10995?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10390?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10335?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10408?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10392?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-29 by La corne d'abondance?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10778?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Manjimup Dried Apples were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10283?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-15 by Alfreds Futterkiste?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10642?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10780?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10568?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10647?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10724?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Perth Pasties were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10310?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Gumbär Gummibärchen were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-04-30 by Lehmanns Marktstand?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10880?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10911?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10853?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10853?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Gnocchi di nonna Alice were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-21 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10580?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10469?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10620?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Chang were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-07-29 by Blauer See Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10702?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Pâté chinois were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-02-19 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-04 by Ana Trujillo Emparedados y helados?,0.0,1.0,0.5,1.0,0.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10836?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Steeleye Stout were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10655?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-06 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Maxilaku were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10383?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Gorgonzola Telino were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-27 by Piccolo und mehr?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-06 by Toms Spezialitäten?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Northwoods Cranberry Sauce were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10673?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-08-14 by Berglunds snabbköp?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10268?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10692?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10722?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Sir Rodney's Scones were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,What was the total price of order 10260?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Zaanse koeken were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-16 by Godos Cocina Típica?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Konbu were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Sir Rodney's Marmalade were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10572?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-11,Which shipping company delivered the order placed on 2016-11-25 by Bon app'?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10470?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-06-26 by Familia Arquibaldo?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Mascarpone Fabioli were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10621?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10838?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10326?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10875?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Gula Malacca were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-11,Which shipping company delivered the order placed on 2016-11-18 by Die Wandernde Kuh?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10771?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10868?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Perth Pasties were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10813?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11021?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Uncle Bob's Organic Dried Pears were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Teatime Chocolate Biscuits were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10848?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11060?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10701?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10511?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-14 by Familia Arquibaldo?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Tarte au sucre were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10632?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10709?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10801?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Manjimup Dried Apples were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Tofu were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10817?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-01 by Folk och fä HB?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10525?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11064?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10823?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11069?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-10 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Manjimup Dried Apples were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-06 by Königlich Essen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10700?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10937?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10642?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10377?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Guaraná Fantástica were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of NuNuCa Nuß-Nougat-Creme were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10704?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10792?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10418?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10656?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Gustaf's Knäckebröd were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10533?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10361?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-04 by Queen Cozinha?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10477?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-07 by Rattlesnake Canyon Grocery?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10824?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10584?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-07 by Maison Dewey?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-02-27 by Tortuga Restaurante?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10415?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Tarte au sucre were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-06-04 by Around the Horn?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Gorgonzola Telino were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10598?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10850?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10348?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10746?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10624?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10556?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Lakkalikööri were in stock in 2017-07?,0.0,1.0,0.5,0.0,0.0,1.0
+id lookup,2016-12,What was the total price of order 10388?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-05-08 by Piccolo und mehr?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10710?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10362?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-07 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Flotemysost were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Singaporean Hokkien Fried Mee were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-05 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Jack's New England Clam Chowder were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10839?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Wimmers gute Semmelknödel were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10347?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10916?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10692?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10594?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Who is the contact name on the invoice for order 10307?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10465?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Camembert Pierrot were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Mozzarella di Giovanni were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10854?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10505?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10779?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-27 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 10996?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10285?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10938?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Rogede sild were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Grandma's Boysenberry Spread were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Steeleye Stout were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-18 by Océano Atlántico Ltda.?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10269?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Queso Cabrales were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11004?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Chocolade were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10855?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10270?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10285?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-11 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10508?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10356?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10340?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-01-30 by Bottom-Dollar Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-21 by Mère Paillarde?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11023?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Gula Malacca were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Röd Kaviar were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10731?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Steeleye Stout were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10541?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10967?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-20 by Santé Gourmet?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11012?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10669?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11013?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Rössle Sauerkraut were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10468?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10563?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10599?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10805?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10487?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Gustaf's Knäckebröd were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-04-22 by Comércio Mineiro?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Queso Cabrales were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Gnocchi di nonna Alice were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-15 by Ottilies Käseladen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10327?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Spegesild were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-29 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-07-11 by White Clover Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Gula Malacca were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10617?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10693?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-16 by Du monde entier?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Rössle Sauerkraut were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10287?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11020?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of NuNuCa Nuß-Nougat-Creme were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10617?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10512?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10904?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10504?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-14 by Mère Paillarde?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Gustaf's Knäckebröd were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Ipoh Coffee were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-09 by Old World Delicatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10935?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 10992?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Rogede sild were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Mozzarella di Giovanni were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Chocolade were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10577?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-22 by Franchi S.p.A.?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-11-20 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Manjimup Dried Apples were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-11-24 by Richter Supermarkt?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10666?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Tunnbröd were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10984?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10519?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10962?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-12 by Bottom-Dollar Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10918?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10573?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Chartreuse verte were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10722?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-09 by LILA-Supermercado?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10559?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10861?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10635?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-11-10 by Let's Stop N Shop?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Tofu were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10972?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10680?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Alice Mutton were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-06 by Ricardo Adocicados?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10478?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10922?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Röd Kaviar were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-11-27 by Antonio Moreno Taquería?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Outback Lager were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10735?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Mishi Kobe Niku were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Flotemysost were in stock in 2018-03?,0.0,1.0,0.5,0.0,0.0,1.0
+id lookup,2018-04,What was the total price of order 10983?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10939?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Teatime Chocolate Biscuits were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-17 by Cactus Comidas para llevar?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Gorgonzola Telino were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-06 by Godos Cocina Típica?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10895?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10460?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-24 by Que Delícia?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Sir Rodney's Scones were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10878?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Gnocchi di nonna Alice were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10379?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10328?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Sir Rodney's Marmalade were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Raclette Courdavault were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10332?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Chai were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Genen Shouyu were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10849?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10459?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10411?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Which shipper delivered order 10267?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10391?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11009?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Who is the contact name on the invoice for order 10362?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10652?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10349?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10346?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10292?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Steeleye Stout were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Tofu were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10708?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10372?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Maxilaku were in stock in 2018-03?,0.0,1.0,0.3333333333333333,0.0,0.0,1.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10441?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10406?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Ikura were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-09 by Seven Seas Imports?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Schoggi Schokolade were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-03-24 by France restauration?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11044?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Ravioli Angelo were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10886?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-14 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Maxilaku were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-18 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10264?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10370?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10304?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Scottish Longbreads were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-07,Which shipping company delivered the order placed on 2016-07-05 by Toms Spezialitäten?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11046?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Gorgonzola Telino were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Maxilaku were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Steeleye Stout were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Sasquatch Ale were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10620?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10291?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10565?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10884?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10634?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Gumbär Gummibärchen were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10336?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10807?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10960?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Valkoinen suklaa were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Ravioli Angelo were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10964?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-04 by Tradição Hipermercados?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Guaraná Fantástica were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Louisiana Hot Spiced Okra were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10837?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10602?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Camembert Pierrot were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10831?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10584?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Sasquatch Ale were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10429?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10350?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10389?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-15 by Split Rail Beer & Ale?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10813?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Queso Manchego La Pastora were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Gnocchi di nonna Alice were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10551?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10872?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Laughing Lumberjack Lager were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10786?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Scottish Longbreads were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Who is the contact name on the invoice for order 10481?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-11-28 by Ana Trujillo Emparedados y helados?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-28 by Antonio Moreno Taquería?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Singaporean Hokkien Fried Mee were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-11 by Bon app'?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10509?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-26 by Island Trading?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10637?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10451?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10915?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10265?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Northwoods Cranberry Sauce were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10363?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Geitost were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10368?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Laughing Lumberjack Lager were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-01 by Island Trading?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Manjimup Dried Apples were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10520?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Konbu were in stock in 2018-03?,0.0,1.0,0.3333333333333333,0.0,0.0,1.0
+id lookup,2017-03,Which shipper delivered order 10476?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Pavlova were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10483?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10487?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Tourtière were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10475?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10409?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-25 by Drachenblut Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10782?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Teatime Chocolate Biscuits were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Gumbär Gummibärchen were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 10991?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10992?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10723?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10750?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10916?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10567?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Which shipper delivered order 10287?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10519?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Outback Lager were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-02 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10707?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-07 by Queen Cozinha?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-10 by LINO-Delicateses?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10624?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11012?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-10 by Folk och fä HB?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10404?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10404?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10305?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10766?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10586?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10457?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-07-25 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10290?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-03 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-13 by Island Trading?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Filo Mix were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10325?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10984?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10991?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-16 by Morgenstern Gesundkost?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Gnocchi di nonna Alice were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-16 by LILA-Supermercado?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Inlagd Sill were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11006?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10623?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10632?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10928?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10847?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10613?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-05-04 by Tortuga Restaurante?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-08 by White Clover Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Jack's New England Clam Chowder were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10778?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Sir Rodney's Marmalade were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2016-12-27 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10393?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10552?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Nord-Ost Matjeshering were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-24 by Du monde entier?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10845?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Which shipper delivered order 10588?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10560?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10508?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10836?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Geitost were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-18 by Santé Gourmet?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-05 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,What was the total price of order 10322?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-02-28 by LILA-Supermercado?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10726?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10267?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10733?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10928?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2016-12-24 by Piccolo und mehr?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Côte de Blaye were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Which shipper delivered order 10598?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10791?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-27 by Blauer See Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10822?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-08-23 by Reggiani Caseifici?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10764?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10485?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10811?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10335?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10775?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-05-30 by Wartian Herkku?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Camembert Pierrot were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-20 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10271?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-16 by Berglunds snabbköp?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10565?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-18 by Magazzini Alimentari Riuniti?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Northwoods Cranberry Sauce were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10360?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-10 by Santé Gourmet?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Maxilaku were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Pâté chinois were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Flotemysost were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-03-14 by Suprêmes délices?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-06-18 by Berglunds snabbköp?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10573?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Gudbrandsdalsost were in stock in 2017-05?,0.0,1.0,0.5,0.0,0.0,1.0
+stock lookup,2018-02,How many units of Côte de Blaye were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-03-31 by Furia Bacalhau e Frutos do Mar?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10608?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10326?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Gula Malacca were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Manjimup Dried Apples were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-08,How many units of Konbu were in stock in 2016-08?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Thüringer Rostbratwurst were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-17 by White Clover Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Gula Malacca were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10695?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Lakkalikööri were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10783?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Côte de Blaye were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-12 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Rogede sild were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Côte de Blaye were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10644?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Which shipper delivered order 10594?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,What was the total price of order 10532?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-11,Which shipping company delivered the order placed on 2016-10-29 by Simons bistro?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10552?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10925?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-10-30 by White Clover Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Mishi Kobe Niku were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10511?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10400?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-08 by Around the Horn?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10288?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-13 by Lehmanns Marktstand?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Which shipper delivered order 10597?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10942?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Tofu were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10592?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-07 by Magazzini Alimentari Riuniti?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10539?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Nord-Ost Matjeshering were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10515?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10523?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Grandma's Boysenberry Spread were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Pâté chinois were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-23 by Victuailles en stock?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10579?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10324?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Alice Mutton were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10693?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10286?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Boston Crab Meat were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10744?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10491?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11056?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11031?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Röd Kaviar were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10538?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-01-30 by Lehmanns Marktstand?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-06-10 by Rattlesnake Canyon Grocery?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10963?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10605?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-05 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-11 by White Clover Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-19 by Tradição Hipermercados?,0.0,1.0,0.5,1.0,0.0,0.0
+id lookup,2017-06,Which shipper delivered order 10536?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Rössle Sauerkraut were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10500?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Which shipper delivered order 10258?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10924?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11016?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10734?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11000?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Louisiana Hot Spiced Okra were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-09-26 by Du monde entier?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10797?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11010?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10961?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10367?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10833?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10484?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Steeleye Stout were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10523?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,What was the total price of order 10698?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10788?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10774?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Pavlova were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Sirop d'érable were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11015?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Gumbär Gummibärchen were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10940?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10365?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10919?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10386?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10772?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10930?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-09-06 by Ricardo Adocicados?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10333?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10391?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10907?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11053?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10943?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-18 by Wartian Herkku?,0.0,1.0,0.5,1.0,0.0,0.0
+id lookup,2016-12,Which shipper delivered order 10385?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Raclette Courdavault were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10318?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Konbu were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10311?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Nord-Ost Matjeshering were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11028?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10872?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Perth Pasties were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-03,How many units of Inlagd Sill were in stock in 2018-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10730?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Which shipper delivered order 10506?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Spegesild were in stock in 2018-02?,0.0,1.0,0.5,0.0,0.0,1.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10723?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10963?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10999?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11063?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Geitost were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-18 by HILARION-Abastos?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10488?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Which shipper delivered order 10367?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Which shipper delivered order 10259?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-24 by Frankenversand?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Camembert Pierrot were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Konbu were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-11,Which shipping company delivered the order placed on 2017-10-29 by Save-a-lot Markets?,0.0,1.0,0.5,0.0,0.0,0.0
+id lookup,2017-04,Which shipper delivered order 10482?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10781?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-24 by North/South?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10926?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Camembert Pierrot were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Zaanse koeken were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Who is the contact name on the invoice for order 10401?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10613?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Valkoinen suklaa were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10708?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-11,Which shipping company delivered the order placed on 2016-11-15 by Around the Horn?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10823?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Mozzarella di Giovanni were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10569?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10472?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10577?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Chartreuse verte were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Inlagd Sill were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11014?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-14 by B's Beverages?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10272?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-21 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10282?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Tunnbröd were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10574?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10894?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Tofu were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-14 by Rattlesnake Canyon Grocery?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10264?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-09-05 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10585?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Wimmers gute Semmelknödel were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 10980?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10541?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10838?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-19 by Furia Bacalhau e Frutos do Mar?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10420?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-17 by Blauer See Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Rhönbräu Klosterbier were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Schoggi Schokolade were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-08 by Vaffeljernet?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10894?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-11 by Berglunds snabbköp?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10797?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10841?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Rhönbräu Klosterbier were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-09-20 by The Big Cheese?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-19 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-04-29 by Cactus Comidas para llevar?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Who is the contact name on the invoice for order 10431?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Nord-Ost Matjeshering were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,What was the total price of order 11056?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-14 by Romero y tomillo?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-02-26 by Wilman Kala?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Alice Mutton were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10396?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,What was the total price of order 10619?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-11-11 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10516?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-08,Which shipping company delivered the order placed on 2017-08-14 by Die Wandernde Kuh?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Chef Anton's Cajun Seasoning were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10357?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10825?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Filo Mix were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10899?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Who is the contact name on the invoice for order 10411?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10974?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Jack's New England Clam Chowder were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-16 by Around the Horn?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Louisiana Fiery Hot Pepper Sauce were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-03 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10736?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-15 by Romero y tomillo?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10705?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-18 by Gourmet Lanchonetes?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10660?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Queso Cabrales were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10871?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 10993?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-12 by Reggiani Caseifici?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2017-12-30 by The Big Cheese?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-02 by LINO-Delicateses?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10665?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10731?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-03-31 by HILARION-Abastos?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10908?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Thüringer Rostbratwurst were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-12,Which shipping company delivered the order placed on 2016-12-23 by Drachenblut Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-02-26 by Godos Cocina Típica?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11017?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10856?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Konbu were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Tourtière were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10746?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10939?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Which shipper delivered order 10753?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Rhönbräu Klosterbier were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10933?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,What was the total price of order 10414?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10278?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-03 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Which shipper delivered order 10274?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10839?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Queso Cabrales were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10286?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10822?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-02-19 by QUICK-Stop?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-05,Which shipping company delivered the order placed on 2017-05-01 by Seven Seas Imports?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Gumbär Gummibärchen were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-06,Which shipping company delivered the order placed on 2017-06-12 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10465?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10941?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10733?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10297?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-21 by Wellington Importadora?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10591?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10258?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-23 by Blondesddsl père et fils?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Chef Anton's Cajun Seasoning were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10481?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-09-04 by Blondesddsl père et fils?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Which shipper delivered order 10789?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Schoggi Schokolade were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10380?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,What was the total price of order 10353?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Which shipper delivered order 10261?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10675?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-01,Which shipping company delivered the order placed on 2017-01-03 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10621?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10461?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10588?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10307?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10450?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10284?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10628?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10978?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Who is the contact name on the invoice for order 10418?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Sir Rodney's Marmalade were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10561?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10890?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10953?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10348?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Côte de Blaye were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11027?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Tarte au sucre were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10955?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10906?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Röd Kaviar were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Jack's New England Clam Chowder were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Boston Crab Meat were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Which shipper delivered order 10403?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10319?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Queso Cabrales were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,What was the total price of order 10374?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10718?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Alice Mutton were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Chartreuse verte were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10575?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Who is the contact name on the invoice for order 10438?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11001?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-01,Who is the contact name on the invoice for order 10423?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Filo Mix were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Aniseed Syrup were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-09 by La maison d'Asie?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10507?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-17 by Lehmanns Marktstand?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Gumbär Gummibärchen were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Nord-Ost Matjeshering were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,What was the total price of order 10304?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-05,Who is the contact name on the invoice for order 10527?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-05,How many units of Valkoinen suklaa were in stock in 2018-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10887?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-04-24 by Gourmet Lanchonetes?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Lakkalikööri were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10795?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-12,How many units of Ikura were in stock in 2016-12?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,Who is the contact name on the invoice for order 10274?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10589?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10558?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10883?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Flotemysost were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Mascarpone Fabioli were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10847?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Chartreuse verte were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Louisiana Hot Spiced Okra were in stock in 2016-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Pavlova were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Which shipper delivered order 10513?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Escargots de Bourgogne were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Who is the contact name on the invoice for order 10949?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10448?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10910?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-09,How many units of Gorgonzola Telino were in stock in 2017-09?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Gumbär Gummibärchen were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-11,How many units of Manjimup Dried Apples were in stock in 2016-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10901?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Carnarvon Tigers were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10254?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-02 by Tortuga Restaurante?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-11 by Folk och fä HB?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Who is the contact name on the invoice for order 10668?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-02 by Reggiani Caseifici?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-03-05 by Vaffeljernet?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-01 by Laughing Bacchus Wine Cellars?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10454?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-05,Which shipping company delivered the order placed on 2018-05-04 by Drachenblut Delikatessen?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,Who is the contact name on the invoice for order 10513?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-03,How many units of Outback Lager were in stock in 2017-03?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Rhönbräu Klosterbier were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10436?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Inlagd Sill were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-11 by Save-a-lot Markets?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Outback Lager were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10676?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10395?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10911?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10581?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-09,How many units of Chang were in stock in 2016-09?,0.0,1.0,0.5,0.0,0.0,1.0
+id lookup,2017-02,What was the total price of order 10453?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Who is the contact name on the invoice for order 10906?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-10,How many units of Rogede sild were in stock in 2017-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10845?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Sirop d'érable were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,What was the total price of order 10669?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Which shipper delivered order 11017?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Original Frankfurter grüne Soße were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10846?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-04,Which shipping company delivered the order placed on 2017-04-15 by Antonio Moreno Taquería?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Which shipper delivered order 10552?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-09,Which shipper delivered order 10672?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Who is the contact name on the invoice for order 10813?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Tarte au sucre were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-21 by Suprêmes délices?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-01-27 by Piccolo und mehr?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10829?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-14 by Toms Spezialitäten?,0.0,1.0,0.5,0.0,0.0,0.0
+id lookup,2016-09,Who is the contact name on the invoice for order 10302?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-04,How many units of Chai were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,What was the total price of order 10591?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-05 by Wartian Herkku?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10292?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Which shipper delivered order 10622?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Who is the contact name on the invoice for order 10330?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Boston Crab Meat were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-11,Which shipper delivered order 10344?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Queso Cabrales were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-04,How many units of Genen Shouyu were in stock in 2017-04?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-16 by Hungry Coyote Import Store?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-01,How many units of Gudbrandsdalsost were in stock in 2017-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,Who is the contact name on the invoice for order 10762?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-03-20 by Folies gourmandes?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-09-18 by Island Trading?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10376?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-01-23 by Gourmet Lanchonetes?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11041?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Guaraná Fantástica were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-10,Which shipping company delivered the order placed on 2016-10-04 by Pericles Comidas clásicas?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,What was the total price of order 10863?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-07,Which shipping company delivered the order placed on 2017-07-10 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-10,Which shipping company delivered the order placed on 2017-10-21 by Hungry Owl All-Night Grocers?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10756?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,What was the total price of order 10962?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10800?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Chang were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,What was the total price of order 10576?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Raclette Courdavault were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Pavlova were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-05,How many units of Röd Kaviar were in stock in 2017-05?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-09,Which shipping company delivered the order placed on 2016-08-29 by Tortuga Restaurante?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Guaraná Fantástica were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-02,Which shipper delivered order 10445?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,Who is the contact name on the invoice for order 10253?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-07,Which shipping company delivered the order placed on 2016-07-17 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10751?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-02-20 by Wellington Importadora?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10898?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-08,How many units of Gudbrandsdalsost were in stock in 2017-08?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10393?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-06,How many units of Singaporean Hokkien Fried Mee were in stock in 2017-06?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10803?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-08,What was the total price of order 10279?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11020?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-12,How many units of Flotemysost were in stock in 2017-12?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Maxilaku were in stock in 2017-07?,0.0,1.0,0.5,0.0,0.0,1.0
+id lookup,2017-10,What was the total price of order 10694?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10850?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,Which shipper delivered order 10471?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Which shipper delivered order 10686?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Chai were in stock in 2018-02?,0.0,1.0,0.5,0.0,0.0,1.0
+stock lookup,2018-04,How many units of Jack's New England Clam Chowder were in stock in 2018-04?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,What was the total price of order 10705?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-07,Who is the contact name on the invoice for order 10598?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Flotemysost were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-06,Who is the contact name on the invoice for order 10564?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-03,What was the total price of order 10476?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-10,Who is the contact name on the invoice for order 10695?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-01,How many units of Chef Anton's Gumbo Mix were in stock in 2018-01?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 11015?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-11,Who is the contact name on the invoice for order 10734?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10937?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-04,What was the total price of order 10484?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-09,Which shipping company delivered the order placed on 2017-08-22 by Simons bistro?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-12,Who is the contact name on the invoice for order 10374?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-07,How many units of Röd Kaviar were in stock in 2017-07?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-03-25 by HILARION-Abastos?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-09,Which shipper delivered order 10293?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-08 by Split Rail Beer & Ale?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-01,Which shipping company delivered the order placed on 2018-01-15 by Tradição Hipermercados?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of NuNuCa Nuß-Nougat-Creme were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-02,Which shipping company delivered the order placed on 2018-02-18 by Königlich Essen?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2018-02,How many units of Original Frankfurter grüne Soße were in stock in 2018-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,Which shipper delivered order 10844?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-02,Which shipper delivered order 10854?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-08,Who is the contact name on the invoice for order 10645?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2016-08,Which shipping company delivered the order placed on 2016-08-16 by LILA-Supermercado?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10758?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-01-30 by Ernst Handel?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10935?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-11,How many units of Inlagd Sill were in stock in 2017-11?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2017-12,What was the total price of order 10774?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-01,What was the total price of order 10821?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-04,Which shipping company delivered the order placed on 2018-04-06 by The Cracker Box?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,What was the total price of order 10970?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-18 by Blondesddsl père et fils?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-10,How many units of Mascarpone Fabioli were in stock in 2016-10?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10932?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-02,Which shipping company delivered the order placed on 2017-02-07 by Mère Paillarde?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-07,What was the total price of order 10262?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Thüringer Rostbratwurst were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-04,Who is the contact name on the invoice for order 11005?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2018-03,Which shipping company delivered the order placed on 2018-03-20 by Spécialités du monde?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-12,Which shipping company delivered the order placed on 2017-12-03 by Folies gourmandes?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2016-07,How many units of Gustaf's Knäckebröd were in stock in 2016-07?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-03,Which shipper delivered order 10905?,1.0,1.0,1.0,1.0,1.0,0.0
+paraphrase,2017-03,Which shipping company delivered the order placed on 2017-03-06 by Magazzini Alimentari Riuniti?,1.0,1.0,1.0,1.0,1.0,0.0
+stock lookup,2017-02,How many units of Gumbär Gummibärchen were in stock in 2017-02?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2018-05,Which shipper delivered order 11067?,1.0,1.0,1.0,1.0,1.0,0.0
+id lookup,2016-10,Which shipper delivered order 10312?,1.0,1.0,1.0,1.0,1.0,0.0

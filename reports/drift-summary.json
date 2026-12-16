@@ -1,0 +1,42 @@
+{
+ "reference_window": "2016-07 to 2017-06",
+ "months": 23,
+ "psi_alert": 0.25,
+ "min_orders_for_psi": 30,
+ "psi_shipper_max": 0.26359121477943254,
+ "psi_shipper_max_month": "2018-05",
+ "psi_shipper_months_over_alert": [
+  {
+   "month": "2018-05",
+   "orders": 14
+  }
+ ],
+ "psi_country_median": 1.1951443994601796,
+ "psi_country_months_over_alert": 23,
+ "stock_gem_min": 0.8787878787878788,
+ "stock_gem_min_month": "2018-03",
+ "stock_misses": 32,
+ "stock_misses_that_were_refusals": 32,
+ "stock_refusal_mean": 0.024184461385968994,
+ "stock_refusal_max": 0.12121212121212122,
+ "correlations_with_monthly_metric": {
+  "psi_shipper": {
+   "paraphrase": 0.35277355705863195,
+   "stock lookup": 0.15173531959046307
+  },
+  "psi_country": {
+   "paraphrase": 0.4413564987456907,
+   "stock lookup": 0.32182469016365145
+  },
+  "stock_rows": {
+   "paraphrase": -0.48320256159611563,
+   "stock lookup": -0.5302427046986115
+  },
+  "orders": {
+   "paraphrase": -0.4820998542182299,
+   "stock lookup": -0.5455029935610957
+  },
+  "refused_stock_vs_gem_stock": -1.0
+ },
+ "run_id": "f9e855e4b481495a81219bb2b92d3a0f"
+}

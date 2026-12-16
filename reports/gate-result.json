@@ -1,0 +1,32 @@
+{
+ "retriever": "BM25 + id/month filter + type routing",
+ "metric": "grounded exact match",
+ "holdout_sha256": "be63e9304b126145030306bc120801a60a4cecfaecfc9cf35d8a4842a5913cbf",
+ "results": [
+  {
+   "family": "id lookup",
+   "score": 1.0,
+   "floor": 0.95,
+   "pass": true
+  },
+  {
+   "family": "paraphrase",
+   "score": 0.9583,
+   "floor": 0.9,
+   "pass": true
+  },
+  {
+   "family": "stock lookup",
+   "score": 0.9354,
+   "floor": 0.88,
+   "pass": true
+  },
+  {
+   "family": "paraphrase, date in words",
+   "score": 0.1515,
+   "floor": 0.1,
+   "pass": true
+  }
+ ],
+ "passed": true
+}

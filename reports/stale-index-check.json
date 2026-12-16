@@ -1,0 +1,29 @@
+{
+ "index_through": "2017-12-31",
+ "indexed_documents": 1823,
+ "questions": 1343,
+ "per_family": {
+  "id lookup": {
+   "n": 785,
+   "refused": 19,
+   "answered": 766,
+   "answered_and_exact_match_by_chance": 127,
+   "grounded_correct": 19
+  },
+  "paraphrase": {
+   "n": 264,
+   "refused": 0,
+   "answered": 264,
+   "answered_and_exact_match_by_chance": 85,
+   "grounded_correct": 0
+  },
+  "stock lookup": {
+   "n": 294,
+   "refused": 0,
+   "answered": 294,
+   "answered_and_exact_match_by_chance": 294,
+   "grounded_correct": 0
+  }
+ },
+ "answered_share": 0.9858525688756515
+}
