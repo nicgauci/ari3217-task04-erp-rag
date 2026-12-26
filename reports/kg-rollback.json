@@ -1,0 +1,8 @@
+{
+ "from_release": "kg-v1.1",
+ "from_sha256": "3e92878a4913acb55e2da5ee62fb323a08d090e43c29d240ca12a00b8a7b80b8",
+ "restored_tag": "kg-v1.0",
+ "tag_commit": "67186577846269963d6909220597963a7b223e11",
+ "recorded_sha256": "5e9d0396500892a334ab92794df62472545ea54f030bbe4c4c77e4d37f4f2609",
+ "rebuilt_matches": true
+}
