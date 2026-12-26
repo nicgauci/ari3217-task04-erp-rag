@@ -1,0 +1,49 @@
+{
+ "kg_release": "kg-v1.1",
+ "git_commit": "2dbe0e4af6bd765700be83d7b8b259e96b540a97",
+ "recall@1": {
+  "reworded": {
+   "n": 294,
+   "given": [
+    0.9965986394557823,
+    0.9897959183673469,
+    1.0
+   ],
+   "kg-full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "string-rule": [
+    0.9965986394557823,
+    0.9897959183673469,
+    1.0
+   ]
+  },
+  "short name": {
+   "n": 21,
+   "given": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "kg-full": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "string-rule": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "run_id": "ff1232b8071149869854d8a06cb49904",
+ "wrong_category": {
+  "shacl_violations": 0,
+  "chai_questions": 5,
+  "chai_correct": 0,
+  "chai_refused": 5
+ }
+}

@@ -34,11 +34,18 @@ no shipping order. The notebook suggests 13 cut-off product names as the entity 
 
 ## Decision
 
-Option 3, for how the knowledge is maintained and not for its scores. On the frozen holdout
-options 2 and 3 fix the same 30 questions and break none (`reports/entry3-comparison-kg-v1.0.json`).
-The graph earns its place where a person edits knowledge: one alias on two products is rejected
-by one shape, and one fingerprint covers the whole release. It also finds names from a list,
-where the string rule depends on the question's exact template.
+Option 3, for questions about more than one document and for how the knowledge is maintained.
+**Not for lookup scores:**
+
+- On the frozen holdout, options 2 and 3 fix the same 30 questions and break none
+  (`reports/entry3-comparison-kg-v1.1.json`).
+- When the stock questions are only reworded, the given pipeline already opens a right report
+  for 0.997 of them, against 1.000 with the graph (`reports/entry3-limits.json`). Most of the
+  gap that the graph closes comes from the template's wording. My first draft of this ADR
+  claimed the graph would cope better with new wording; this measurement did not support it.
+
+The graph is kept because a person edits this knowledge: a short name on two products was
+rejected by one shape, and one fingerprint covers the whole release.
 
 Cost: two dependencies (rdflib, pyshacl), about 250 lines of Python and 15,511 triples.
 
@@ -48,7 +55,11 @@ Cost: two dependencies (rdflib, pyshacl), about 250 lines of Python and 15,511 t
   alternative, not the champion.
 - **Expected answers and holdout answers come from the same documents as the graph.** A perfect
   score shows that the links are right for this template, not that the knowledge is true.
-- SHACL checks form. A product moved to the wrong but existing category passes (tested).
+- SHACL checks form. With Chai moved to Condiments there were 0 violations, and all 5 Chai
+  questions in the holdout were refused.
+- **Keeping the index in step.** `make kg` fails if the graph and the search index do not hold the
+  same invoices, shipping orders and category reports. New documents mean rebuilding both. An
+  edit to `reference.ttl` only needs the graph rebuilt, the checks and the comparison rerun.
 - The reference uses only documents before 2018-01-01; facts are rebuilt per month.
 - **Reverse this decision** if, after a term of changes, no faulty edit was caught by a shape
   that a unique-key check on an alias table would have missed.
