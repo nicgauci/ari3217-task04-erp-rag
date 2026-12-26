@@ -1,11 +1,12 @@
-# Entry 2 CI: lint, tests, data validation and the gate, in that order.
+# CI: lint, knowledge validation (Entry 3), tests, data validation and the gate, in that order.
 PYTHON ?= .venv/bin/python
 export PYTHONPATH := src
 
-.PHONY: ci lint test validate gate data holdout track drift
+.PHONY: ci lint kg test validate gate data holdout track drift compare
 
 ci:
 	$(MAKE) lint
+	$(MAKE) kg
 	$(MAKE) test
 	$(MAKE) validate
 	$(MAKE) gate
@@ -22,6 +23,9 @@ validate:
 gate:
 	$(PYTHON) -m erp_rag.gate
 
+kg:
+	$(PYTHON) -m erp_rag.knowledge
+
 # Download (Kaggle, Apache-2.0) and extract the PDFs once; not part of the gate.
 data:
 	$(PYTHON) -c "import yaml; from pathlib import Path; from erp_rag import extract; s = yaml.safe_load(open('config/config.yaml')); extract.configure(Path('data'), s['kaggle_handle']); print(len(extract.extract_all()), 'documents')"
@@ -35,3 +39,6 @@ track:
 
 drift:
 	$(PYTHON) scripts/drift_report.py
+
+compare:
+	$(PYTHON) scripts/compare_knowledge.py

@@ -1,0 +1,27 @@
+# Competency questions (Session 07). `expected` was worked out from the document text, not from
+# the graph; tests/test_knowledge.py repeats that independent count and also runs the query.
+- id: CQ1
+  source: task notebook, Section 7
+  question: How many orders did Federal Shipping deliver to Germany in 2017?
+  expected: [[15]]
+  query: |
+    SELECT (COUNT(DISTINCT ?o) AS ?n) WHERE {
+      ?o nw:shippedVia/nw:name "Federal Shipping" ; nw:shipCountry "Germany" ; nw:shippedDate ?d .
+      FILTER (YEAR(?d) = 2017) }
+- id: CQ2
+  source: added for this project
+  question: The monthly report prints "Louisiana Fiery Hot..". Which product is it, and which 2018 category reports show its stock?
+  expected: [["Louisiana Fiery Hot Pepper Sauce", "StockReport_2018-01_2"], ["Louisiana Fiery Hot Pepper Sauce", "StockReport_2018-02_2"], ["Louisiana Fiery Hot Pepper Sauce", "StockReport_2018-04_2"]]
+  query: |
+    SELECT ?name ?doc WHERE {
+      ?p nw:alias "Louisiana Fiery Hot.." ; nw:name ?name ; nw:inCategory ?c .
+      ?r nw:covers ?c ; nw:lists ?p ; nw:month ?m ; nw:id ?doc .
+      FILTER (STRSTARTS(?m, "2018")) } ORDER BY ?m
+- id: CQ3
+  source: added for this project
+  question: Which orders containing seafood have an invoice but no shipping order, and which customers placed them?
+  expected: [[11019, "RANCH"], [11059, "RICAR"], [11065, "LILAS"], [11071, "LILAS"], [11072, "ERNSH"], [11075, "RICSU"], [11077, "RATTC"]]
+  query: |
+    SELECT DISTINCT ?order ?customer WHERE {
+      ?o a nw:Order ; nw:id ?order ; nw:placedBy/nw:id ?customer ; nw:contains/nw:inCategory/nw:name "Seafood" .
+      FILTER NOT EXISTS { ?o nw:shippedIn ?s } } ORDER BY ?order

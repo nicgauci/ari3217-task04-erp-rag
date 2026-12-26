@@ -1,0 +1,30 @@
+@prefix nw: <https://github.com/nicgauci/ari3217-task04-erp-rag/kg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+nw:Product a owl:Class ; rdfs:comment "One of the 77 products. Stable identifier: the product id printed on invoices." .
+nw:Category a owl:Class ; rdfs:comment "Stable identifier: the category id printed on category stock reports." .
+nw:Customer a owl:Class ; rdfs:comment "Stable identifier: the five-letter customer id. Contact names are left out on purpose." .
+nw:Shipper a owl:Class ; rdfs:comment "Stable identifier: the shipper id printed on shipping orders." .
+nw:Order a owl:Class ; rdfs:comment "Stable identifier: the five-digit order id." .
+nw:Document a owl:Class ; rdfs:comment "A source PDF. Stable identifier: the doc_id used by the search index and in citations." .
+nw:StockReport rdfs:subClassOf nw:Document ; rdfs:comment "A category stock report for one month." .
+
+nw:inCategory a owl:ObjectProperty ; rdfs:domain nw:Product ; rdfs:range nw:Category .
+nw:placedBy a owl:ObjectProperty ; rdfs:domain nw:Order ; rdfs:range nw:Customer .
+nw:contains a owl:ObjectProperty ; rdfs:domain nw:Order ; rdfs:range nw:Product .
+nw:shippedVia a owl:ObjectProperty ; rdfs:domain nw:Order ; rdfs:range nw:Shipper .
+nw:invoicedIn a owl:ObjectProperty ; rdfs:domain nw:Order ; rdfs:range nw:Document .
+nw:shippedIn a owl:ObjectProperty ; rdfs:domain nw:Order ; rdfs:range nw:Document .
+nw:covers a owl:ObjectProperty ; rdfs:domain nw:StockReport ; rdfs:range nw:Category .
+nw:lists a owl:ObjectProperty ; rdfs:domain nw:StockReport ; rdfs:range nw:Product ;
+  rdfs:comment "The report prints a row for this product. Covering a category does not imply it: unsold products are left out." .
+
+nw:id a owl:DatatypeProperty .
+nw:name a owl:DatatypeProperty ; rdfs:comment "The full name." .
+nw:alias a owl:DatatypeProperty ; rdfs:domain nw:Product ; rdfs:comment "Another written form of the name, e.g. cut off in the monthly report." .
+nw:orderDate a owl:DatatypeProperty ; rdfs:range xsd:date .
+nw:shippedDate a owl:DatatypeProperty ; rdfs:range xsd:date .
+nw:shipCountry a owl:DatatypeProperty .
+nw:month a owl:DatatypeProperty .

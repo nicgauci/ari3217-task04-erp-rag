@@ -1,0 +1,434 @@
+@prefix nw: <https://github.com/nicgauci/ari3217-task04-erp-rag/kg#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/1> a nw:Product ;
+    nw:id 1 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Chai" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/10> a nw:Product ;
+    nw:id 10 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Ikura" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/11> a nw:Product ;
+    nw:id 11 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Queso Cabrales" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/12> a nw:Product ;
+    nw:alias "Queso Manchego La.." ;
+    nw:id 12 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Queso Manchego La Pastora" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/13> a nw:Product ;
+    nw:id 13 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Konbu" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/14> a nw:Product ;
+    nw:id 14 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> ;
+    nw:name "Tofu" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/15> a nw:Product ;
+    nw:id 15 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Genen Shouyu" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/16> a nw:Product ;
+    nw:id 16 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Pavlova" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/17> a nw:Product ;
+    nw:id 17 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Alice Mutton" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/18> a nw:Product ;
+    nw:id 18 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Carnarvon Tigers" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/19> a nw:Product ;
+    nw:alias "Teatime Chocolate.." ;
+    nw:id 19 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Teatime Chocolate Biscuits" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/2> a nw:Product ;
+    nw:id 2 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Chang" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/20> a nw:Product ;
+    nw:id 20 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Sir Rodney's Marmalade" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/21> a nw:Product ;
+    nw:id 21 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Sir Rodney's Scones" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/22> a nw:Product ;
+    nw:id 22 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Gustaf's Knäckebröd" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/23> a nw:Product ;
+    nw:id 23 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Tunnbröd" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/24> a nw:Product ;
+    nw:id 24 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Guaraná Fantástica" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/25> a nw:Product ;
+    nw:id 25 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "NuNuCa Nuß-Nougat-Creme" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/26> a nw:Product ;
+    nw:id 26 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Gumbär Gummibärchen" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/27> a nw:Product ;
+    nw:id 27 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Schoggi Schokolade" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/28> a nw:Product ;
+    nw:id 28 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> ;
+    nw:name "Rössle Sauerkraut" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/29> a nw:Product ;
+    nw:id 29 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Thüringer Rostbratwurst" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/3> a nw:Product ;
+    nw:id 3 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Aniseed Syrup" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/30> a nw:Product ;
+    nw:id 30 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Nord-Ost Matjeshering" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/31> a nw:Product ;
+    nw:id 31 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Gorgonzola Telino" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/32> a nw:Product ;
+    nw:id 32 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Mascarpone Fabioli" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/33> a nw:Product ;
+    nw:id 33 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Geitost" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/34> a nw:Product ;
+    nw:id 34 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Sasquatch Ale" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/35> a nw:Product ;
+    nw:id 35 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Steeleye Stout" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/36> a nw:Product ;
+    nw:id 36 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Inlagd Sill" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/37> a nw:Product ;
+    nw:id 37 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Gravad lax" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/38> a nw:Product ;
+    nw:id 38 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Côte de Blaye" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/39> a nw:Product ;
+    nw:id 39 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Chartreuse verte" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/4> a nw:Product ;
+    nw:alias "Chef Anton's Cajun.." ;
+    nw:id 4 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Chef Anton's Cajun Seasoning" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/40> a nw:Product ;
+    nw:id 40 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Boston Crab Meat" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/41> a nw:Product ;
+    nw:alias "Jack's New England.." ;
+    nw:id 41 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Jack's New England Clam Chowder" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/42> a nw:Product ;
+    nw:alias "Singaporean Hokkien.." ;
+    nw:id 42 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Singaporean Hokkien Fried Mee" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/43> a nw:Product ;
+    nw:id 43 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Ipoh Coffee" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/44> a nw:Product ;
+    nw:id 44 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Gula Malacca" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/45> a nw:Product ;
+    nw:id 45 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Rogede sild" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/46> a nw:Product ;
+    nw:id 46 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Spegesild" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/47> a nw:Product ;
+    nw:id 47 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Zaanse koeken" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/48> a nw:Product ;
+    nw:id 48 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Chocolade" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/49> a nw:Product ;
+    nw:id 49 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Maxilaku" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/5> a nw:Product ;
+    nw:id 5 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Chef Anton's Gumbo Mix" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/50> a nw:Product ;
+    nw:id 50 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Valkoinen suklaa" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/51> a nw:Product ;
+    nw:id 51 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> ;
+    nw:name "Manjimup Dried Apples" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/52> a nw:Product ;
+    nw:id 52 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Filo Mix" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/53> a nw:Product ;
+    nw:id 53 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Perth Pasties" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/54> a nw:Product ;
+    nw:id 54 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Tourtière" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/55> a nw:Product ;
+    nw:id 55 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Pâté chinois" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/56> a nw:Product ;
+    nw:id 56 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Gnocchi di nonna Alice" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/57> a nw:Product ;
+    nw:id 57 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Ravioli Angelo" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/58> a nw:Product ;
+    nw:id 58 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Escargots de Bourgogne" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/59> a nw:Product ;
+    nw:id 59 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Raclette Courdavault" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/6> a nw:Product ;
+    nw:alias "Grandma's Boysenberry.." ;
+    nw:id 6 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Grandma's Boysenberry Spread" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/60> a nw:Product ;
+    nw:id 60 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Camembert Pierrot" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/61> a nw:Product ;
+    nw:id 61 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Sirop d'érable" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/62> a nw:Product ;
+    nw:id 62 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Tarte au sucre" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/63> a nw:Product ;
+    nw:id 63 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Vegie-spread" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/64> a nw:Product ;
+    nw:alias "Wimmers gute.." ;
+    nw:id 64 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> ;
+    nw:name "Wimmers gute Semmelknödel" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/65> a nw:Product ;
+    nw:alias "Louisiana Fiery Hot.." ;
+    nw:id 65 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Louisiana Fiery Hot Pepper Sauce" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/66> a nw:Product ;
+    nw:alias "Louisiana Hot Spiced.." ;
+    nw:id 66 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Louisiana Hot Spiced Okra" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/67> a nw:Product ;
+    nw:alias "Laughing Lumberjack.." ;
+    nw:id 67 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Laughing Lumberjack Lager" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/68> a nw:Product ;
+    nw:id 68 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
+    nw:name "Scottish Longbreads" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/69> a nw:Product ;
+    nw:id 69 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Gudbrandsdalsost" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/7> a nw:Product ;
+    nw:alias "Uncle Bob's Organic.." ;
+    nw:id 7 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> ;
+    nw:name "Uncle Bob's Organic Dried Pears" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/70> a nw:Product ;
+    nw:id 70 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Outback Lager" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/71> a nw:Product ;
+    nw:id 71 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Flotemysost" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/72> a nw:Product ;
+    nw:id 72 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
+    nw:name "Mozzarella di Giovanni" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/73> a nw:Product ;
+    nw:id 73 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> ;
+    nw:name "Röd Kaviar" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/74> a nw:Product ;
+    nw:id 74 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> ;
+    nw:name "Longlife Tofu" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/75> a nw:Product ;
+    nw:id 75 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Rhönbräu Klosterbier" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/76> a nw:Product ;
+    nw:id 76 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> ;
+    nw:name "Lakkalikööri" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/77> a nw:Product ;
+    nw:alias "Original Frankfurter.." ;
+    nw:id 77 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Original Frankfurter grüne Soße" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/8> a nw:Product ;
+    nw:alias "Northwoods Cranberry.." ;
+    nw:id 8 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
+    nw:name "Northwoods Cranberry Sauce" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/9> a nw:Product ;
+    nw:id 9 ;
+    nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> ;
+    nw:name "Mishi Kobe Niku" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/shipper/1> a nw:Shipper ;
+    nw:name "Speedy Express" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/shipper/2> a nw:Shipper ;
+    nw:name "United Package" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/shipper/3> a nw:Shipper ;
+    nw:name "Federal Shipping" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/7> a nw:Category ;
+    nw:name "Produce" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/6> a nw:Category ;
+    nw:name "Meat/Poultry" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/5> a nw:Category ;
+    nw:name "Grains/Cereals" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> a nw:Category ;
+    nw:name "Dairy Products" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/1> a nw:Category ;
+    nw:name "Beverages" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> a nw:Category ;
+    nw:name "Condiments" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/8> a nw:Category ;
+    nw:name "Seafood" .
+
+<https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> a nw:Category ;
+    nw:name "Confections" .
+

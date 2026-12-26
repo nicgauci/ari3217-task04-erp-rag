@@ -20,6 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest==9.2.0", "fastapi==0.162.0", "prometheus-client==0.26.0"]
+knowledge = ["rdflib==7.6.0", "pyshacl==0.40.2"]
 service = ["fastapi==0.162.0", "uvicorn==0.54.0", "prometheus-client==0.26.0"]
 
 [project.scripts]
@@ -33,6 +34,7 @@ erp_rag = ["dashboard.html"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:rdflib", "ignore::DeprecationWarning:pyshacl"]
 
 [tool.ruff]
 line-length = 140

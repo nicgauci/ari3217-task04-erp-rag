@@ -1,0 +1,28 @@
+@prefix nw: <https://github.com/nicgauci/ari3217-task04-erp-rag/kg#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+nw:ProductShape a sh:NodeShape ; sh:targetClass nw:Product ;
+  sh:property [ sh:path nw:id ; sh:datatype xsd:integer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:name ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:inCategory ; sh:class nw:Category ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:message "a product needs exactly one known category" ] ;
+  sh:sparql [ a sh:SPARQLConstraint ;
+    sh:message "'{?value}' names more than one product" ;
+    sh:select """SELECT $this ?value WHERE {
+      $this <https://github.com/nicgauci/ari3217-task04-erp-rag/kg#name>|<https://github.com/nicgauci/ari3217-task04-erp-rag/kg#alias> ?value .
+      ?other <https://github.com/nicgauci/ari3217-task04-erp-rag/kg#name>|<https://github.com/nicgauci/ari3217-task04-erp-rag/kg#alias> ?value .
+      FILTER (?other != $this) }""" ] .
+
+nw:OrderShape a sh:NodeShape ; sh:targetClass nw:Order ;
+  sh:property [ sh:path nw:id ; sh:datatype xsd:integer ; sh:minInclusive 10248 ; sh:maxInclusive 11077 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:placedBy ; sh:class nw:Customer ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:contains ; sh:class nw:Product ; sh:minCount 1 ] ;
+  sh:property [ sh:path nw:invoicedIn ; sh:class nw:Document ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:shippedVia ; sh:class nw:Shipper ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:orderDate ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ; sh:lessThanOrEquals nw:shippedDate ] .
+
+nw:StockReportShape a sh:NodeShape ; sh:targetClass nw:StockReport ;
+  sh:property [ sh:path nw:covers ; sh:class nw:Category ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path nw:lists ; sh:class nw:Product ; sh:minCount 1 ] ;
+  sh:property [ sh:path nw:month ; sh:pattern "^20[0-9]{2}-[0-9]{2}$" ; sh:minCount 1 ; sh:maxCount 1 ] .
