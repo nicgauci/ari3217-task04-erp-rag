@@ -1,0 +1,27 @@
+RECORDING GUIDE, ENTRY 3: REVIEW AND USE YOUR OWN VOICE
+Target: under 5 minutes. 
+SLIDE 1
+My assistant answers questions about invoices, shipping orders and stock reports. In this entry I asked whether adding a knowledge graph really helps it, or whether something simpler would do.
+
+SLIDE 2
+The notebook lists thirteen product names that get cut off in the monthly report, so I expected aliases to be the useful knowledge. Then I looked at the nineteen stock questions the baseline misses. None of them has a cut-off name. In every one, the search opened the Produce report, which is the wrong category. That also corrects my Entry 2 explanation.
+
+SLIDE 3
+I wrote three questions the graph must answer and worked out the answers from the document text first. That caught a mistake. My graph said the March condiments report showed the stock of one sauce, because the report covers that category. But the product has no row there. So I added a separate relationship, lists. Now all three answers match.
+
+SLIDE 4
+On the same questions, with one document opened each time, the graph fixed all thirty misses and broke nothing. That looked like a success. But a simple string rule with no graph fixed the same thirty. And when I only reworded the stock questions, the unchanged baseline found a right report almost every time. So the gain comes mostly from the wording of the template, and I can't credit it to the graph.
+
+SLIDE 5
+What justified the layer was my third question: which seafood orders have an invoice but no shipping order. There are seven. Search can't answer that, because no document says that another one is missing. Parsed tables could, though. So I kept RDF for a different reason: a person edits this knowledge, and I want those edits checked.
+
+SLIDE 6
+I tested that with short names staff might use. Queso fits two different cheeses, so SHACL rejected it and CI failed. Cabrales and Manchego each fit one product, so they passed. But SHACL only checks the form. When I moved Chai into Condiments on purpose, it reported nothing, and all five Chai questions were refused.
+
+SLIDE 7
+Each release has a fingerprint. I restored version 1.0 from its tag and got exactly the same one back. If the reference file changes, I rebuild the graph and rerun the checks. If new documents arrive, the search index must be rebuilt too, and CI fails if they don't match. I'd drop RDF for a table if a term of real edits gave no fault that a simple unique-name check would miss.
+
+SLIDE 8
+Every number traces to an MLflow run and a commit listed in the diary.
+
+Before submission: rephrase anything that does not sound like you, record in your own voice, keep it under 5:00, and explain the reasons rather than reading the numbers off the slides.

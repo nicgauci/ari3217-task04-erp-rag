@@ -45,6 +45,17 @@ make drift     # monthly drift-vs-metric backtest and figure
 - `PYTHONPATH=src` is set by the Makefile: on this Mac the editable-install `.pth` file is
   flagged hidden, which Python 3.13 skips.
 
+## Entry 3: knowledge layer
+
+```sh
+make kg        # SHACL shapes, graph/index sync, competency questions, release fingerprint (part of make ci)
+make compare   # baseline, graph and no-graph control on the frozen holdout, logged to MLflow
+.venv/bin/python scripts/restore_knowledge.py kg-v1.0   # rollback drill on a temporary copy
+```
+
+Edit only `kg/reference.ttl`; orders and reports are regenerated from the documents. Releases:
+tags `kg-v1.0` and `kg-v1.1`, fingerprint in `kg/release.json`. Decision: ADR-0004.
+
 ## Fresh-copy check
 
 `scripts/reproduce.py` clones the local committed repository into a temporary

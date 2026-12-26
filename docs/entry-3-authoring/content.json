@@ -1,0 +1,201 @@
+{
+ "title": "Reflective Diary Entry 3: The knowledge layer and its contribution",
+ "author": "Nic Gauci",
+ "subtitle": "ARI3217   Task 04 document assistant   Sessions 07 to 09   December 2026",
+ "reflection": [
+  "My question for Entry 3 was whether a knowledge layer earns its place in my document assistant. The notebook names 13 product names that the monthly stock report cuts off, so I expected aliases to be the useful knowledge. They were not. None of the baseline's 19 stock misses on the frozen holdout involved a cut-off name. In all 19 the search opened the Produce report instead of the product's own category report. This also corrects Entry 2, where I blamed busier reports: the reader refused because it was given the wrong report.",
+  "I considered parsed tables with an alias list, a string rule in the retriever, and an RDF graph. I chose RDF with SHACL checks (ADR-0004). It links products, categories, customers, orders and shippers to the documents that the assistant cites. My second competency question then exposed a design mistake. The graph said the March 2018 condiments report showed one sauce's stock, because the report covers that category. The document has no row for it. I added a separate \"lists\" relationship, and the graph then matched the answers I had worked out from the document text.",
+  "On the same 1,343 questions, with one document opened per question, the graph fixed all 30 misses and broke nothing: paraphrases rose from 0.958 to 1.000 and stock from 0.935 to 1.000. That looked like success until I ran a control. A string rule with no graph fixed the same 30. Then I reworded the stock questions, and the unchanged baseline found a right report for 99.7% of them. So the gain comes mostly from the template's wording, and I cannot credit it to RDF. Dates in words stayed at 0.152, because no fact in the graph reads a date.",
+  "What justified the layer was the third question: which seafood orders have an invoice but no shipping order. There are seven. Top-ranked documents cannot show that a document is missing. Parsed tables could still answer it, so my case for RDF is maintenance, not accuracy.",
+  "I tested that case with a change a colleague might make: staff short names. \"Queso\" fitted two cheeses, and \"Louisiana\" and \"Sir Rodney's\" had the same problem, so SHACL rejected the change. \"Cabrales\" and \"Manchego\" passed and became kg-v1.1. SHACL only checks form, though. When I moved Chai to Condiments it reported nothing, and all five Chai questions in the holdout were refused.",
+  "When the reference file changes, I rebuild the graph, rerun the checks and repeat the comparison. New documents also need a new search index, and CI fails if the two hold different documents. Restoring kg-v1.0 gave back its exact fingerprint. I would drop RDF for a table if a term of real edits produced no fault that a simple unique-name check would have missed."
+ ],
+ "ai_disclosure": "Claude helped me start, draft this entry and the slides, and get past the points where I was stuck. It also proposed the design, wrote and tested the code, and ran the measurements.",
+ "cq_rows": [
+  [
+   "CQ1 (notebook)",
+   "How many orders did Federal Shipping deliver to Germany in 2017?",
+   "15",
+   "15"
+  ],
+  [
+   "CQ2 (added)",
+   "Which product is \"Louisiana Fiery Hot..\", and which 2018 category reports show its stock?",
+   "Louisiana Fiery Hot Pepper Sauce; StockReport_2018-01_2, 2018-02_2, 2018-04_2",
+   "Same. First version of the schema also returned 2018-03_2 (wrong)"
+  ],
+  [
+   "CQ3 (added)",
+   "Which orders containing seafood have an invoice but no shipping order, and who placed them?",
+   "7 orders: 11019 RANCH, 11059 RICAR, 11065 and 11071 LILAS, 11072 ERNSH, 11075 RICSU, 11077 RATTC",
+   "Same"
+  ]
+ ],
+ "release_rows": [
+  [
+   "kg-v1.0",
+   "6718657",
+   "5e9d0396500892a334ab92794df62472545ea54f030bbe4c4c77e4d37f4f2609",
+   "13 cut-off names as aliases"
+  ],
+  [
+   "kg-v1.1",
+   "99917a2",
+   "3e92878a4913acb55e2da5ee62fb323a08d090e43c29d240ca12a00b8a7b80b8",
+   "+ 6 staff short names, through a pull request"
+  ],
+  [
+   "Rollback to kg-v1.0",
+   "6718657",
+   "5e9d0396500892a334ab92794df62472545ea54f030bbe4c4c77e4d37f4f2609",
+   "Rebuilt from the tag; fingerprint matches"
+  ]
+ ],
+ "ci_rows": [
+  [
+   "Faulty change",
+   "6fbbd4a",
+   "Failed: 6 SHACL violations (\"Queso\", \"Louisiana\" and \"Sir Rodney's\" each name two products)",
+   "PENDING: link after push"
+  ],
+  [
+   "Corrected change",
+   "99917a2",
+   "Passed: one product per short name",
+   "PENDING: link after push"
+  ],
+  [
+   "Pull request",
+   "",
+   "Merged as kg-v1.1",
+   "PENDING: link after push"
+  ]
+ ],
+ "comparison_rows": [
+  [
+   "Baseline: given pipeline",
+   "f945989d555249ec80c529d194f9e739",
+   "1.000 [1.000, 1.000]",
+   "0.958 [0.932, 0.981]",
+   "0.935 [0.905, 0.963]",
+   "0.152 [0.114, 0.197]",
+   "0 / 0"
+  ],
+  [
+   "Knowledge-informed: both links",
+   "f083b043bd2146409dac9fa6b31b2f88",
+   "1.000 [1.000, 1.000]",
+   "1.000 [1.000, 1.000]",
+   "1.000 [1.000, 1.000]",
+   "0.152 [0.114, 0.197]",
+   "30 / 0"
+  ],
+  [
+   "Only product → category",
+   "8674e5b28c2447c4a78926c42d89a00a",
+   "1.000 [1.000, 1.000]",
+   "0.958 [0.932, 0.981]",
+   "1.000 [1.000, 1.000]",
+   "0.152 [0.114, 0.197]",
+   "19 / 0"
+  ],
+  [
+   "Only customer + date → order",
+   "d282d870e67b4151b763fd9bfcec13cb",
+   "1.000 [1.000, 1.000]",
+   "1.000 [1.000, 1.000]",
+   "0.935 [0.905, 0.963]",
+   "0.152 [0.114, 0.197]",
+   "11 / 0"
+  ],
+  [
+   "Control: string rule, no graph",
+   "d80ba1fcdace48b7b064d3fecea7174a",
+   "1.000 [1.000, 1.000]",
+   "1.000 [1.000, 1.000]",
+   "1.000 [1.000, 1.000]",
+   "0.152 [0.114, 0.197]",
+   "30 / 0"
+  ]
+ ],
+ "limits_rows": [
+  [
+   "Stock questions reworded (n = 294, recall@1)",
+   "baseline 0.997, string rule 0.997, graph 1.000",
+   "Most of the stock gain is about template wording"
+  ],
+  [
+   "kg-v1.1 short names (n = 21, recall@1)",
+   "1.000 for all three",
+   "The new aliases did not improve retrieval on this sample"
+  ],
+  [
+   "Chai moved to Condiments",
+   "0 SHACL violations; 0 of 5 Chai questions right",
+   "Well-formed but wrong knowledge passes"
+  ]
+ ],
+ "deltas": {
+  "id lookup": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "paraphrase": [
+   0.042,
+   0.019,
+   0.068
+  ],
+  "stock lookup": [
+   0.065,
+   0.037,
+   0.095
+  ],
+  "paraphrase, date in words": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "settings": "Settings: frozen 2018 holdout (be63e930), monthly snapshots with no future documents, unchanged reader, one document opened per question, seed 3217. Git commit 2dbe0e4, release kg-v1.1, MLflow experiment entry3-knowledge-layer. Difference from the baseline: paraphrase +0.042 [0.019, 0.068], stock +0.065 [0.037, 0.095] (paired bootstrap). kg-v1.0 gave identical scores (baseline 35600fea, graph b58ed7e4, commit 6718657).",
+ "adr": "https://github.com/nicgauci/ari3217-task04-erp-rag/blob/main/docs/decisions/ADR-0004-knowledge-representation.md",
+ "limits_run": "ff1232b8071149869854d8a06cb49904",
+ "sources": [
+  [
+   "E1",
+   "Schema, shapes, reference, questions",
+   "kg/",
+   "6718657"
+  ],
+  [
+   "E2",
+   "Decision",
+   "docs/decisions/ADR-0004-knowledge-representation.md",
+   "cea56b8"
+  ],
+  [
+   "E3",
+   "Tests run in CI",
+   "tests/test_knowledge.py; make kg",
+   "6718657"
+  ],
+  [
+   "E4",
+   "Comparison",
+   "reports/entry3-comparison-kg-v1.1.json",
+   "cea56b8"
+  ],
+  [
+   "E5",
+   "Wording and wrong-fact checks",
+   "reports/entry3-limits.json",
+   "cea56b8"
+  ],
+  [
+   "E6",
+   "Rollback drill",
+   "reports/kg-rollback.json",
+   "cea56b8"
+  ]
+ ]
+}

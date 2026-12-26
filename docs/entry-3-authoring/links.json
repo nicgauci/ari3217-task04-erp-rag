@@ -1,0 +1,12 @@
+{
+ "date": "December 2026",
+ "v10_commit": "6718657",
+ "faulty_commit": "6fbbd4a",
+ "fixed_commit": "99917a2",
+ "v11_commit": "99917a2",
+ "evidence_commit": "cea56b8",
+ "adr": "https://github.com/nicgauci/ari3217-task04-erp-rag/blob/main/docs/decisions/ADR-0004-knowledge-representation.md",
+ "failing": "https://github.com/nicgauci/ari3217-task04-erp-rag/actions/runs/51944391741",
+ "passing": "https://github.com/nicgauci/ari3217-task04-erp-rag/actions/runs/51944423027",
+ "pr": "https://github.com/nicgauci/ari3217-task04-erp-rag/pull/1"
+}
