@@ -12,13 +12,13 @@
     nw:name "Ikura" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/11> a nw:Product ;
-    nw:alias "Queso" ;
+    nw:alias "Cabrales" ;
     nw:id 11 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
     nw:name "Queso Cabrales" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/12> a nw:Product ;
-    nw:alias "Queso",
+    nw:alias "Manchego",
         "Queso Manchego La.." ;
     nw:id 12 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/4> ;
@@ -66,13 +66,13 @@
     nw:name "Chang" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/20> a nw:Product ;
-    nw:alias "Sir Rodney's" ;
+    nw:alias "Rodney's Marmalade" ;
     nw:id 20 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
     nw:name "Sir Rodney's Marmalade" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/21> a nw:Product ;
-    nw:alias "Sir Rodney's" ;
+    nw:alias "Rodney's Scones" ;
     nw:id 21 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/3> ;
     nw:name "Sir Rodney's Scones" .
@@ -318,15 +318,15 @@
     nw:name "Wimmers gute Semmelknödel" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/65> a nw:Product ;
-    nw:alias "Louisiana",
+    nw:alias "Louisiana Fiery",
         "Louisiana Fiery Hot.." ;
     nw:id 65 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
     nw:name "Louisiana Fiery Hot Pepper Sauce" .
 
 <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/product/66> a nw:Product ;
-    nw:alias "Louisiana",
-        "Louisiana Hot Spiced.." ;
+    nw:alias "Louisiana Hot Spiced..",
+        "Louisiana Okra" ;
     nw:id 66 ;
     nw:inCategory <https://github.com/nicgauci/ari3217-task04-erp-rag/kg/category/2> ;
     nw:name "Louisiana Hot Spiced Okra" .

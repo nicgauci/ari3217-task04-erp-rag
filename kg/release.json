@@ -1,9 +1,9 @@
 {
- "version": "kg-v1.0",
- "graph_sha256": "5e9d0396500892a334ab92794df62472545ea54f030bbe4c4c77e4d37f4f2609",
- "triples": 15511,
+ "version": "kg-v1.1",
+ "graph_sha256": "3e92878a4913acb55e2da5ee62fb323a08d090e43c29d240ca12a00b8a7b80b8",
+ "triples": 15517,
  "files": {
-  "reference.ttl": "7d6d9bffb6add8961a78d47829d75febb142846a4c2efbe011d124743a8f6a7f",
+  "reference.ttl": "69aab95c75a5b2cf7313e3ee3e438b95813601bbda3b75bfd4ce3f6d0be5edae",
   "schema.ttl": "98f5109de6094a084bfc543503aab2a7dc8ff81dffacb4c461223f771706bf6a",
   "shapes.ttl": "56dd33b75380430875a8bacbcce11be61ac62fe56dcba081ac8ad434c60ed2a8",
   "competency.yaml": "5c9dda769f94f500cb8381a5fbcf07c983a8fa32e17b862e54b2c49a334c4efc"
